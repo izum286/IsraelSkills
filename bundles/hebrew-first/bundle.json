@@ -1,0 +1,44 @@
+{
+  "name_en": "Hebrew First",
+  "name_he": "חבילת עברית קודם",
+  "description_en": "AI skills for anyone working primarily in Hebrew, content writing, document generation, accessibility, RTL interfaces, and Hebrew NLP",
+  "description_he": "כתיבה, מסמכים, נגישות ו-RTL: כל מה שצריך כדי לעבוד בעברית בלי להתפשר",
+  "icon": "🔤",
+  "tags": ["hebrew", "content-writing", "documents", "accessibility", "rtl"],
+  "tags_he": ["עברית", "כתיבת תוכן", "מסמכים", "נגישות", "RTL"],
+  "skills": [
+    { "slug": "hebrew-content-writer", "repo": "skills-il/localization", "path": "hebrew-content-writer" },
+    { "slug": "hebrew-document-generator", "repo": "skills-il/localization", "path": "hebrew-document-generator" },
+    { "slug": "israeli-accessibility-compliance", "repo": "skills-il/localization", "path": "israeli-accessibility-compliance" },
+    { "slug": "hebrew-rtl-best-practices", "repo": "skills-il/localization", "path": "hebrew-rtl-best-practices" },
+    { "slug": "hebrew-nlp-toolkit", "repo": "skills-il/localization", "path": "hebrew-nlp-toolkit" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "What makes good Hebrew content writing different from just translating English?", "a": "Good Hebrew content is not a translation, it uses natural Israeli idioms, avoids calques from English, writes numbers and dates in the Israeli convention, and uses a register appropriate to the audience. Israeli readers immediately sense when text is a literal translation. The Hebrew Content Writer skill produces content that sounds like it was written by a native Israeli writer from the start." },
+      { "q": "What are Israel's digital accessibility requirements, and do they apply to my website?", "a": "Israel's Equal Rights for Persons with Disabilities Regulations (Amendment 2, 2013) require government and many public-facing websites to comply with WCAG 2.0 Level AA. The scope has expanded over the years and now covers most commercial websites as well. The Israeli Accessibility Compliance skill audits your site against the current Israeli standard (Israeli Standard 5568) and provides actionable fixes." },
+      { "q": "What are the most common RTL layout mistakes in web development?", "a": "The most common mistakes include using absolute left/right CSS values instead of logical properties (inline-start/inline-end), forgetting to mirror icons and directional elements, mixing LTR and RTL text without proper Unicode bidi control, and using LTR-only animation directions. The Hebrew RTL Best Practices skill catches all of these and explains the correct approach for each." },
+      { "q": "What can Hebrew NLP tools do that general AI models cannot?", "a": "Hebrew is a morphologically rich language where the same three-letter root can produce dozens of different words, vowels are usually omitted in writing, and the same letter serves different phonetic roles. General AI models often struggle with tasks like nikud (vowelization), correct morphological analysis, named entity recognition in Hebrew, and handling sofit letter variants. The Hebrew NLP Toolkit is tuned specifically for these challenges." }
+    ],
+    "he": [
+      { "q": "איך כותבים בעברית באמת טוב, ולא סתם תרגום מאנגלית?", "a": "תוכן עברי טוב הוא לא תרגום. יש בו ביטויים שישראלים באמת אומרים, מספרים ותאריכים בפורמט המקומי וטון שמתאים לקהל. ישראלים מזהים תרגום מילולי תוך שניות, וזה הורג את האמינות של כל מה שכתוב מסביב. הסקיל Hebrew Content Writer כותב מההתחלה כמו מישהו שעברית היא שפת אמו, במקום לתרגם טקסט אנגלי." },
+      { "q": "מה דרישות הנגישות הדיגיטלית בישראל, והאם הן חלות גם על האתר שלי?", "a": "תקנות שוויון זכויות לאנשים עם מוגבלות (תיקון 2, 2013) מחייבות אתרי ממשלה והרבה אתרים שפונים לציבור הרחב לעמוד ב-WCAG 2.0 ברמה AA. ההיקף התרחב לאורך השנים, וכיום הוא מכסה גם את רוב האתרים המסחריים. הסקיל Israeli Accessibility Compliance בודק את האתר שלכם מול תקן ישראלי 5568 ומחזיר רשימה ברורה של מה לתקן." },
+      { "q": "מה הטעויות הכי נפוצות בעבודה עם RTL בפיתוח ווב?", "a": "הטעויות שצצות הכי הרבה: שימוש ב-CSS עם left/right קבועים במקום בתכונות הלוגיות (inline-start/inline-end), שכחה להפוך אייקונים ואלמנטים כיווניים, ערבוב טקסט אנגלי ועברי בלי טיפול נכון בכיווניות (Unicode bidi), ואנימציות שעובדות רק מצד אחד. הסקיל Hebrew RTL Best Practices תופס את כל אלה ומסביר איך לפתור כל אחת מהן." },
+      { "q": "מה כלי NLP לעברית יודעים לעשות שמודלי AI כלליים פשוט מפספסים?", "a": "עברית היא שפה עם מורפולוגיה עשירה. אותו שורש בן שלוש אותיות יכול להפוך לעשרות מילים שונות, הניקוד כמעט תמיד חסר, ואותה אות יכולה להישמע אחרת בהקשרים שונים. מודלי AI כלליים נופלים לא פעם במשימות כמו ניקוד, ניתוח מורפולוגי, זיהוי שמות בעברית וטיפול באותיות סופיות. הסקיל Hebrew NLP Toolkit בנוי בדיוק לאתגרים האלה." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "כתיבת פוסט בלוג", "en": "Write blog post" },
+      "body": { "he": "כתוב לי פוסט בלוג בעברית טבעית בנושא '5 טיפים לניהול זמן לפרילנסרים'. בין 600 ל-800 מילים, טון אישי ומעשי, עם כותרות משנה ורשימות בולטים", "en": "Write a blog post in natural Israeli Hebrew on '5 time management tips for freelancers'. 600-800 words, practical and personal tone, with subheadings and bullet lists" }
+    },
+    {
+      "title": { "he": "ניסוח חוזה NDA", "en": "Generate contract" },
+      "body": { "he": "תכין לי הסכם סודיות (NDA) בעברית לשיתוף פעולה בין שתי חברות ישראליות. כולל הגדרה של מה נחשב מידע סודי, אורך תקופת ההגבלה ומה קורה אם מישהו מפר את ההסכם", "en": "Generate a confidentiality agreement (NDA) in Hebrew for a collaboration between two Israeli companies. Include definition of confidential information, restriction period, and remedies for breach" }
+    },
+    {
+      "title": { "he": "בדיקת נגישות", "en": "Accessibility audit" },
+      "body": { "he": "תרוץ על האתר שלי ותבדוק אותו מול תקן הנגישות הישראלי 5568 ו-WCAG 2.0 ברמה AA. תחזיר לי רשימה של בעיות שמצאת, הסבר ברור לכל אחת ואיך לתקן אותה", "en": "Audit my website against Israeli accessibility standard 5568 and WCAG 2.0 Level AA. Give me a list of issues found with a clear explanation and how to fix each one" }
+    }
+  ]
+}

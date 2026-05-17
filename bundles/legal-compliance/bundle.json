@@ -1,0 +1,45 @@
+{
+  "name_en": "Legal & Compliance",
+  "name_he": "חבילת חוק ורגולציה",
+  "description_en": "AI skills for lawyers, compliance officers, and business owners navigating Israeli employment law, privacy regulations, contracts, and e-commerce compliance",
+  "description_he": "דיני עבודה, פרטיות, מסחר אלקטרוני וחוזים: ייעוץ משפטי מבוסס AI לבעלי עסקים בישראל",
+  "icon": "⚖️",
+  "tags": ["legal", "compliance", "employment-law", "privacy", "contracts"],
+  "tags_he": ["משפט", "תאימות", "דיני עבודה", "פרטיות", "חוזים"],
+  "skills": [
+    { "slug": "israeli-employment-contracts", "repo": "skills-il/legal-tech", "path": "israeli-employment-contracts" },
+    { "slug": "israeli-privacy-shield", "repo": "skills-il/security-compliance", "path": "israeli-privacy-shield" },
+    { "slug": "israeli-ecommerce-compliance", "repo": "skills-il/security-compliance", "path": "israeli-ecommerce-compliance" },
+    { "slug": "israeli-rental-agreements", "repo": "skills-il/legal-tech", "path": "israeli-rental-agreements" },
+    { "slug": "israeli-workplace-rights-navigator", "repo": "skills-il/legal-tech", "path": "israeli-workplace-rights-navigator" },
+    { "slug": "israeli-ai-compliance-kit", "repo": "skills-il/security-compliance", "path": "israeli-ai-compliance-kit" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "What must an employment contract in Israel include to be legally valid?", "a": "Israeli employment law (Notice to Employee Law, 2002) requires employers to provide a written notice of employment terms within 30 days of hiring, covering role, start date, salary, working hours, and applicable collective agreements. The Israeli Employment Contracts skill generates contracts that meet all statutory requirements and flags common gaps that create legal exposure." },
+      { "q": "Does Israeli privacy law apply to my business if I collect customer data?", "a": "Yes. Israel's Privacy Protection Law and its regulations require businesses that maintain databases of personal information to register with the Privacy Authority in certain cases, implement security measures, and honor data subject rights. With Israel's new GDPR-style reform underway, compliance requirements are tightening. The Israeli Privacy Shield skill keeps your practices up to date." },
+      { "q": "What are the legal requirements for running an online store in Israel?", "a": "Israeli e-commerce is governed by the Consumer Protection Law, the Electronic Commerce Regulations (2001), and the Payment Services Law. Online stores must display mandatory information, provide cancellation rights (14 days for most purchases), and follow specific rules for subscription services and recurring billing. The Israeli E-Commerce Compliance skill checks your store against all current requirements." },
+      { "q": "What rights do employees have in Israel that employers often overlook?", "a": "Common gaps include: meal allowances (dmei ochel), transportation reimbursement (dmei nesia), recreation pay (dmei havra'a), and mandatory pension enrollment from day one for new employees since 2008. Employees also have strong protections around overtime, annual leave accrual, and termination notice periods. The Israeli Workplace Rights Navigator covers all of these." }
+    ],
+    "he": [
+      { "q": "מה חייב להיות בחוזה העסקה בישראל כדי שיהיה תקף?", "a": "חוק הודעה לעובד משנת 2002 מחייב כל מעסיק למסור הודעה בכתב על תנאי ההעסקה תוך 30 יום מתחילת העבודה. ההודעה צריכה לכלול את התפקיד, תאריך התחלה, שכר, שעות עבודה והסכמים קיבוציים שחלים על העובד. הסקיל Israeli Employment Contracts מייצר חוזה שעומד בכל הדרישות החוקיות, ובדרך גם מסמן לכם פערים נפוצים שיכולים לעלות ביוקר בהמשך." },
+      { "q": "האם חוק הגנת הפרטיות חל גם על העסק שלי, אם אני אוסף נתוני לקוחות?", "a": "כן. חוק הגנת הפרטיות והתקנות שלו מחייבים עסקים שמנהלים מאגרי מידע אישי לרשום את המאגר אצל הרשם במקרים מסוימים, להטמיע אמצעי אבטחה ולכבד את זכויות נושאי המידע. עם הרפורמה החדשה בסגנון GDPR שכבר בדרך, הדרישות רק הולכות ומחמירות. הסקיל Israeli Privacy Shield דואג שהתנהלות העסק שלכם תישאר תואמת לכל שינוי." },
+      { "q": "מה הדרישות החוקיות לניהול חנות אונליין בישראל?", "a": "המסחר האלקטרוני בישראל כפוף לחוק הגנת הצרכן, לתקנות הגנת הצרכן (עסקת מכר מרחוק) משנת 2014 ולחוק שירותי תשלום. חנויות אונליין חייבות להציג מידע חובה ללקוחות, לאפשר ביטול עסקה (14 יום ברוב הרכישות), ולעמוד בכללים מיוחדים לגבי מנויים וחיוב חוזר. הסקיל Israeli E-Commerce Compliance בודק את החנות שלכם מול כל הדרישות העדכניות." },
+      { "q": "אילו זכויות יש לעובדים בישראל שמעסיקים נוטים להחמיץ?", "a": "הפערים הנפוצים: דמי אוכל, דמי נסיעה, דמי הבראה, וביטוח פנסיוני שחובה להפעיל מהיום הראשון לעובדים חדשים מאז 2008. בנוסף, יש לעובדים הגנות חזקות בנושא שעות נוספות, צבירת ימי חופשה ותקופות הודעה מוקדמת. הסקיל Israeli Workplace Rights Navigator מכסה את כולן." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "ניסוח חוזה העסקה", "en": "Draft employment contract" },
+      "body": { "he": "אני מגייס מפתח Full Stack למשרה מלאה, שכר ברוטו 25,000 ש\"ח, ניסיון של שנתיים. תנסח לי חוזה העסקה מלא שעומד בחוק הישראלי, כולל סעיפי סיום, תקופת ניסיון וסעיף סודיות", "en": "I'm hiring a full-time Full Stack developer, 25,000 NIS gross, 2 years experience. Draft me a complete employment contract compliant with Israeli law, including termination terms, probation period, and confidentiality clauses" }
+    },
+    {
+      "title": { "he": "בדיקת מדיניות פרטיות", "en": "Privacy policy check" },
+      "body": { "he": "יש לי אתר e-commerce שאוסף שם, אימייל, כתובת ופרטי תשלום. תבדוק אם מדיניות הפרטיות שלי תואמת לחוק הגנת הפרטיות הישראלי, ותסמן לי מה חסר", "en": "I have an e-commerce site that collects name, email, address, and payment data. Check if my privacy policy complies with the Israeli Privacy Protection Law and flag what's missing" }
+    },
+    {
+      "title": { "he": "חוזה שכירות", "en": "Rental agreement" },
+      "body": { "he": "אני משכיר דירת 3 חדרים בתל אביב ב-5,500 ש\"ח לחודש. תכין לי חוזה שכירות סטנדרטי לשנה, עם כל הסעיפים הנדרשים לפי החוק, כולל בטוחות ותנאי עזיבה", "en": "I'm renting out a 3-room apartment in Tel Aviv for 5,500 NIS per month. Generate a standard one-year rental agreement with all required clauses, including guarantees and exit conditions" }
+    }
+  ]
+}

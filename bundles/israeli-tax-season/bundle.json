@@ -1,0 +1,45 @@
+{
+  "name_en": "Israeli Tax Season",
+  "name_he": "עונת המס הישראלית",
+  "description_en": "Everything you need for annual tax filing, VAT reporting, and tax optimization in Israel",
+  "description_he": "דוח שנתי, דיווחי מע\"מ, ניכוי מס במקור ותכנון מס חכם, הכל בחבילה אחת",
+  "icon": "🧾",
+  "tags": ["tax", "annual-report", "vat", "deductions", "filing"],
+  "tags_he": ["מס", "דוח שנתי", "מע\"מ", "ניכויים", "הגשה"],
+  "skills": [
+    { "slug": "israeli-tax-returns", "repo": "skills-il/tax-and-finance", "path": "israeli-tax-returns" },
+    { "slug": "israeli-vat-reporting", "repo": "skills-il/tax-and-finance", "path": "israeli-vat-reporting" },
+    { "slug": "israeli-tax-withholding", "repo": "skills-il/tax-and-finance", "path": "israeli-tax-withholding" },
+    { "slug": "israeli-expense-categorizer", "repo": "skills-il/accounting", "path": "israeli-expense-categorizer" },
+    { "slug": "israeli-corporate-tax-strategy", "repo": "skills-il/tax-and-finance", "path": "israeli-corporate-tax-strategy" },
+    { "slug": "israeli-employee-tax-refund", "repo": "skills-il/tax-and-finance", "path": "israeli-employee-tax-refund" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "When is the deadline for filing annual tax returns in Israel?", "a": "For individuals, the standard deadline is April 30. For those filing online, extensions are often available until May 31. Self-employed and businesses may have later deadlines. The Israeli Tax Returns skill helps you understand your specific deadlines and prepare your filing." },
+      { "q": "How do I calculate VAT payments for my Israeli business?", "a": "Israeli businesses must file bimonthly VAT reports (every two months). The Israeli VAT Reporting skill automates calculations, tracks input vs output VAT, and helps prepare your VAT report for submission to the Tax Authority." },
+      { "q": "What tax deductions can freelancers claim in Israel?", "a": "Israeli freelancers can deduct business expenses including home office costs, professional development, vehicle expenses (partial), equipment, insurance, and pension contributions. The Israeli Expense Categorizer skill sorts your expenses into the correct deduction categories." },
+      { "q": "How does tax withholding work in Israel?", "a": "When you invoice Israeli businesses, they may withhold tax at source (nikui mas b'makor). The Israeli Tax Withholding skill helps you understand withholding rates, generate correct invoices, and reconcile withheld amounts against your annual tax liability." }
+    ],
+    "he": [
+      { "q": "עד מתי צריך להגיש את הדוח השנתי בישראל?", "a": "ליחידים, המועד הרגיל הוא 30 באפריל. מי שמגיש אונליין בדרך כלל מקבל ארכה עד 31 במאי. לעצמאים ולעסקים יש לפעמים מועדים מאוחרים יותר. הסקיל לדוחות מס בישראל עוזר לכם להבין מתי בדיוק צריך להגיש ואיך להכין את הדוח עצמו." },
+      { "q": "איך מחשבים את תשלומי המע\"מ של עסק ישראלי?", "a": "עסקים בישראל מחויבים בדיווח מע\"מ אחת לחודשיים. הסקיל Israeli VAT Reporting עושה לכם את כל החישובים, עוקב אחרי מע\"מ עסקאות מול מע\"מ תשומות ומכין את הדיווח להגשה לרשות המסים." },
+      { "q": "אילו ניכויי מס פרילנסר ישראלי יכול לתבוע?", "a": "פרילנסרים בישראל יכולים לנכות הוצאות עסקיות כמו משרד ביתי, השתלמויות, רכב (חלקי), ציוד, ביטוח והפקדות לפנסיה. הסקיל Israeli Expense Categorizer ממיין לכם את ההוצאות לקטגוריות הניכוי הנכונות, כדי שלא תפספסו שום שקל שאתם זכאים לנכות." },
+      { "q": "איך עובד ניכוי מס במקור בישראל?", "a": "כשאתם מוציאים חשבונית לעסק ישראלי, יכול להיות שינכו לכם מס במקור. הסקיל Israeli Tax Withholding מסביר את שיעורי הניכוי, מייצר חשבוניות נכונות ומתאים את הסכומים שנוכו מול חבות המס השנתית, כדי שלא תשלמו פעמיים." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "בדיקת ניכויים אישית", "en": "Check my deductions" },
+      "body": { "he": "אני עצמאי, הכנסתי השנה 180,000 ש\"ח. יש לי הוצאות של משרד ביתי, רכב, השתלמויות וביטוח. תראו לי אילו ניכויים מגיעים לי ואיך לסווג אותם בדוח השנתי", "en": "I'm self-employed and earned 180,000 NIS this year. I have home office, car, professional development, and insurance expenses. Show me what deductions I qualify for and how to categorize them in my annual return" }
+    },
+    {
+      "title": { "he": "טיפול בניכוי מס במקור", "en": "Withholding report" },
+      "body": { "he": "לקוח שלי ניכה לי 10% מס במקור על תשלומים בסך 60,000 ש\"ח. איך זה משפיע על חבות המס השנתית שלי, ואיפה זה צריך להופיע בדוח?", "en": "One of my clients withheld 10% tax at source on payments totaling 60,000 NIS. How does this affect my annual tax liability and where does it go on my return?" }
+    },
+    {
+      "title": { "he": "צ'קליסט להגשת דוח", "en": "Tax filing checklist" },
+      "body": { "he": "תכינו לי צ'קליסט מלא לקראת הגשת הדוח השנתי שלי כעצמאי: מה לאסוף, מה לחשב ואילו תאריכים אסור לי לפספס", "en": "Give me a complete checklist for filing my annual tax return as a self-employed person, what documents to gather, what to calculate, and what deadlines I cannot miss" }
+    }
+  ]
+}

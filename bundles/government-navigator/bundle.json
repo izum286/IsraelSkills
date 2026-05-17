@@ -1,0 +1,45 @@
+{
+  "name_en": "Government Navigator",
+  "name_he": "מדריך לביורוקרטיה הישראלית",
+  "description_en": "Navigate Israeli bureaucracy, government forms, and public services with AI",
+  "description_he": "להתמודד עם הביורוקרטיה בלי לאבד שפיות: טפסים, ביטוח לאומי, קנסות ומשרדי ממשלה",
+  "icon": "🏛️",
+  "tags": ["government", "bureaucracy", "forms", "public-services", "bituach-leumi"],
+  "tags_he": ["ממשלה", "ביורוקרטיה", "טפסים", "שירותים ציבוריים", "ביטוח לאומי"],
+  "skills": [
+    { "slug": "israeli-bureaucracy-decoder", "repo": "skills-il/government-services", "path": "israeli-bureaucracy-decoder" },
+    { "slug": "israeli-bituach-leumi", "repo": "skills-il/government-services", "path": "israeli-bituach-leumi" },
+    { "slug": "israeli-gov-form-automator", "repo": "skills-il/government-services", "path": "israeli-gov-form-automator" },
+    { "slug": "israel-gov-api", "repo": "skills-il/government-services", "path": "israel-gov-api" },
+    { "slug": "israeli-fines-fighter", "repo": "skills-il/legal-tech", "path": "israeli-fines-fighter" },
+    { "slug": "israeli-digital-nomad-navigator", "repo": "skills-il/government-services", "path": "israeli-digital-nomad-navigator" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "How can I understand which government office handles my request in Israel?", "a": "The Israeli Bureaucracy Decoder skill maps your situation to the right government office, explains the process, lists required documents, and provides contact information. Describe your need in plain language and it guides you through the bureaucracy." },
+      { "q": "What Bituach Leumi benefits am I eligible for?", "a": "The Israeli Bituach Leumi skill helps you understand your eligibility for national insurance benefits, from unemployment to disability to child allowances. It explains the application process and required documentation for each benefit type." },
+      { "q": "Can AI fill out Israeli government forms for me?", "a": "The Israeli Gov Form Automator skill helps you prepare and fill out common government forms. It explains what each field means, validates your inputs, and ensures you don't miss required sections. Note: you still submit the forms yourself." },
+      { "q": "How do I fight a traffic or parking fine in Israel?", "a": "The Israeli Fines Fighter skill guides you through the appeals process for traffic and parking fines, helps you draft appeal letters, and explains your rights and deadlines under Israeli law." }
+    ],
+    "he": [
+      { "q": "איך מבינים לאיזה משרד ממשלתי בכלל פונים?", "a": "הסקיל Israeli Bureaucracy Decoder לוקח את המצב שלכם וממפה אותו למשרד הנכון, מסביר את התהליך, מפרט אילו מסמכים צריך ונותן פרטי התקשרות. אתם מתארים בעברית פשוטה מה אתם צריכים, והוא מוביל אתכם צעד אחר צעד." },
+      { "q": "לאילו קצבאות מביטוח לאומי אני בכלל זכאי?", "a": "הסקיל Israeli Bituach Leumi עוזר להבין מה מגיע לכם, מאבטלה ונכות ועד קצבאות ילדים. הוא מסביר איך מגישים בקשה לכל גמלה ואילו מסמכים צריך לצרף." },
+      { "q": "האם AI יכול למלא בשבילי טפסים ממשלתיים?", "a": "הסקיל Israeli Gov Form Automator עוזר לכם להכין ולמלא את הטפסים הנפוצים. הוא מסביר מה כל שדה אומר, בודק שלא טעיתם בקלט ומוודא שלא דילגתם על משהו חובה. שימו לב: את ההגשה עצמה אתם עדיין עושים לבד." },
+      { "q": "איך מערערים על דוח תנועה או חנייה בישראל?", "a": "הסקיל Israeli Fines Fighter מלווה אתכם בכל תהליך הערעור על דוחות תנועה וחנייה, עוזר לנסח את מכתב הערעור ומסביר אילו זכויות יש לכם ועד מתי אפשר להגיש." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "בדיקת זכאות לקצבאות", "en": "Check my benefits" },
+      "body": { "he": "אני בן 34, שכיר, נשוי עם שני ילדים, פוטרתי לפני שבוע. אילו גמלאות מגיעות לי מביטוח לאומי ואיך מגישים בקשה?", "en": "I'm 34, a salaried employee, married with two kids. I was recently laid off. What National Insurance benefits am I entitled to and how do I apply?" }
+    },
+    {
+      "title": { "he": "מילוי טופס ממשלתי", "en": "Fill a form" },
+      "body": { "he": "אני צריך להגיש בקשה להכרה כעוסק מורשה ברשות המסים. תעבור איתי שדה שדה, תסביר מה ממלאים בכל אחד ואילו מסמכים לצרף", "en": "I need to fill out an application for Esek Murshe status with the Tax Authority. Walk me through each field and what documents to attach" }
+    },
+    {
+      "title": { "he": "ערעור על קנס", "en": "Appeal a fine" },
+      "body": { "he": "קיבלתי דוח חנייה על 500 ש\"ח, אבל התמרור באזור לא היה ברור. תכתוב לי מכתב ערעור מקצועי לעירייה, עם נימוקים חוקיים שיהיו לעניין", "en": "I got a 500 NIS parking fine but the signs were unclear. Write me a professional appeal letter to the municipality with legal arguments" }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "author": "skills-il",
+  "version": "1.2.0",
+  "category": "health-services",
+  "tags": {
+    "he": [
+      "קופת-חולים",
+      "בריאות",
+      "סל-בריאות",
+      "ביטוח-משלים",
+      "הפניה",
+      "ישראל"
+    ],
+    "en": [
+      "hmo",
+      "healthcare",
+      "health-basket",
+      "supplementary-insurance",
+      "referral",
+      "israel"
+    ]
+  },
+  "display_name": {
+    "he": "ניווט קופות החולים",
+    "en": "Israeli HMO Navigator"
+  },
+  "display_description": {
+    "he": "ניווט במערכת קופות החולים בארץ - השוואת שירותים, הפניות למומחים והחלטות כיסוי. השתמשו בזה כשהמשתמש שואל על כללית, מכבי, מאוחדת, לאומית, סל הבריאות, הפניות, ביטוח משלים או מעבר בין קופות. לא מתאים לייעוץ רפואי דחוף או מידע על תרופות.",
+    "en": "Navigate Israel's four HMOs (kupot cholim) and healthcare system for service comparisons, referrals, and coverage decisions. Use when user asks about Clalit, Maccabi, Meuhedet, Leumit, health basket, specialist referrals, supplementary insurance, or switching HMOs."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

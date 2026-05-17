@@ -1,0 +1,11 @@
+hebrew-seo-toolkit:
+  - changed-files:
+    - any-glob-to-any-file: 'hebrew-seo-toolkit/**'
+
+israeli-linkedin-strategy:
+  - changed-files:
+    - any-glob-to-any-file: 'israeli-linkedin-strategy/**'
+
+israeli-product-launch:
+  - changed-files:
+    - any-glob-to-any-file: 'israeli-product-launch/**'

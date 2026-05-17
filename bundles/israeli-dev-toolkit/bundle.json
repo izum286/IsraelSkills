@@ -1,0 +1,44 @@
+{
+  "name_en": "Israeli Dev Toolkit",
+  "name_he": "ערכת כלים למפתחים ישראלים",
+  "description_en": "Essential developer tools for building products for the Israeli market",
+  "description_he": "כלי הפיתוח שצריך כדי לבנות מוצר באמת מותאם לשוק הישראלי",
+  "icon": "🛠️",
+  "tags": ["developer", "hebrew", "rtl", "localization", "i18n"],
+  "tags_he": ["מפתחים", "עברית", "RTL", "לוקליזציה", "בינאום"],
+  "skills": [
+    { "slug": "hebrew-i18n", "repo": "skills-il/localization", "path": "hebrew-i18n" },
+    { "slug": "hebrew-rtl-best-practices", "repo": "skills-il/localization", "path": "hebrew-rtl-best-practices" },
+    { "slug": "israeli-id-validator", "repo": "skills-il/developer-tools", "path": "israeli-id-validator" },
+    { "slug": "israeli-phone-formatter", "repo": "skills-il/developer-tools", "path": "israeli-phone-formatter" },
+    { "slug": "hebrew-tailwind-preset", "repo": "skills-il/localization", "path": "hebrew-tailwind-preset" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "How do I add Hebrew support to my React or Next.js app?", "a": "The Hebrew i18n skill provides step-by-step guidance for adding Hebrew localization to React and Next.js apps, including RTL layout, font configuration, date/number formatting, and translation management." },
+      { "q": "What are the best practices for RTL layout in web development?", "a": "The Hebrew RTL Best Practices skill covers CSS logical properties, bidirectional text handling, Tailwind CSS RTL utilities, and common pitfalls when building RTL-first interfaces." },
+      { "q": "How do I validate Israeli ID numbers (Teudat Zehut) in code?", "a": "The Israeli ID Validator skill implements the Luhn-based check digit algorithm used by Israeli ID numbers. It handles edge cases like leading zeros, provides clear error messages, and works in any language." },
+      { "q": "How should I format Israeli phone numbers in my application?", "a": "The Israeli Phone Formatter skill handles all Israeli phone formats: mobile (05X), landline (02-09), toll-free (1-800), and international (+972). It normalizes input and outputs in the standard format." }
+    ],
+    "he": [
+      { "q": "איך מוסיפים תמיכה בעברית לאפליקציית React או Next.js?", "a": "הסקיל Hebrew i18n מוביל אתכם צעד אחר צעד בהוספת לוקליזציה עברית לאפליקציות React ו-Next.js: פריסת RTL, גופנים, פורמט של תאריכים ומספרים, וניהול קבצי תרגום." },
+      { "q": "מה נחשב לעבודה נכונה עם RTL בפיתוח ווב?", "a": "הסקיל Hebrew RTL Best Practices מכסה את התכונות הלוגיות של CSS, טיפול בטקסט דו-כיווני, כלי ה-RTL של Tailwind, וכל המוקשים הקטנים שצצים בבנייה של ממשק RTL-first." },
+      { "q": "איך מאמתים מספר תעודת זהות ישראלית בקוד?", "a": "הסקיל Israeli ID Validator מיישם את אלגוריתם ספרת הביקורת (מבוסס Luhn) שהמדינה משתמשת בו לתעודת זהות. הוא יודע להתמודד עם אפסים מובילים ומקרי קצה אחרים, מחזיר הודעות שגיאה ברורות ועובד בכל שפת תכנות." },
+      { "q": "איך מפרמטים מספרי טלפון ישראליים באפליקציה?", "a": "הסקיל Israeli Phone Formatter יודע לטפל בכל הפורמטים: סלולר (05X), קווי (02-09), קווי חירום וקווי שירות (1-800) ובינלאומי (+972). הוא מקבל קלט בכל צורה, מנרמל אותו ומחזיר את אותו מספר בפורמט אחד אחיד." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "הגדרת i18n בעברית", "en": "Setup Hebrew i18n" },
+      "body": { "he": "יש לי אפליקציית Next.js 14 עם App Router. תעזור לי להוסיף תמיכה מלאה בעברית: RTL, מעבר בין שפות, תרגומים ופורמט תאריכים. תן לי גם קוד לדוגמה", "en": "I have a Next.js 14 app with App Router. Help me add full Hebrew support with RTL, language switching, translations, and date formatting, include example code" }
+    },
+    {
+      "title": { "he": "אימות תעודת זהות", "en": "Validate Israeli ID" },
+      "body": { "he": "תכתוב לי פונקציה ב-TypeScript שמאמתת מספר תעודת זהות ישראלית, כולל ספרת ביקורת, אפסים מובילים וטיפול בשגיאות שמסביר למשתמש מה לא בסדר", "en": "Write me a TypeScript function that validates an Israeli ID number, including check digit and leading zeros, with clear error handling" }
+    },
+    {
+      "title": { "he": "פירמוט מספר טלפון", "en": "Format phone number" },
+      "body": { "he": "יש לי שדה טלפון בטופס שמקבל קלט חופשי. תכתוב לי פונקציה ב-JavaScript שלוקחת כל פורמט של מספר טלפון ישראלי ומחזירה אותו בפורמט אחיד", "en": "I have a phone field in a form that accepts free text input. Write me a JavaScript function that normalizes any Israeli phone number format to a single standard format" }
+    }
+  ]
+}

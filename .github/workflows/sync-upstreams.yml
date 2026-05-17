@@ -1,0 +1,70 @@
+name: Sync upstream repositories
+
+on:
+  repository_dispatch:
+    types: [sync_upstreams]
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'Source repo name to sync, or all'
+        required: false
+        default: all
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout combined repository
+        uses: actions/checkout@v4
+
+      - name: Configure git author
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Sync requested upstream sources
+        id: sync
+        run: node scripts/sync-upstreams.mjs
+        env:
+          MANUAL_SOURCE: ${{ github.event.inputs.source || '' }}
+
+      - name: Commit and push changes
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git add .
+          git commit -m "sync: update skills-il sources"
+          git push
+
+      - name: Notify Telegram success
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          UPDATED_SOURCES: ${{ steps.sync.outputs.names }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          text="IsraelSkills sync completed: ${UPDATED_SOURCES}
+          ${RUN_URL}"
+          curl -fsS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=${text}"
+
+      - name: Notify Telegram failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          text="IsraelSkills sync failed.
+          ${RUN_URL}"
+          curl -fsS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=${text}"

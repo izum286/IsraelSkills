@@ -1,0 +1,44 @@
+{
+  "name_en": "Small Business Starter",
+  "name_he": "חבילת עסק קטן: תחילת הדרך",
+  "description_en": "Essential AI skills for small business owners in Israel: invoicing, bookkeeping, payroll, payment chasing, and customer communication",
+  "description_he": "חשבוניות, ספרים, שכר, גבייה ותמיכת לקוחות: כל מה שעסק קטן צריך כדי לתפקד בלי כאב ראש",
+  "icon": "🏪",
+  "tags": ["small-business", "invoicing", "bookkeeping", "payroll", "customer-communication"],
+  "tags_he": ["עסק קטן", "חשבוניות", "הנהלת חשבונות", "שכר", "תקשורת עם לקוחות"],
+  "skills": [
+    { "slug": "israeli-e-invoice", "repo": "skills-il/accounting", "path": "israeli-e-invoice" },
+    { "slug": "israeli-bookkeeping-automation", "repo": "skills-il/accounting", "path": "israeli-bookkeeping-automation" },
+    { "slug": "israeli-payroll-calculator", "repo": "skills-il/accounting", "path": "israeli-payroll-calculator" },
+    { "slug": "israeli-client-payment-chaser", "repo": "skills-il/tax-and-finance", "path": "israeli-client-payment-chaser" },
+    { "slug": "israeli-customer-support-automator", "repo": "skills-il/communication", "path": "israeli-customer-support-automator" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "Do I need to issue electronic invoices (חשבונית מס קבלה) in Israel?", "a": "Since 2024, Israeli businesses are required to issue electronic invoices through the Tax Authority's clearance system for transactions above certain thresholds. The Israeli E-Invoice skill guides you through this process automatically, ensuring every invoice is properly cleared and legally compliant." },
+      { "q": "How does Bookkeeping Automation save me accountant hours?", "a": "The Israeli Bookkeeping Automation skill generates proper double-entry journal entries (pkudot yoman) for the most fiddly Israeli scenarios: payroll with all the statutory components, VAT inputs and outputs, asset depreciation, and revenue recognition. It does NOT do day-to-day transaction recording or bank reconciliation, you still capture transactions through your usual workflow (or pair this bundle with the Freelancer Accountant bundle's expense categorizer and receipt scanner). What it saves you is the manual journal-entry work your accountant would otherwise charge an hour for." },
+      { "q": "How does the payroll calculator handle Israeli salary components like keren hishtalmut and bituach leumi?", "a": "The Israeli Payroll Calculator knows the current rates for all Israeli payroll components: employer and employee bituach leumi contributions, keren hishtalmut, income tax brackets, and pension. It calculates net salary from gross and produces a proper pay slip (tofes 106 compatible)." },
+      { "q": "My clients are slow to pay. Can AI help me chase overdue invoices politely?", "a": "Yes. The Israeli Client Payment Chaser sends professional, polite reminders at the right intervals (in Hebrew or English), tracks which invoices are outstanding, and escalates the tone automatically when needed. It saves you the awkward conversations while maintaining good client relationships." }
+    ],
+    "he": [
+      { "q": "האם אני חייב להוציא חשבוניות אלקטרוניות בישראל?", "a": "מאז 2024, עסקים בישראל חייבים להוציא חשבוניות אלקטרוניות דרך מערכת הסליקה של רשות המסים על עסקאות שעוברות סף מסוים. הסקיל Israeli E-Invoice מריץ לכם את כל התהליך אוטומטית, כל חשבונית עוברת סליקה כחוק." },
+      { "q": "איך Bookkeeping Automation חוסך לי שעות אצל רואה החשבון?", "a": "הסקיל Israeli Bookkeeping Automation מייצר פקודות יומן בכפולה לתרחישים הכי מסובכים שיש לעסק ישראלי: שכר עם כל הרכיבים הסטטוטוריים, מע\"מ תשומות ומע\"מ עסקאות, פחת על נכסים והכרה בהכנסות. הוא לא רושם את התנועה היומית במקומכם ולא עושה התאמות בנק. את התנועות עצמן עדיין מזינים בדרך הרגילה שלכם (או דרך חבילת \"חבילת פרילנסר: הנהלת חשבונות\" שבה יש סורק קבלות וסיווג הוצאות). מה שהסקיל הזה חוסך לכם זה את עבודת פקודות היומן שרואה החשבון היה גובה עליה שעת עבודה." },
+      { "q": "איך מחשבון השכר מתמודד עם רכיבים ישראליים כמו קרן השתלמות וביטוח לאומי?", "a": "מחשבון השכר מכיר את כל השיעורים העדכניים: ביטוח לאומי של מעסיק ושל עובד, קרן השתלמות, מדרגות מס הכנסה ופנסיה. הוא מחשב לכם נטו מתוך ברוטו ומפיק תלוש שכר תקני (תואם טופס 106)." },
+      { "q": "הלקוחות שלי מאחרים בתשלום. AI יכול לעזור לי לרדוף אחרי חשבוניות באלגנטיות?", "a": "כן. הסקיל Israeli Client Payment Chaser שולח תזכורות מקצועיות ומנומסות בתזמון הנכון, בעברית או באנגלית. הוא עוקב אחרי החשבוניות הפתוחות ומחמיר את הטון אוטומטית במידת הצורך, כדי שתחסכו את השיחות הלא נעימות בלי לפגוע בקשר עם הלקוח." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "הוצאת חשבונית", "en": "Issue an invoice" },
+      "body": { "he": "תוציא חשבונית מס קבלה ל-5 שעות ייעוץ שיווקי, 500 ש\"ח לשעה, ללקוח חברת סטארט-אפ ישראלי בע\"מ. כולל פרטי תשלום ופרטי העסק שלי", "en": "Issue a tax invoice for 5 hours of marketing consulting at 500 NIS per hour for Israeli Startup Ltd. Include payment details and my business info" }
+    },
+    {
+      "title": { "he": "חישוב משכורת לעובד", "en": "Calculate payroll" },
+      "body": { "he": "יש לי עובד עם שכר ברוטו של 12,000 ש\"ח. תחשב את הנטו אחרי ניכויי ביטוח לאומי, מס הכנסה, פנסיה וקרן השתלמות, ותכין לי תלוש שכר מלא", "en": "I have an employee with a 12,000 NIS gross salary. Calculate the net pay including bituach leumi, income tax, pension, and keren hishtalmut deductions, and give me a full pay slip" }
+    },
+    {
+      "title": { "he": "תזכורת תשלום", "en": "Draft payment reminder" },
+      "body": { "he": "חשבונית מספר 1042 על סך 8,500 ש\"ח לחברת מגדל שירותים בע\"מ בפיגור של 30 יום. תכתוב לי הודעת תזכורת מקצועית אבל ישירה, שתגרום להם פשוט לשלם", "en": "Invoice 1042 for 8,500 NIS to Migdal Services Ltd is 30 days overdue. Write me a professional but firm payment reminder that will get them to pay" }
+    }
+  ]
+}

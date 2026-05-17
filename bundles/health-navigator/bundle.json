@@ -1,0 +1,45 @@
+{
+  "name_en": "Israeli Health Navigator",
+  "name_he": "ניווט במערכת הבריאות הישראלית",
+  "description_en": "Navigate Israel's healthcare system: HMOs, emergencies, mental health, elder care, and nutrition",
+  "description_he": "כל מה שצריך כדי להסתדר עם המערכת: קופות חולים, חירום, בריאות הנפש, סיעוד ותזונה",
+  "icon": "🏥",
+  "tags": ["health", "hmo", "emergency", "mental-health", "elder-care"],
+  "tags_he": ["בריאות", "קופת חולים", "חירום", "בריאות הנפש", "סיעוד"],
+  "skills": [
+    { "slug": "israeli-hmo-navigator", "repo": "skills-il/health-services", "path": "israeli-hmo-navigator" },
+    { "slug": "israeli-emergency-guide", "repo": "skills-il/health-services", "path": "israeli-emergency-guide" },
+    { "slug": "israeli-mental-health-navigator", "repo": "skills-il/health-services", "path": "israeli-mental-health-navigator" },
+    { "slug": "israeli-elder-care-navigator", "repo": "skills-il/health-services", "path": "israeli-elder-care-navigator" },
+    { "slug": "israeli-nutrition-planner", "repo": "skills-il/health-services", "path": "israeli-nutrition-planner" },
+    { "slug": "israeli-oncology-navigator", "repo": "skills-il/health-services", "path": "israeli-oncology-navigator" }
+  ],
+  "faq": {
+    "en": [
+      { "q": "What are the four HMOs in Israel and how do I choose between them?", "a": "Israel has four kupot cholim: Clalit, Maccabi, Meuhedet, and Leumit. They all provide the same basic health basket (sal briut) mandated by law, but differ in supplementary insurance packages (shaban/mushlam), specialist availability, clinic locations, and digital services. You can switch HMOs once a year during the transfer window." },
+      { "q": "What should I do in a medical emergency in Israel?", "a": "Call MDA (Magen David Adom) at 101 for ambulance dispatch. For non-life-threatening urgent care, visit a Terem clinic. Israel has 5 Level-1 trauma centers (Rambam, Sheba, Hadassah, Soroka, Rabin). ER visits have a copay unless referred by your HMO or arriving by ambulance." },
+      { "q": "How do I access mental health services through my kupat cholim?", "a": "Since the 2015 mental health reform, all psychiatric and psychological care is provided through the kupot cholim. You can get a referral for subsidized therapy (CBT, EMDR, etc.) from your primary care doctor. For crisis situations, call ERAN at 1201 or Natal for PTSD support." },
+      { "q": "How does long-term elder care work in Israel?", "a": "Bituach Leumi provides gimlat siud (long-term care benefit) based on a dependency assessment. This covers home aide hours. Additionally, kupot cholim offer private nursing care insurance (bituach siudi). For residential options, there are beit avot (nursing homes) and diur mugan (assisted living). Advance planning with yipuy koach mitmashech (enduring power of attorney) is recommended." }
+    ],
+    "he": [
+      { "q": "מה ההבדל בין ארבע קופות החולים בישראל?", "a": "בישראל יש ארבע קופות חולים: כללית, מכבי, מאוחדת ולאומית. כולן חייבות לתת בדיוק את אותו סל בריאות שנקבע בחוק, אבל הן נבדלות זו מזו בביטוחים המשלימים (שב\"ן/מושלם), בזמינות של מומחים, במיקום המרפאות ובאיכות השירותים הדיגיטליים. אגב, אפשר לעבור קופה בתקופות המעבר הקבועות בשנה." },
+      { "q": "מה עושים במקרה של חירום רפואי בישראל?", "a": "מתקשרים למד\"א ב-101 לאמבולנס. אם זה לא מסכן חיים אבל צריך טיפול מהיר, אפשר לפנות לטרם. בישראל יש חמישה מרכזי טראומה ברמה 1 (רמב\"ם, שיבא, הדסה, סורוקה, רבין). ביקור במיון כרוך בהשתתפות עצמית, חוץ מהמקרים שבהם הופניתם מהקופה או הגעתם באמבולנס." },
+      { "q": "איך מגיעים לטיפול נפשי דרך קופת החולים?", "a": "מאז רפורמת בריאות הנפש של 2015, כל הטיפול הפסיכיאטרי והפסיכולוגי ניתן דרך קופות החולים. רופא המשפחה יכול להפנות אתכם לטיפול מסובסד (CBT, EMDR וכדומה). אם אתם במצב משבר, מתקשרים לער\"ן ב-1201, ולתמיכה בפוסט-טראומה לנט\"ל." },
+      { "q": "איך עובד טיפול סיעודי בקשישים בישראל?", "a": "ביטוח לאומי משלם גמלת סיעוד על בסיס הערכת תלות, והגמלה מממנת שעות מטפל בבית. במקביל, קופות החולים מציעות ביטוח סיעודי פרטי. למי שכבר לא יכול להישאר בבית יש שתי אפשרויות עיקריות: בית אבות או דיור מוגן. כדאי להיערך מראש עם ייפוי כוח מתמשך כדי להימנע מסיבוכים בהמשך." }
+    ]
+  },
+  "prompts": [
+    {
+      "title": { "he": "השוואה בין קופות חולים", "en": "Compare HMOs" },
+      "body": { "he": "אני רוצה להשוות בין מכבי לכללית. יש לי שני ילדים ואנחנו גרים במרכז. מה עדיף מבחינת רופאי ילדים, שב\"ן וזמני המתנה למומחים?", "en": "Compare Maccabi vs Clalit for a family with two kids in central Israel. Which is better for pediatricians, supplementary insurance (shaban), and specialist wait times?" }
+    },
+    {
+      "title": { "he": "מציאת טיפול נפשי", "en": "Find mental health care" },
+      "body": { "he": "אני מחפש פסיכולוג דרך מכבי. איך מקבלים הפניה, כמה פגישות מסובסדות מגיעות לי ומה ההשתתפות העצמית בכל פגישה?", "en": "I need a psychologist through Maccabi. How do I get a referral, how many subsidized sessions am I entitled to, and what's the copay per session?" }
+    },
+    {
+      "title": { "he": "טיפול בהורה מבוגר", "en": "Caring for aging parent" },
+      "body": { "he": "אמא שלי בת 82 וצריכה עזרה יומיומית. איך מגישים בקשה לגמלת סיעוד בביטוח לאומי, ומה ההבדל בינה לבין הביטוח הסיעודי הפרטי של הקופה?", "en": "My 82-year-old mother needs daily help. How do I apply for Bituach Leumi long-term care benefit? What's the difference between gimlat siud and the HMO's private nursing insurance?" }
+    }
+  ]
+}

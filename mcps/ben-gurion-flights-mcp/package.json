@@ -1,0 +1,35 @@
+{
+  "name": "@skills-il/ben-gurion-flights-mcp",
+  "version": "1.0.1",
+  "description": "MCP server for real-time Ben Gurion Airport (TLV) flight data from the Israel Airports Authority",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ben-gurion-flights-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skills-il/mcps.git",
+    "directory": "ben-gurion-flights-mcp"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
