@@ -10,7 +10,8 @@ const manualSource = (process.env.MANUAL_SOURCE || '').trim();
 const outputPath = process.env.GITHUB_OUTPUT;
 
 function run(command, args, options = {}) {
-  return execFileSync(command, args, { stdio: 'pipe', encoding: 'utf8', ...options }).trim();
+  const output = execFileSync(command, args, { stdio: 'pipe', encoding: 'utf8', ...options });
+  return typeof output === 'string' ? output.trim() : '';
 }
 
 function parseDispatchTargets() {
