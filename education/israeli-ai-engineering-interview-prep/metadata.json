@@ -1,0 +1,42 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "education",
+  "tags": {
+    "he": [
+      "הכנה-לראיון",
+      "ראיונות-AI",
+      "הנדסת-AI",
+      "LLM",
+      "RAG",
+      "סוכנים",
+      "קריירה"
+    ],
+    "en": [
+      "interview-prep",
+      "ai-interviews",
+      "ai-engineering",
+      "llm",
+      "rag",
+      "agents",
+      "career"
+    ]
+  },
+  "display_name": {
+    "he": "הכנה לראיונות AI Engineering בישראל",
+    "en": "Israeli AI Engineering Interview Prep"
+  },
+  "display_description": {
+    "he": "הכנה לראיונות לתפקידי AI Engineer, GenAI Engineer, LLM Engineer ו-Applied AI / AI Platform Engineer בחברות הייטק ישראליות. כיסוי תהליכי גיוס ספציפיים (AI21 Labs, Lightricks, Tabnine, Pinecone, NVIDIA Israel, Wix AI, Monday AI), system design ל-RAG וסוכנים, מטלות בית טיפוסיות, eval frameworks, סוגיות עלות וביצועים, prompt injection וגardrails, וטיפול בעברית במוצרי LLM. השתמשו לפני ראיון על תפקיד שעוסק באינטגרציה של LLM בפרודקשן. אל תשתמשו לתפקידי ML research, אימון מודלים מאפס או Data Science קלאסי.",
+    "en": "Prepare for AI Engineer, GenAI Engineer, LLM Engineer, and Applied AI / AI Platform Engineer interviews at Israeli tech companies. Covers company-specific processes (AI21 Labs, Lightricks, Tabnine, Pinecone, NVIDIA Israel, Wix AI, Monday AI), system design for RAG and agents, typical take-home assignments, eval frameworks, cost and latency optimization, prompt injection and guardrails, and Hebrew-language considerations in LLM products. Use before interviewing for a role focused on integrating LLMs into production. Do NOT use for ML research, model training from scratch, or classical Data Science roles."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "gemini-cli"
+  ]
+}
