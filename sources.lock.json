@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-05-18T18:00:33.292Z",
+  "generatedAt": "2026-05-19T00:00:31.846Z",
   "sources": [
     {
       "branch": "master",
@@ -31,7 +31,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "a34a4889efb625707de601fb1b00f98263274f16"
+      "lastSyncedSha": "f1db03ef850766cfa09d15bc7aa0ae5cd8822123",
+      "lastSyncedAt": "2026-05-19T00:00:31.846Z"
     },
     {
       "branch": "master",
@@ -49,8 +50,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "d7968003d6f9c42fe9c4768896c86a94c4d6f3fc",
-      "lastSyncedAt": "2026-05-18T18:00:33.292Z"
+      "lastSyncedSha": "5a2e4735fd82fdbf59c52ae2879a8351a157ad33",
+      "lastSyncedAt": "2026-05-19T00:00:31.846Z"
     },
     {
       "branch": "master",
