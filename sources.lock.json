@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-05-20T03:01:16.586Z",
+  "generatedAt": "2026-05-20T15:01:17.705Z",
   "sources": [
     {
       "branch": "master",
@@ -20,8 +20,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "2755efeb3898695902bcaa737185d287fe3e9f20",
-      "lastSyncedAt": "2026-05-20T03:01:16.586Z"
+      "lastSyncedSha": "9e77874e4361b850ea159e01c9a6a1132acf1e88",
+      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
     },
     {
       "branch": "master",
@@ -52,15 +52,15 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "6bffb441d853838d34df0ecfd313bc0cde2a6c41",
-      "lastSyncedAt": "2026-05-20T03:01:16.586Z"
+      "lastSyncedSha": "d8cad830e31ebcdabc0c3ba2c24faa25d90c0702",
+      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
     },
     {
       "branch": "master",
       "name": "health-services",
       "url": "https://github.com/skills-il/health-services",
-      "lastSyncedSha": "30382240760b83f90f549dcc1c61c755a79f4e31",
-      "lastSyncedAt": "2026-05-20T03:01:16.586Z"
+      "lastSyncedSha": "a5043a0a1117b475b9cc66d569ad5a035c7af4fe",
+      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
     },
     {
       "branch": "master",
@@ -98,8 +98,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "9b263321e4a6545ddd831b7906db1166db977f4c",
-      "lastSyncedAt": "2026-05-20T03:01:16.586Z"
+      "lastSyncedSha": "5171fe5621c1778a073370e7c6b9c76c8e41dad7",
+      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
     },
     {
       "branch": "main",
@@ -111,8 +111,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "5608b8913bcdcec23cf4f10f4c70c22549f2528c",
-      "lastSyncedAt": "2026-05-19T15:00:42.504Z"
+      "lastSyncedSha": "30848b62704037cc0e7306c2b0f346417cb43e5b",
+      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
     }
   ]
 }
