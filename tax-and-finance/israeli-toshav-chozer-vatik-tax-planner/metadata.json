@@ -23,7 +23,21 @@
   "author": "skills-il",
   "version": "1.0.0",
   "category": "tax-and-finance",
-  "supported_agents": ["claude", "chatgpt", "cursor", "codex", "gemini"],
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus"
+  ],
   "openclaw": false,
   "volatility": "legislative",
   "authoritative_sources": [
