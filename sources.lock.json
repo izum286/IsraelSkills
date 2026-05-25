@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-05-24T00:00:57.389Z",
+  "generatedAt": "2026-05-25T21:01:02.034Z",
   "sources": [
     {
       "branch": "master",
@@ -20,8 +20,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "9e77874e4361b850ea159e01c9a6a1132acf1e88",
-      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
+      "lastSyncedSha": "afa14c3f1e844bca7cbb7ed512cf35f8d2271521",
+      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
     },
     {
       "branch": "master",
@@ -40,13 +40,15 @@
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "abfb0196c7a5b9bdab4e1cd88a2992a1522c46d1"
+      "lastSyncedSha": "3f7a9845c094e24bba1198e627d4e0cb3a004b68",
+      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
     },
     {
       "branch": "master",
       "name": "food-and-dining",
       "url": "https://github.com/skills-il/food-and-dining",
-      "lastSyncedSha": "2f5be91ddf4fd3c2270d8920755dd6f2f1225338"
+      "lastSyncedSha": "4c847e8a301db1e9b79f091ad57bfe397dfc63d8",
+      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
     },
     {
       "branch": "master",
@@ -59,8 +61,8 @@
       "branch": "master",
       "name": "health-services",
       "url": "https://github.com/skills-il/health-services",
-      "lastSyncedSha": "4086522be717929ea527c05fd1f5344786ca448e",
-      "lastSyncedAt": "2026-05-24T00:00:57.389Z"
+      "lastSyncedSha": "76491386f7e925209cf9793eb0c5b5fac415e969",
+      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
     },
     {
       "branch": "master",
@@ -80,7 +82,8 @@
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "54cc9a417765f1024da15ebbca03d446bc9d26b1"
+      "lastSyncedSha": "6e2b615f688ec5021cb6e5842290ca919af146e2",
+      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
     },
     {
       "branch": "master",
