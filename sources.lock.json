@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-05-28T21:00:27.841Z",
+  "generatedAt": "2026-05-29T00:00:25.191Z",
   "sources": [
     {
       "branch": "master",
@@ -20,8 +20,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "afa14c3f1e844bca7cbb7ed512cf35f8d2271521",
-      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
+      "lastSyncedSha": "81de99c15a77fe37cd3990891e2ed2d3d1f3cc33",
+      "lastSyncedAt": "2026-05-29T00:00:25.191Z"
     },
     {
       "branch": "master",
@@ -33,15 +33,15 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "67cf2bc7ef1c2f1d84132596ea936338396f1bae",
-      "lastSyncedAt": "2026-05-20T21:01:09.587Z"
+      "lastSyncedSha": "35d8d1d202e3b7ec71ad09d14647d18d26023b4b",
+      "lastSyncedAt": "2026-05-29T00:00:25.191Z"
     },
     {
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "3f7a9845c094e24bba1198e627d4e0cb3a004b68",
-      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
+      "lastSyncedSha": "7779d45345e9d8ded238411b308dec156c695f1e",
+      "lastSyncedAt": "2026-05-29T00:00:25.191Z"
     },
     {
       "branch": "master",
@@ -102,8 +102,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "5171fe5621c1778a073370e7c6b9c76c8e41dad7",
-      "lastSyncedAt": "2026-05-20T15:01:17.705Z"
+      "lastSyncedSha": "4a3368a8eced64a4cd010606de87aecd588e7692",
+      "lastSyncedAt": "2026-05-29T00:00:25.191Z"
     },
     {
       "branch": "main",
