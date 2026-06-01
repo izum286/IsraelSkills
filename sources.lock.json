@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-05-29T00:00:25.191Z",
+  "generatedAt": "2026-06-01T00:00:56.845Z",
   "sources": [
     {
       "branch": "master",
@@ -20,8 +20,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "81de99c15a77fe37cd3990891e2ed2d3d1f3cc33",
-      "lastSyncedAt": "2026-05-29T00:00:25.191Z"
+      "lastSyncedSha": "8d12b12e47ad5b9a09ba42e1c7f1208025a42a63",
+      "lastSyncedAt": "2026-06-01T00:00:56.845Z"
     },
     {
       "branch": "master",
@@ -82,8 +82,8 @@
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "6e2b615f688ec5021cb6e5842290ca919af146e2",
-      "lastSyncedAt": "2026-05-25T21:01:02.034Z"
+      "lastSyncedSha": "eaaa07ca49431c6beb01737600e9935aff1ba50f",
+      "lastSyncedAt": "2026-06-01T00:00:56.845Z"
     },
     {
       "branch": "master",
@@ -116,8 +116,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "10f4e415455e1fcfd1bfd2c46824575c4ff8493a",
-      "lastSyncedAt": "2026-05-26T15:01:07.136Z"
+      "lastSyncedSha": "3be701c587794adbc591541de9f4ec63ad838b30",
+      "lastSyncedAt": "2026-06-01T00:00:56.845Z"
     }
   ]
 }
