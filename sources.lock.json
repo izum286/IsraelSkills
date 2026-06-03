@@ -1,13 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-02T03:01:12.759Z",
+  "generatedAt": "2026-06-03T21:00:53.655Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "16806b259d7f72d999ebc9016939f224b2e13fd0"
+      "lastSyncedSha": "dcf81844a73d16cbacf86e5a98c1c937d57af92c",
+      "lastSyncedAt": "2026-06-03T21:00:53.655Z"
     },
     {
       "branch": "master",
