@@ -1,6 +1,6 @@
 {
   "author": "skills-il",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "category": "tax-and-finance",
   "tags": {
     "he": [
@@ -34,7 +34,7 @@
     "claude-code",
     "cursor",
     "claude-desktop",
-    "openai-codex",
+    "codex",
     "github-copilot"
   ]
 }
