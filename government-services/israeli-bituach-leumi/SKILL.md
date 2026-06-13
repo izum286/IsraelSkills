@@ -196,6 +196,62 @@ NI is collected on income up to a monthly cap, with two brackets:
 
 Self-employed pay both shares (employee + employer-equivalent) and cannot claim unemployment. They can claim every other benefit. Verify rates against the live BTL pages (`btl.gov.il/Insurance/.../rates.aspx`) at filing time, rates can shift mid-year on amendment.
 
+#### Employee Rates Vary by Age and Pension Status (2026)
+
+The 4.27% / 12.17% above is ONLY the standard employee aged 18 to retirement. The amount actually deducted from an employee's salary changes with age and old-age-pension status. Applying the standard rate to a minor or a working pensioner is a common and material error (it over-charges them by the whole deduction).
+
+| Employee category | Employee deduction, reduced (up to 7,703) | Employee deduction, full (7,703 to 51,910) |
+|---|---|---|
+| Aged 18 to retirement age (standard) | 1.04% NI + 3.23% health = **4.27%** | 7.0% NI + 5.17% health = **12.17%** |
+| Under 18 | **0%** (employer pays 0.61% / 2.12%, employee nothing) | **0%** |
+| Receiving old-age pension (kitzbat azrach vatik), any age | **0%** (employer still pays 0.61% / 2.12%) | **0%** |
+| Reached retirement age, under 70, NOT yet receiving old-age pension (men 67-70) | 0.61% NI + 3.23% health = **3.93%** | 4.86% NI + 5.17% health = **10.03%** |
+| Woman between her retirement age and 67, NOT receiving old-age pension | **3.95%** | **10.24%** |
+| Recipient of work-injury or general-disability pension (75%+/100%, with annual BTL confirmation) | 0% NI + 3.23% health = **3.23%** (health only, NI exempt) | 0% NI + 5.17% health = **5.17%** |
+| Soldier in regular service, organ donor, treaty-country foreign resident | 1.04% NI only (health exempt) | 7.0% NI only |
+
+- The employer share (4.51% / 7.60%) does NOT change with the employee's age, only the employee deduction does (and for under-18 / pensioner the employer keeps paying its reduced 0.61% / 2.12%).
+- Recently-naturalized residents (first became resident over age 62) and controlling shareholders of a closely-held company (ba'al shlita) have their own slightly different rows, verify on the live page.
+- Source: `btl.gov.il/Insurance/Rates/Pages/לעובדים שכירים.aspx` (employee rate table, 2026 figures effective 01.01.2026; rates unchanged from 2025 per the BTL 2026 circular).
+
+#### Self-Employed Rates Also Vary by Age and Pension Status
+
+The 7.7% / 18% above is the STANDARD self-employed rate (aged 18 to retirement, not receiving old-age pension). Like employees, a self-employed person who is a minor, who receives an old-age pension, or who reached retirement age pays a reduced National Insurance rate (the health component continues). Do not apply the flat 7.7% / 18% to a self-employed pensioner. Verify the exact reduced rate for the specific age and pension status on `btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx`.
+
+#### Multiple Employers and Coordination (Te'um Dmei Bituach)
+
+Each employer applies the reduced-rate bracket (the lower 4.27% up to 7,703) to the salary IT pays. An employee with two or more employers (or salary plus an early pension) therefore gets the reduced bracket applied more than once and is over-deducted. The rule: the secondary employer (and an early-pension payer) must deduct at the FULL rate (12.17%) from the first shekel, UNLESS the employee files a coordination request (te'um dmei bituach). File te'um through the secondary employer, or claim a refund from BTL for the over-deducted amount after year-end. This is one of the most common over-payments for people with a second job or a gig plus a salary.
+
+#### Household-Help Employers (Ma'asik Oved Meshek Bayit)
+
+A private individual who employs a domestic worker (cleaner, nanny, caregiver, gardener) is a household employer and must register with BTL and pay contributions on the worker's wage, reported and paid quarterly (not through a monthly payslip system). For a domestic worker aged 18 to retirement (2026): the employer pays **6.05%** National Insurance (0% health on the employer side) and the worker's share is **2.8%** (1.8% NI + 1% health), total **8.85%** of the wage. For a domestic worker under 18 or receiving an old-age pension, the employer pays a reduced **3.6%**. Register once via the BTL household-employer service. Source: `btl.gov.il/Insurance/Rates/Pages/עובד משק בית.aspx`.
+
+### Non-Working Residents and Non-Work (Passive) Income (2026)
+
+A working-age resident (18 to retirement age) who is NOT salaried, NOT self-employed, and NOT an exempt non-working spouse still owes NI and health insurance on their own account. The base table below applies to that person only. Read the exemptions and the coordination rule that follow, because they change the answer for several common cases (getting them wrong is the most frequent error here).
+
+| Situation (base case: own account, no work income) | Monthly charge (2026) |
+|---|---|
+| Not working, no income | **Minimum 266 NIS/month** (143 NIS NI + 123 NIS health) |
+| Non-work (passive) income up to 3,442 NIS/month | Exempt from the rate, but the 266 minimum still applies |
+| Non-work income 3,442 to 7,703 NIS (reduced tier) | 6.92% NI + 5.17% health = **12.09%** on the amount above 3,442 |
+| Non-work income 7,703 to 51,910 NIS (full tier) | 7.0% NI + 5.17% health = **12.17%** |
+
+"Non-work income" (הכנסה שלא מעבודה) means passive income such as rent, dividends, and interest. The first 3,442 NIS/month is exempt; rates apply only to the amount above it. The 266 NIS minimum applies as a floor, so a non-working resident pays the greater of the passive-income calculation or 266 NIS/month. BTL sends a quarterly advance-payment book (pinkas mikdamot) for non-employees.
+
+**Exemptions and exceptions (these OVERRIDE the base table, do not apply the table to these people):**
+
+| Who | Treatment |
+|---|---|
+| Non-working spouse (עקרת בית, or a non-working partner of an insured resident, including common-law and same-sex marriage) | **Fully exempt, pays 0** NI and health on their own account. Granted automatically in most cases; otherwise reported via Form 673 (spouse-exemption declaration) or the Form 6101 multi-year declaration. Lumping this person under the 266 minimum is the single most common mistake. |
+| Old-age pension recipient / past retirement age | Special treatment, NOT the flat table. For benefit recipients, non-work income up to **688 NIS/month (2026)** is exempt, and the NI portion generally does not apply to a pensioner's income (health may still apply). Verify the exact split with BTL before quoting a number. |
+| Person with BOTH work income (salary or self-employment) AND passive income | The 3,442 NIS exemption does NOT stack on top of work income. Work income consumes the exemption, so passive income is charged separately (often from the first shekel for higher earners). This is a coordination calculation, do not treat passive income as exempt just because it is below 3,442. |
+| New immigrant (oleh) in the early residency window, full-time student, or resident working abroad for a foreign employer | Special rules apply (oleh reductions, bilateral social-security treaty coordination for a foreign employer). Treat as a separate case, not the base table. |
+
+- Under-18s are not separately liable; coverage is through the household.
+- The 266 minimum and the 3,442 / 688 thresholds are average-wage-indexed and update each January and July.
+- Source: `btl.gov.il/Insurance/National Insurance/Pages/מי פטור מתשלום דמי ביטוח לאומי.aspx` (exemptions), `btl.gov.il/Insurance/National Insurance/type_list/NotWorking/Pages/ScomNotWorking.aspx` (minimum), `btl.gov.il/Insurance/Rates` (non-working and non-work-income), and kolzchut "פטור מתשלום דמי ביטוח לאומי", 2026 figures effective 01.01.2026.
+
 ## Digital Channels
 
 1. **Personal area (preferred):** https://ps.btl.gov.il, most claims have full digital flows; the form-PDF is auto-generated from the wizard.
