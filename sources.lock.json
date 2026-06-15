@@ -1,14 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-14T03:00:17.193Z",
+  "generatedAt": "2026-06-15T03:00:26.577Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "d0624b7797eb78e0b3cc38efc6d75cf4a082c155",
-      "lastSyncedAt": "2026-06-14T03:00:17.193Z"
+      "lastSyncedSha": "9f4a69a7f070d3524781b99e4da33b2da6aed45f",
+      "lastSyncedAt": "2026-06-15T03:00:26.577Z"
     },
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "35d8d1d202e3b7ec71ad09d14647d18d26023b4b",
-      "lastSyncedAt": "2026-05-29T00:00:25.191Z"
+      "lastSyncedSha": "5874e70e68af932082564e1d4cfa51cc292998c9",
+      "lastSyncedAt": "2026-06-15T03:00:26.577Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "b04fb7f409065d0c1b1d08339543d4b4e7d7659c",
-      "lastSyncedAt": "2026-06-04T00:00:46.788Z"
+      "lastSyncedSha": "bc252979e9016d8445127da80659158717e9a6d9",
+      "lastSyncedAt": "2026-06-15T03:00:26.577Z"
     },
     {
       "branch": "master",
