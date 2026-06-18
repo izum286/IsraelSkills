@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-18T15:00:28.809Z",
+  "generatedAt": "2026-06-18T18:00:27.905Z",
   "sources": [
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "090e04553881f2fa238302be113d3fd0a2f3b142",
-      "lastSyncedAt": "2026-06-17T00:00:33.869Z"
+      "lastSyncedSha": "37786e392f59a915951cf11cb90937ec5b551249",
+      "lastSyncedAt": "2026-06-18T18:00:27.905Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "fc507ceb80e0588c4145ea5b6bc023f070355d2b",
-      "lastSyncedAt": "2026-06-17T00:00:33.869Z"
+      "lastSyncedSha": "4454cb00fe76cdf065abed3c85e8cf9bd8c867aa",
+      "lastSyncedAt": "2026-06-18T18:00:27.905Z"
     },
     {
       "branch": "master",
