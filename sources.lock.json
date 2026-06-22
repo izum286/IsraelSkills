@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-22T18:00:33.657Z",
+  "generatedAt": "2026-06-22T21:00:33.839Z",
   "sources": [
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "0939359535a0890843ddb330a8fc41aacddb6727",
-      "lastSyncedAt": "2026-06-21T21:00:32.370Z"
+      "lastSyncedSha": "ed868f9ee6f486b28e80ea847e366677f23a1bff",
+      "lastSyncedAt": "2026-06-22T21:00:33.839Z"
     },
     {
       "branch": "master",
@@ -76,15 +76,15 @@
       "branch": "master",
       "name": "localization",
       "url": "https://github.com/skills-il/localization",
-      "lastSyncedSha": "f8826dfe5c725d3a080e93e490ee6fec612044a9",
-      "lastSyncedAt": "2026-06-22T18:00:33.657Z"
+      "lastSyncedSha": "1d8183d4129f5472e5213b43cd2e4ff1930d7e56",
+      "lastSyncedAt": "2026-06-22T21:00:33.839Z"
     },
     {
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "a4d9f7c69e983ec5597714d6e674363c6ba984f7",
-      "lastSyncedAt": "2026-06-02T03:01:12.759Z"
+      "lastSyncedSha": "754eb2e490a86223d75f79ab6a0148d032c61228",
+      "lastSyncedAt": "2026-06-22T21:00:33.839Z"
     },
     {
       "branch": "master",
