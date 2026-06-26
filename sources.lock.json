@@ -1,14 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-26T00:00:29.703Z",
+  "generatedAt": "2026-06-26T03:00:26.636Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "91bc6bcb9924a141d3307c9c4ed8a2ff27f5cc33",
-      "lastSyncedAt": "2026-06-18T15:00:28.809Z"
+      "lastSyncedSha": "a2fe831778d971d41e2c7c81270bd59db622271e",
+      "lastSyncedAt": "2026-06-26T03:00:26.636Z"
     },
     {
       "branch": "master",
@@ -34,15 +34,15 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "ed868f9ee6f486b28e80ea847e366677f23a1bff",
-      "lastSyncedAt": "2026-06-22T21:00:33.839Z"
+      "lastSyncedSha": "f6ae51799f5fc7b540e6bec7604bb4a1ab7bf23a",
+      "lastSyncedAt": "2026-06-26T03:00:26.636Z"
     },
     {
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "0e602fc817ffb2109b2211516bf28a69b5fe32de",
-      "lastSyncedAt": "2026-06-07T12:00:28.649Z"
+      "lastSyncedSha": "6c11ee774024dc586bc048a34e7065bf9ff322b5",
+      "lastSyncedAt": "2026-06-26T03:00:26.636Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "cccfa3618c0f0131d2a1bd2818ab820f9ec84542",
-      "lastSyncedAt": "2026-06-23T03:00:28.467Z"
+      "lastSyncedSha": "b412405f7968d8d7997ca63ab3bff50f8c7de92e",
+      "lastSyncedAt": "2026-06-26T03:00:26.636Z"
     },
     {
       "branch": "master",
@@ -117,8 +117,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "1b73ff87b5b3287f975f28cf7e4df6f8fb221def",
-      "lastSyncedAt": "2026-06-19T00:00:26.293Z"
+      "lastSyncedSha": "c4834c419c0689bb85facfe0f0086b7cf88b83e7",
+      "lastSyncedAt": "2026-06-26T03:00:26.636Z"
     }
   ]
 }
