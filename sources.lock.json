@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-23T03:00:28.467Z",
+  "generatedAt": "2026-06-26T00:00:29.703Z",
   "sources": [
     {
       "branch": "master",
@@ -83,8 +83,8 @@
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "5d7141d85c5192bab8ade942c1aebba042047a84",
-      "lastSyncedAt": "2026-06-23T00:00:26.816Z"
+      "lastSyncedSha": "1ed9f8ee80c9971aea557db7ffad5f89e7eb407a",
+      "lastSyncedAt": "2026-06-26T00:00:29.703Z"
     },
     {
       "branch": "master",
