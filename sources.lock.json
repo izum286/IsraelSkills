@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-06-29T03:01:13.041Z",
+  "generatedAt": "2026-06-29T21:01:07.945Z",
   "sources": [
     {
       "branch": "master",
@@ -76,8 +76,8 @@
       "branch": "master",
       "name": "localization",
       "url": "https://github.com/skills-il/localization",
-      "lastSyncedSha": "2cd7c72b0601450827c21d67cc90cca018a777a7",
-      "lastSyncedAt": "2026-06-29T03:01:13.041Z"
+      "lastSyncedSha": "fdbfe02277a03c10b534a8fb74e223fcfdf8516e",
+      "lastSyncedAt": "2026-06-29T21:01:07.945Z"
     },
     {
       "branch": "master",
@@ -103,8 +103,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "bced7feda96e37d97a785e8a439d4f1422b625ad",
-      "lastSyncedAt": "2026-06-29T03:01:13.041Z"
+      "lastSyncedSha": "0ce64589a0295c2dbd2244279cc1918815a2ed29",
+      "lastSyncedAt": "2026-06-29T21:01:07.945Z"
     },
     {
       "branch": "main",
