@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-07-05T00:00:46.621Z",
+  "generatedAt": "2026-07-06T12:01:08.875Z",
   "sources": [
     {
       "branch": "master",
@@ -55,8 +55,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "f87f2ee8cda44a0e353b24dc814cc75ed1e32a13",
-      "lastSyncedAt": "2026-06-29T03:01:13.041Z"
+      "lastSyncedSha": "3f8a093bc0b8cb7ff9d06619287b15486f926d50",
+      "lastSyncedAt": "2026-07-06T12:01:08.875Z"
     },
     {
       "branch": "master",
