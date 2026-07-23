@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-07-22T00:00:51.894Z",
+  "generatedAt": "2026-07-23T00:00:47.043Z",
   "sources": [
     {
       "branch": "master",
@@ -62,8 +62,8 @@
       "branch": "master",
       "name": "health-services",
       "url": "https://github.com/skills-il/health-services",
-      "lastSyncedSha": "f87be5fb24bac03ccbe3edc0174a8255d2273f96",
-      "lastSyncedAt": "2026-07-21T00:00:54.334Z"
+      "lastSyncedSha": "d1b18a5ff5c52ec1faa3093bc8f1d7643e877461",
+      "lastSyncedAt": "2026-07-23T00:00:47.043Z"
     },
     {
       "branch": "master",
