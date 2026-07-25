@@ -6,7 +6,7 @@ Estimates tax credits for Israeli combat reserve duty (miluim) based on
 the number of combat service days in a given tax year.
 
 Amendment 283 to the Income Tax Ordinance (Section 39B), effective
-January 1, 2026, introduced a 17-tier graduated credit system for
+January 1, 2026, introduced a 15-tier graduated credit system for
 combat reservists (lochamim) for tax years 2026-2027:
 
   - Under 30 days, or non-combat: no Amendment 283 credit (0)
@@ -151,7 +151,7 @@ def main():
         description=(
             "Calculate estimated miluim (reserve duty) tax credits based on "
             "combat days served and monthly income for the 2026-2027 tax years. "
-            "Uses the 17-tier Amendment 283 system (Section 39B)."
+            "Uses the 15-tier Amendment 283 system (Section 39B)."
         ),
         epilog=(
             "Examples:\n"
@@ -285,8 +285,12 @@ def main():
     # How to claim
     print(f"\n  How to Claim:")
     print(f"  {'=' * 50}")
-    print(f"  1. Obtain service confirmation (ishur sherut miluim) from IDF")
-    print(f"  2. Submit Form 101 (tofes 101) to employer")
+    print(f"  NOTE: the credit is given in the tax year AFTER the service year.")
+    print(f"        Service in 2026 credits in 2027, not in 2026.")
+    print(f"  1. Obtain BOTH the service confirmation (ishur sherut miluim)")
+    print(f"     AND the combat confirmation (ishur lochem) from the IDF.")
+    print(f"     A claim without the ishur lochem is rejected.")
+    print(f"  2. Submit Form 101 (tofes 101, part het section 16) to employer")
     print(f"     OR file directly with Rashut HaMisim (Tax Authority)")
     print(f"  3. Credits applied to monthly payroll or as annual refund")
     print(f"  4. Self-employed: claim through annual tax filing")
