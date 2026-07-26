@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-07-26T18:00:22.915Z",
+  "generatedAt": "2026-07-26T21:00:23.828Z",
   "sources": [
     {
       "branch": "master",
@@ -55,8 +55,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "9736a27ebcb50cd5dbff901e82a4274877767bd3",
-      "lastSyncedAt": "2026-07-26T00:00:26.020Z"
+      "lastSyncedSha": "c38d23b9cc57496f84a27be7b36a3dca7b6b1f4f",
+      "lastSyncedAt": "2026-07-26T21:00:23.828Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "d6c6abdd593d6c2514fc71ec326caa07d7d602a9",
-      "lastSyncedAt": "2026-07-18T03:01:17.520Z"
+      "lastSyncedSha": "e780d3efe4f8c3855aed01d5f60a3512978965a6",
+      "lastSyncedAt": "2026-07-26T21:00:23.828Z"
     },
     {
       "branch": "master",
