@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-07-26T03:00:25.697Z",
+  "generatedAt": "2026-07-26T06:00:26.204Z",
   "sources": [
     {
       "branch": "master",
@@ -117,8 +117,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "f1dfe0cb90b5e0bfbf11255623d88631e7760b75",
-      "lastSyncedAt": "2026-07-26T03:00:25.697Z"
+      "lastSyncedSha": "79ab2ccb5d0a779a6bddb51fc5a9550fa5641730",
+      "lastSyncedAt": "2026-07-26T06:00:26.204Z"
     }
   ]
 }
