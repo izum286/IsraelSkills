@@ -32,8 +32,9 @@ Equipment such as computers, monitors, and office furniture is a **depreciable a
 
 | Category EN | Category HE | Deduction Rate | Notes |
 |-------------|-------------|----------------|-------|
-| Meals & Entertainment | ארוחות ואירוח | 80% | Business meals with clients or partners |
-| Car Expenses | הוצאות רכב | 45% or fixed | Fuel, maintenance, insurance, parking. Alternative: fixed deduction per km |
+| Light refreshments on the premises | כיבוד קל בבית העסק | 80% | Coffee, cold drinks, light refreshments consumed AT the place of business |
+| Hosting / entertainment | אירוח | Generally 0% | Taking a client to a restaurant is generally not deductible. A narrow exception exists for hosting a guest from abroad |
+| Car Expenses | הוצאות רכב | Higher of 45% or upkeep minus שווי שימוש | Fuel, maintenance, insurance, parking. The test is the HIGHER of the two, in the taxpayer's favour. There is no per-kilometre deduction regime for the self-employed in Israel |
 | Home Office | משרד ביתי | Proportional | Based on room area / total apartment area |
 | Phone | טלפון | Proportional | Business-use portion only. If separate business line, 100% |
 | Internet | אינטרנט | Proportional | Business-use portion. If business-only connection, 100% |
@@ -54,14 +55,15 @@ Equipment such as computers, monitors, and office furniture is a **depreciable a
 - Below the ceiling: "Osek Patur" (exempt dealer) - does not charge VAT on income and cannot reclaim input VAT on expenses. Issues a receipt or "cheshbonit iska" with no VAT line. Still tracks income and expenses for the annual income-tax return.
 - Above the ceiling: "Osek Murshe" (authorized dealer) - must charge VAT, may reclaim input VAT, and files periodic VAT returns. Some professions (lawyers, doctors, architects, consultants and similar) must register as osek murshe regardless of turnover.
 - An osek patur who crosses the ceiling must convert to osek murshe.
-- Reporting frequency: Bi-monthly (every 2 months) for businesses with annual turnover at or below NIS 1,520,000
-- Larger businesses (annual turnover over NIS 1,520,000): Monthly VAT reporting. This filing-frequency threshold updates on January 1 each year; confirm the current figure on the Tax Authority site. Do not confuse it with the separate detailed-reporting (דיווח מפורט) obligation, which applies at a different, higher turnover level.
+- Reporting frequency: Bi-monthly (every 2 months) for businesses with turnover at or below NIS 1,775,000 (as of 1 January 2026), measured over the determining year (12 consecutive months ending 31 August of the preceding tax year)
+- Larger businesses (turnover over NIS 1,775,000): Monthly VAT reporting.
+- **Detailed reporting (דיווח מפורט, PCN874) is a SEPARATE obligation with a much LOWER threshold. Do not conflate the two.** From 1 January 2026 a self-employed individual with annual turnover above NIS 500,000 (before VAT) must file it; companies and partnerships with a corporate partner came in from September 2025. It itemises every invoice rather than reporting totals, and must reconcile exactly with the periodic VAT return. Double-entry bookkeeping can trigger it independently of turnover. This filing-frequency threshold updates on January 1 each year; confirm the current figure on the Tax Authority site. Do not confuse it with the separate detailed-reporting (דיווח מפורט) obligation, which applies at a different, higher turnover level.
 
 ## Tax Invoice and Allocation Number (Mispar Haktzaa)
 
 A compliant Israeli tax invoice (cheshbonit mas) must show: the "cheshbonit mas" header and a running invoice number, the seller's business name and VAT/business ID, the customer's name, the invoice date, a description of goods or services, and (for an osek murshe) the amount before VAT, the VAT amount, and the total including VAT.
 
-Israel's continuous-transaction-control model requires an allocation number (mispar haktzaa) from the Tax Authority's platform for tax invoices at or above a threshold, before the buyer can deduct input VAT. As of 2026 the threshold steps down: invoices of **NIS 10,000 or more** (before VAT) from January 1, 2026, and **NIS 5,000 or more** (before VAT) from June 1, 2026. The supplier obtains the allocation number through their invoicing software and records it on the invoice.
+Israel's continuous-transaction-control model requires an allocation number (mispar haktzaa) from the Tax Authority's platform for tax invoices at or above a threshold, before the buyer can deduct input VAT. **Threshold in force: NIS 5,000 or more (before VAT), effective 1 June 2026.** It stepped down during 2026, from NIS 10,000 on 1 January to NIS 5,000 on 1 June. The threshold has been lowered repeatedly since the regime began, so verify the current figure before relying on it. The supplier obtains the allocation number through their invoicing software and records it on the invoice.
 
 ## Common Invoicing Services in Israel
 
@@ -84,7 +86,7 @@ Israel's continuous-transaction-control model requires an allocation number (mis
 | Apr 30 | ריכוז שנתי 856 (ניכויים) | Form 856 annual withholding summary |
 | May 15 | דיווח מע"מ מרץ-אפר | VAT report Mar-Apr |
 | Jul 15 | דיווח מע"מ מאי-יוני | VAT report May-Jun |
-| Jul 31 | מקדמות מס - מחצית 1 | Tax advance - H1 |
+
 | Sep 15 | דיווח מע"מ יולי-אוג | VAT report Jul-Aug |
 | Nov 15 | דיווח מע"מ ספט-אוק | VAT report Sep-Oct |
 
@@ -93,3 +95,34 @@ Note on Form 126: Form 126 is the annual employer-withholding reconciliation for
 ## Document Retention
 
 Israeli bookkeeping rules require a business to keep its books and all supporting documents (invoices, receipts, bank statements) for at least **7 years** from the end of the tax year, or **6 years** from the date the annual return was filed, whichever is later. After 7 years from issuance the documents generally lose their legal validity. CSV backups are convenience copies, not a substitute for retaining the original source documents. Archive backups in dated folders and keep originals for the full retention period.
+
+## Input VAT deductibility is a SEPARATE question from income-tax deductibility
+
+The percentages above are income-tax deduction rates. Whether the VAT on the same
+expense can be reclaimed as input VAT is governed by its own rules, and the two
+answers frequently differ. The sheet has one VAT column, so an agent that just sums
+it will over-reclaim. Flag these three cases before the user files:
+
+| Expense | Input VAT treatment |
+|---|---|
+| Purchase or import of a private vehicle (including a commercial vehicle up to 3,500 kg) | **Not deductible at all** under Regulation 14(a), even where the vehicle is used exclusively for the business. A closed exception list covers car dealers, driving schools, rental and passenger-transport businesses. Running costs are separately limited. |
+| Hospitality, entertainment, refreshments and gifts | Generally **not deductible**, with a narrow exception for hosting a guest from abroad. This is why a client lunch is not simply an "80% expense". |
+| Mixed business/private inputs where the split cannot be factually separated (home office, phone, internet) | **2/3** of the input VAT where use is mainly for the business, **1/4** where mainly private, under Regulation 18. |
+
+`scripts/vat-summary.py` sums the VAT column as recorded and flags rows that look
+like these categories, but it does NOT apply the limits. That adjustment is the
+user's to make with their accountant. Each of these errors, left unadjusted,
+understates the VAT owed, which is the direction that attracts an assessment.
+
+## A Google Sheet is not a legal book of account
+
+Israeli bookkeeping rules require a computerised book to be a fixed file
+(kovetz kavua): records cannot be deleted, entries must be sequentially and
+automatically numbered with the sequence preserved, corrections must be additive
+so both the original and corrected data survive, and backups must be taken
+periodically. A freely editable Google Sheet satisfies none of those.
+
+The sheet this skill builds is therefore a management and reporting tool, not the
+user's book of account and not their invoicing system. Tell the user plainly that
+they still need a compliant invoicing and bookkeeping system alongside it, and
+that allocation numbers come from that system rather than from the spreadsheet.
