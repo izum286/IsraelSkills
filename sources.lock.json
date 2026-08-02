@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-02T03:00:55.721Z",
+  "generatedAt": "2026-08-02T06:01:03.243Z",
   "sources": [
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "7d4766fb0973a4f1994e865ee65e2f889fa8f067",
-      "lastSyncedAt": "2026-08-02T03:00:55.721Z"
+      "lastSyncedSha": "94f315e53c980bbb41c1cd4fb19d78340758d0f0",
+      "lastSyncedAt": "2026-08-02T06:01:03.243Z"
     },
     {
       "branch": "master",
@@ -62,15 +62,15 @@
       "branch": "master",
       "name": "health-services",
       "url": "https://github.com/skills-il/health-services",
-      "lastSyncedSha": "c40a3842f20b5c3b4b0b69a1dc38b36fa3ff33c9",
-      "lastSyncedAt": "2026-08-02T03:00:55.721Z"
+      "lastSyncedSha": "805c86b20fe262a8258cfd34c0da4e7f33045c90",
+      "lastSyncedAt": "2026-08-02T06:01:03.243Z"
     },
     {
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "a7e09bcd711865140e161c2880f761f8cc3008ae",
-      "lastSyncedAt": "2026-08-02T03:00:55.721Z"
+      "lastSyncedSha": "e49dba4f77d8175fb2115325aacbe42b0b8dd93a",
+      "lastSyncedAt": "2026-08-02T06:01:03.243Z"
     },
     {
       "branch": "master",
