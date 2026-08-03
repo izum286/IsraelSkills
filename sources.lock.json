@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-03T00:00:56.374Z",
+  "generatedAt": "2026-08-03T15:01:10.020Z",
   "sources": [
     {
       "branch": "master",
@@ -97,7 +97,8 @@
       "branch": "master",
       "name": "release-workflow",
       "url": "https://github.com/skills-il/release-workflow",
-      "lastSyncedSha": "60e8f0a248cdc5350e5c632475781788a047fc08"
+      "lastSyncedSha": "01c8746d31a64eb60728c44cf1a9fe836da0ec60",
+      "lastSyncedAt": "2026-08-03T15:01:10.020Z"
     },
     {
       "branch": "master",
@@ -117,8 +118,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "cf87f392afae5ec475ac536a5286e170f78930b3",
-      "lastSyncedAt": "2026-08-03T00:00:56.374Z"
+      "lastSyncedSha": "63fd62c63ebec4f14e71b3c2e980605f0e2422b9",
+      "lastSyncedAt": "2026-08-03T15:01:10.020Z"
     }
   ]
 }
