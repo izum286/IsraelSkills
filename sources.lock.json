@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-08T12:00:22.401Z",
+  "generatedAt": "2026-08-08T18:00:21.571Z",
   "sources": [
     {
       "branch": "master",
@@ -21,8 +21,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "85a31f513c657635305128f3093872f141cc06f8",
-      "lastSyncedAt": "2026-08-08T12:00:22.401Z"
+      "lastSyncedSha": "0a7be2791572bebef720490ce6d65bffce6249df",
+      "lastSyncedAt": "2026-08-08T18:00:21.571Z"
     },
     {
       "branch": "master",
