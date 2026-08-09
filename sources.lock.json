@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-08T18:00:21.571Z",
+  "generatedAt": "2026-08-09T06:00:30.029Z",
   "sources": [
     {
       "branch": "master",
@@ -21,8 +21,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "0a7be2791572bebef720490ce6d65bffce6249df",
-      "lastSyncedAt": "2026-08-08T18:00:21.571Z"
+      "lastSyncedSha": "e8b4670e1d41cccda428b2fa4b24bc6bcd73cf21",
+      "lastSyncedAt": "2026-08-09T06:00:30.029Z"
     },
     {
       "branch": "master",
@@ -62,15 +62,15 @@
       "branch": "master",
       "name": "health-services",
       "url": "https://github.com/skills-il/health-services",
-      "lastSyncedSha": "e2f7e80013762cb1a82f0a6b03788047eb36395e",
-      "lastSyncedAt": "2026-08-08T12:00:22.401Z"
+      "lastSyncedSha": "1b312852e6ecf666009bd8c781eed6c9b1c7642c",
+      "lastSyncedAt": "2026-08-09T06:00:30.029Z"
     },
     {
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "aeb5a73635dce229a73ad2ed3eea1c42c0927f70",
-      "lastSyncedAt": "2026-08-08T12:00:22.401Z"
+      "lastSyncedSha": "63ac6932248f6f76dc4b2a57e61b40eb9afb65d0",
+      "lastSyncedAt": "2026-08-09T06:00:30.029Z"
     },
     {
       "branch": "master",
