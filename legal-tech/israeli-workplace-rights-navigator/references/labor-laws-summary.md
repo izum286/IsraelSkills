@@ -11,7 +11,7 @@ Quick-reference table of key Israeli labor laws governing employee rights.
 | Hours of Work and Rest Law | חוק שעות עבודה ומנוחה | 1951 | 8-hour workday, 42-hour week. Overtime: 125% first 2 hours, 150% after. Weekly rest of 36 hours |
 | Severance Pay Law | חוק פיצויי פיטורים | 1963 | One month salary per year after 1+ year. Section 14 pension fund arrangement. 15-day payment deadline |
 | Employment of Women Law | חוק עבודת נשים | 1954 | 26-week maternity leave (15 weeks paid via Bituach Leumi). Termination protections for pregnant employees |
-| Minimum Wage Law | חוק שכר מינימום | 1987 | Monthly minimum wage updated every April. As of 1 April 2026: NIS 6,443.85/month full-time, NIS 35.40/hour. Set at no less than 47.5% of the national average wage. Verify the current rate annually |
+| Minimum Wage Law | חוק שכר מינימום | 1987 | Monthly minimum wage updated every April. As of 1 April 2026: NIS 6,443.85/month full-time, NIS 35.40/hour. Verify the current rate annually |
 | Prior Notice of Termination and Resignation Law | חוק הודעה מוקדמת לפיטורים ולהתפטרות | 2001 | Notice period requirements based on employment duration |
 | Wage Protection Law | חוק הגנת השכר | 1958 | Employer must provide a detailed pay slip (tlush) each period (s.24); wage payment deadlines and penalty interest for late wages |
 | Sexual Harassment Prevention Law | חוק למניעת הטרדה מינית | 1998 | Employer obligations for prevention policy. Complaint procedures. Protection from retaliation |
@@ -53,3 +53,18 @@ Quick-reference table of key Israeli labor laws governing employee rights.
 - The Labor Court has exclusive jurisdiction over most employment disputes
 - Statute of limitations for wage claims: 7 years. For other employment claims: varies by law
 - Many Israeli workers are covered by sector-specific collective agreements that provide benefits above the legal minimum
+
+## Paternity leave and the second parent (detail)
+
+**Paternity leave / second parent (the parent who did not give birth):**
+- Absence right around the birth: up to 5 calendar days right after the birth (plus the day of birth itself), with no need for employer consent. The first 3 days are taken from the annual vacation balance (or unpaid if the balance is insufficient); the 4th and 5th days are treated as paid sick days
+- Separately, a concurrent paternity-leave week: the second parent may take one week of the Birth and Parenting Period at the same time as the parent who gave birth, and receive a birth allowance for that week from Bituach Leumi (subject to its eligibility conditions)
+- Taken together, the second parent can typically be home for about 7 paid days in the first month after the birth
+- The second parent can also take a longer share of the Birth and Parenting Period (transferred from the other parent) after that parent has used at least 6 weeks
+
+## Additional protections (detail)
+
+**Additional protections:**
+- Fertility treatments: employees undergoing fertility treatments receive absences as sick days and are protected from termination during treatment
+- Adoption: similar leave entitlements apply to adoptive parents
+- Nursing mothers: entitled to a reduced work day (1 hour less) for 4 months after returning from maternity leave, with full pay
