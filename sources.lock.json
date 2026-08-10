@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-10T00:00:23.742Z",
+  "generatedAt": "2026-08-10T15:00:48.319Z",
   "sources": [
     {
       "branch": "master",
@@ -14,8 +14,8 @@
       "branch": "master",
       "name": "bundles",
       "url": "https://github.com/skills-il/bundles",
-      "lastSyncedSha": "c2b4b918efcf3e022020c31c8f1600ea8845813d",
-      "lastSyncedAt": "2026-05-19T21:01:18.734Z"
+      "lastSyncedSha": "4bdf9309f6a7a1b5931f7a2456a77b27e881a48f",
+      "lastSyncedAt": "2026-08-10T15:00:48.319Z"
     },
     {
       "branch": "master",
