@@ -139,7 +139,7 @@ position, scale by the position fraction.
    grids of rank (daraga) by seniority (vetek). The cell you read for a given
    (rank, seniority) pair IS the "combined salary" (sachar meshulav): it ALREADY
    includes seniority. Do NOT add a seniority percentage on top of it, or you
-   double-count. The 2% per year up to year 7 and 1% per year from year 8 to
+   double-count. The 2% per year up to year 6 (inclusive) and 1% per year from year 7 to
    year 36 is the rule the table already applied to produce that cell; it is not
    something you re-add.
 2. Rank context (for reading the right row): rank 1 is a new teacher. Under Ofek
@@ -153,7 +153,7 @@ position, scale by the position fraction.
 
 | Gmul | Rate |
 |------|------|
-| Gmul hishtalmut (professional development) | 1.2% per 112-hour unit, up to 16 units; up to 29.7% for dual-degree. Per-unit rate rose to 1.3% from 1.9.2025 |
+| Gmul hishtalmut (professional development) | 1.2% per 112-hour unit, up to 16 units. Per-unit rate rose to 1.3% from 1.9.2025 |
 | Gmul chinuch (homeroom) | 10%, or 11.5% for grade-1 homeroom |
 | Gmul rikuz miktzoa (subject coordinator, not English/math) | 8% |
 | Gmul pituach miktzoi (professional-development role) | 6% |
