@@ -15,15 +15,22 @@ import argparse
 from datetime import datetime, timedelta
 import sys
 
-# Bakasha le-bitul (cancellation request) window: 30 days, applies to BOTH
-# parking and traffic fines. Bakasha le-hishafet (court-hearing request)
-# window: 90 days from receipt, also for both. After day 90 the fine carries
-# a +50% surcharge (NOT collection enforcement; that typically kicks in only
-# around month 12 via Hotza'a Lapoal). +5% additional every 6 months thereafter.
+# Cancellation window: 30 days, applies to BOTH parking and traffic fines.
+# Court-hearing window: 90 days from receipt, also for both.
+#
+# SURCHARGE: this script deliberately reports only the DATE from which a
+# late-payment addition can start accruing, never a percentage, because the
+# rate depends on which track the fine is on and that is not knowable from a
+# date alone. On the administrative track (Administrative Traffic Violations
+# Law) it is 30% of the unpaid fine under s.10(b)(1), plus interest. On the
+# criminal track the schedule differs. Which track applies is decided by the
+# OFFENCE date, not by today's date. Direct the user to the Fines Collection
+# Center or the payment notice for the actual balance. Collection enforcement
+# is separate and typically begins only around month 12 via Hotza'a Lapoal.
 PARKING_CANCEL_DAYS = 30
 TRAFFIC_CANCEL_DAYS = 30
 COURT_HEARING_DAYS = 90
-SURCHARGE_STARTS_DAYS = 90  # +50% surcharge accrues from this day onward
+SURCHARGE_STARTS_DAYS = 90  # a late-payment addition can accrue from this day onward
 
 # NOTE on parking model limitation: parking fines technically share the same
 # 30/90-day windows as traffic fines, but municipal practice varies. Some
@@ -44,6 +51,7 @@ def calculate_deadline(receipt_date: str, fine_type: str) -> dict:
     today = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
 
     cancel_window = PARKING_CANCEL_DAYS if fine_type == "parking" else TRAFFIC_CANCEL_DAYS
+    # All three tracks share 30/90; the labels and the available remedies differ.
     appeal_deadline = date + timedelta(days=cancel_window)
     court_deadline = date + timedelta(days=COURT_HEARING_DAYS)
     surcharge_deadline = date + timedelta(days=SURCHARGE_STARTS_DAYS)
@@ -81,36 +89,55 @@ def main():
     parser.add_argument(
         "--type",
         required=True,
-        choices=["parking", "traffic"],
+        choices=["parking", "traffic", "administrative"],
         help=(
-            "Type of fine: parking (municipal) or traffic (police/camera). "
-            "Both have a 30-day cancellation window and a 90-day court-hearing window."
+            "parking (municipal) or traffic (police/camera) = criminal track: 30-day "
+            "bakasha le-bitul, 90-day bakasha le-hishafet. administrative = Administrative "
+            "Traffic Violations Law track: 30-day hasagah (90 if you were not the driver), "
+            "90-day arar to the traffic tribunal, and NO request to be tried. Which track "
+            "applies is decided by the OFFENCE date, not today's date."
         ),
     )
 
     args = parser.parse_args()
     result = calculate_deadline(args.date, args.type)
 
-    fine_label = "Parking fine" if result["fine_type"] == "parking" else "Traffic fine"
+    fine_label = {
+        "parking": "Parking fine",
+        "traffic": "Traffic fine",
+        "administrative": "Administrative traffic violation",
+    }[result["fine_type"]]
+    admin = result["fine_type"] == "administrative"
 
     print(f"\n{'='*50}")
     print(f"  {fine_label} Appeal Deadline Calculator")
     print(f"{'='*50}")
     print(f"  Receipt date:           {result['receipt_date']}")
-    print(f"  Cancellation window:    30 days (bakasha le-bitul)")
-    print(f"  Cancellation deadline:  {result['appeal_deadline']}")
-    print(f"  Court-hearing deadline: {result['court_hearing_deadline']} (bakasha le-hishafet, 90 days)")
-    print(f"  +50% surcharge starts:  {result['surcharge_deadline']}")
+    if admin:
+        print(f"  Hasagah window:         30 days (90 if you were not the driver, s.8(a))")
+        print(f"  Hasagah deadline:       {result['appeal_deadline']}")
+        print(f"  Arar deadline:          {result['court_hearing_deadline']} (to the traffic tribunal, 90 days, s.19(b))")
+        print(f"                          or 30 days from the decision on the hasagah")
+        print(f"  Note:                   there is NO bakasha le-hishafet on this track")
+    else:
+        print(f"  Cancellation window:    30 days (bakasha le-bitul)")
+        print(f"  Cancellation deadline:  {result['appeal_deadline']}")
+        print(f"  Court-hearing deadline: {result['court_hearing_deadline']} (bakasha le-hishafet, 90 days)")
+    print(f"  Late-payment addition:  can start {result['surcharge_deadline']} (rate depends on track)")
 
     if result["can_appeal"]:
-        print(f"  Status:                 WITHIN 30-DAY CANCELLATION WINDOW")
+        label = "HASAGAH" if admin else "CANCELLATION"
+        print(f"  Status:                 WITHIN 30-DAY {label} WINDOW")
         print(f"  Days remaining:         {result['days_remaining_appeal']} days")
     elif not result["surcharge_started"]:
-        print(f"  Status:                 CANCELLATION WINDOW EXPIRED, court window still open")
-        print(f"  Days to court request:  {result['days_remaining_court']} days")
+        first = "HASAGAH" if admin else "CANCELLATION"
+        second = "arar" if admin else "court request"
+        print(f"  Status:                 {first} WINDOW EXPIRED, {second} window still open")
+        print(f"  Days to {second:<15}{result['days_remaining_court']} days")
     else:
-        print(f"  Status:                 +50% SURCHARGE HAS STARTED")
-        print(f"  Action:                 Pay, or document a justified-delay exception (sec. 230 CPL)")
+        print(f"  Status:                 LATE-PAYMENT ADDITION MAY HAVE STARTED")
+        print(f"  Action:                 Check the real balance with the Fines Collection Center,")
+        print(f"                          or document a justified-delay exception.")
 
     print(f"{'='*50}\n")
 
