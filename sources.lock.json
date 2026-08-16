@@ -1,14 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-16T12:01:04.603Z",
+  "generatedAt": "2026-08-16T18:01:02.063Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "ef1f39cb9c53e9c3d6b262e4291e6c69743ceee8",
-      "lastSyncedAt": "2026-08-16T12:01:04.603Z"
+      "lastSyncedSha": "ebd177034deb604779138154f47a42d26e7a7904",
+      "lastSyncedAt": "2026-08-16T18:01:02.063Z"
     },
     {
       "branch": "master",
@@ -83,8 +83,8 @@
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "459bbc5f04aba386ceb46b21a17e762d00f18157",
-      "lastSyncedAt": "2026-08-16T12:01:04.603Z"
+      "lastSyncedSha": "35fbfa087f8e476e704b8c61fcbe86498d4798f6",
+      "lastSyncedAt": "2026-08-16T18:01:02.063Z"
     },
     {
       "branch": "master",
