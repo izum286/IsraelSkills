@@ -1,14 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-17T12:01:04.754Z",
+  "generatedAt": "2026-08-17T18:01:07.612Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "5b2bfbcaf0aaab878aca53c6c268bf405812b6ca",
-      "lastSyncedAt": "2026-08-17T00:01:04.297Z"
+      "lastSyncedSha": "b2c94300be6745f39251fd73461f787734a07fac",
+      "lastSyncedAt": "2026-08-17T18:01:07.612Z"
     },
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "58e85e135f6bf632618cfdadcc8c5b787eb904c8",
-      "lastSyncedAt": "2026-08-17T00:01:04.297Z"
+      "lastSyncedSha": "29b232c385458ac5c32134b4812f9afbcd81204f",
+      "lastSyncedAt": "2026-08-17T18:01:07.612Z"
     },
     {
       "branch": "master",
@@ -118,8 +118,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "f2166858f498998a18100955c6896feefb8d7fad",
-      "lastSyncedAt": "2026-08-17T12:01:04.754Z"
+      "lastSyncedSha": "3213867b582067d470cb2714c1fe4345e91779f0",
+      "lastSyncedAt": "2026-08-17T18:01:07.612Z"
     }
   ]
 }
