@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-17T00:01:04.297Z",
+  "generatedAt": "2026-08-17T12:01:04.754Z",
   "sources": [
     {
       "branch": "master",
@@ -104,8 +104,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "cc965885d13cda4b418996ef0e7c7fc55f3c42b6",
-      "lastSyncedAt": "2026-08-17T00:01:04.297Z"
+      "lastSyncedSha": "f71b42b9b72ac8caf688202e4aed8d5b7c1104e2",
+      "lastSyncedAt": "2026-08-17T12:01:04.754Z"
     },
     {
       "branch": "main",
@@ -118,8 +118,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "e24e58f2e4525438fd51186987cc07c7ee7e7d06",
-      "lastSyncedAt": "2026-08-17T00:01:04.297Z"
+      "lastSyncedSha": "f2166858f498998a18100955c6896feefb8d7fad",
+      "lastSyncedAt": "2026-08-17T12:01:04.754Z"
     }
   ]
 }
