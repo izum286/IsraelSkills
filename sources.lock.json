@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-17T18:01:07.612Z",
+  "generatedAt": "2026-08-17T21:01:04.592Z",
   "sources": [
     {
       "branch": "master",
@@ -21,8 +21,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "1f05a7c153af0c3e00db0e0431dcb1b43e6a3681",
-      "lastSyncedAt": "2026-08-17T00:01:04.297Z"
+      "lastSyncedSha": "e21c341fc8f03aaec6919116970248528adfdd15",
+      "lastSyncedAt": "2026-08-17T21:01:04.592Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "6def1722fc2658b7bc6db05aef55e7d81c16dc65",
-      "lastSyncedAt": "2026-08-17T00:01:04.297Z"
+      "lastSyncedSha": "d1a52bbd0fc811161eb59665ffcb1345a47a0f00",
+      "lastSyncedAt": "2026-08-17T21:01:04.592Z"
     },
     {
       "branch": "master",
