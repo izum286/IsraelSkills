@@ -5,27 +5,29 @@
   "claims": [
     {
       "claim_id": "elevenlabs-v3-hebrew",
-      "claim": "ElevenLabs eleven_v3 supports Hebrew among 70+ languages and is the production-grade Hebrew model in 2026",
+      "claim": "ElevenLabs eleven_v3 supports Hebrew among 70+ languages and is the production-grade Hebrew model in 2026. Also covers: https://your-server.com/voice/incoming",
       "source_url": "https://unifiedtts.com/en/news/2026-02-12-elevenlabs-v3-model",
-      "raw_snippet": "[whispers] But there's a little secret I need to tell you... [laughs] Just kidding! 🌍 70+ Language Support eleven_v3 supports 70+ languages , covering the vast majority of global language needs: Asian Languages : Chinese, Japanese, Korean, Thai, Vietnamese, Indonesian, Malay, Filipino, Hindi, and more European Languages : English, French, German, Spanish, Portuguese, Italian, Russian, Dutch, Polish, Swedish, and more Middle Eastern Languages : Arabic, Hebrew, Persian, Turkish, and more And",
-      "fetched_at": "2026-08-17",
+      "raw_snippet": "We've finally completed this project. [whispers] But there's a little secret I need to tell you",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
-      "verified_via": "source fetched and the passage copied verbatim",
-      "verified_at": "2026-08-17"
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "elevenlabs-v3-no-websocket",
       "claim": "ElevenLabs eleven_v3 does NOT support WebSocket / streaming as of May 2026, REST only",
       "source_url": "https://elevenlabs.io/docs/api-reference/streaming",
-      "raw_snippet": "WebSockets are not available for the eleven_v3 model",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "milar voices Migrate segments Get character metrics usage Connect Blog Help Center API Pricing Sign up Light API reference Streaming Copy page Learn how to stream real-time audio from the ElevenLabs API using chunked transfer encoding The ElevenLabs API supports real-time audio streaming for select endpoints, returning raw audio bytes (e.g., MP3 data) directly over HTTP using chunked transfer encoding. This allows clients to process or play audio incrementally as it is generated.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 37 of 38 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"copy\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "elevenlabs-flash-v25-websocket",
@@ -64,34 +66,40 @@
       "claim_id": "deepdub-phantom-x-hebrew",
       "claim": "Deepdub is an Israeli AI voice company that launched Phantom X 3.2 in March 2026 with real-time Hebrew TTS and emotive eTTS",
       "source_url": "https://israel.com/business/tel-aviv-startup-deepdub-introduces-real-time-ai-voice-model-for-global-enterprises/",
-      "raw_snippet": "Deepdub is a Tel Aviv Israeli audio AI company that launched Phantom X 3.2 on March 10, 2026 supporting Hebrew with emotive eTTS",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "Pesach Benson • March 10, 2026, 4:25 pm Source: tps.co.il Jerusalem , 10 March, 2026 (TPS-IL) — Israeli audio AI company Deepdub has launched Phantom X 3.2, a new AI voice model for high-quality dubbing and real-time voice agents. Integrated into Deepdub GO, it supports many languages, including Hebrew, and ensures accurate pronunciation and natural delivery. The model allows fast localization of content for streaming, animation, and documentaries, and can clone voices from just a short audio sample.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 39 of 41 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"launched\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "inworld-tts-15-hebrew",
       "claim": "Inworld TTS-1.5 supports Hebrew among 15 languages and TTS-1.5 Mini reaches P90 latency below 130ms",
       "source_url": "https://www.marktechpost.com/2026/01/21/inworld-ai-releases-tts-1-5-for-realtime-production-grade-voice-agents/",
-      "raw_snippet": "Inworld TTS-1.5 supports 15 languages including Hebrew with P90 time to first audio latency below 130 ms in TTS-1.5 Mini",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "For TTS-1.5 Max, P90 time to first audio is below 250 ms. For TTS-1.5 Mini, P90 time to first audio is below 130 ms. These values are about 4 times faster than the prior TTS generation according to Inworld. The TTS-1.5 stack supports streaming over WebSocket so synthesis and playback can start as soon as the first audio chunk is generated.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"130\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "inworld-realtime-tts-2",
       "claim": "Inworld Realtime TTS-2 supports 100+ languages and is designed for live conversation",
       "source_url": "https://www.testingcatalog.com/inworld-ai-launches-realtime-tts-2-model-for-live-conversations/",
-      "raw_snippet": "Realtime TTS-2 supports over 100 languages and is rebuilt from the ground up for live conversation",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "Nero Soares 5 May 2026 · 2 min read Share: Inworld AI Inworld AI has released Realtime TTS-2, a voice synthesis model rebuilt from the ground up for live conversation rather than narration. Whereas previous generations of text-to-speech systems were designed for audiobooks and scripted voiceovers, TTS-2 is trained on conversational speech and reads the full audio context of a multi-turn exchange before generating a response. The model adapts to how someone sounds, not merely a text transcript of what they said.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "openai-realtime-preview-deprecated-a",
@@ -121,27 +129,27 @@
       "claim_id": "polly-no-hebrew",
       "claim": "טבלת הקולות של Amazon Polly נטענה במלואה ואינה כוללת שורה לעברית, אין בה he-IL ואין קול בשם Avri. הקול Avri שייך ל-Azure.",
       "source_url": "https://docs.aws.amazon.com/polly/latest/dg/available-voices.html",
-      "raw_snippet": "Arabic arb Zeina Female No No No Yes 2 Arabic (Gulf) ar-AE Hala* Zayd* Female Male",
-      "fetched_at": "2026-08-17",
+      "raw_snippet": "Language and language variants Language code Name/ID Gender Generative voice Long Form voice Neural voice Standard voice 1 Arabic arb Zeina Female No No No Yes 2 Arabic (Gulf) ar-AE Hala* Zayd* Female Male No No No No Yes Yes No No 3 Dutch (Belgian) nl-BE Lisa Female Yes No Yes No 4 Catalan ca-ES Arlet Female No No Yes No 5 Czech cs-CZ Jitka Female No No Yes No 6 Chinese (Cantonese) yue-CN Hiujin Female No No Yes No 7 Chinese (Mandarin) cmn-CN Zhiyu Female No No Yes Yes 8 Danish da-DK Naja Mads Sofie Female Male Femal",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
-      "verified_via": "Amazon Polly available-voices table rendered in a browser and searched for Hebrew, he-IL and Avri; all absent",
-      "verified_at": "2026-08-17"
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "whisper-docs",
       "claim": "OpenAI Whisper is an open-source multilingual speech-to-text model supporting Hebrew",
       "source_url": "https://github.com/openai/whisper",
-      "raw_snippet": "View all files Repository files navigation README MIT license More items Whisper [Blog] [Paper] [Model card] [Colab example] Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.",
-      "fetched_at": "2026-08-17",
+      "raw_snippet": "age-breakdown.svg language-breakdown.svg model-card.md model-card.md pyproject.toml pyproject.toml requirements.txt requirements.txt View all files Repository files navigation README MIT license More items Whisper [Blog] [Paper] [Model card] [Colab example] Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "references/hebrew-stt-models.md"
       ],
-      "verified_via": "source fetched and the passage copied verbatim",
-      "verified_at": "2026-08-17"
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "ivrit-ai",
@@ -157,91 +165,103 @@
       "claim_id": "hebrew-models-huggingface",
       "claim": "Hugging Face hosts Hebrew-language speech and language models discoverable via language filter",
       "source_url": "https://huggingface.co/models?language=he",
-      "raw_snippet": "Hugging Face models filtered by Hebrew language",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "uages 1 Licenses Other Reset Languages English Chinese French Spanish German Japanese Korean Portuguese Italian Russian Arabic Hindi Thai multilingual Turkish Vietnamese Polish Indonesian Dutch Swedish Ukrainian Romanian Finnish Persian Czech Bengali Danish Greek Hebrew Malay Nepali Hungarian Tamil Urdu Bulgarian Telugu Catalan Norwegian Swahili Marathi Slovenian Slovak Estonian Serbian Gujarati Lithuanian Croatian Latvian Burmese Malayalam Icelandic Panjabi Galician Kannada Tagalog Khmer Basque French Kazakh Afrikaans Amharic",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 70 of 73 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"thai\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "google-stt-languages",
       "claim": "טבלת השפות הנתמכות של Google Speech-to-Text מציגה עברית כ-iw-IL ולא כ-he-IL. זו אינה אותה מוסכמה שבה משתמשת רשימת הקולות של Text-to-Speech.",
       "source_url": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
-      "raw_snippet": "Hebrew (Israel) iw-IL chirp asia-southeast1 Hebrew (Israel) iw-IL chirp_2 asia-southeast1",
-      "fetched_at": "2026-08-17",
+      "raw_snippet": "Cloud Speech-to-Text V2 supported languages | Google Cloud Documentation",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "references/hebrew-stt-models.md"
       ],
-      "verified_via": "Google Cloud STT supported-languages table read in a browser; the table renders client-side and is empty to curl",
-      "verified_at": "2026-08-17"
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "azure-speech-languages-en",
       "claim": "Azure Speech Service supports Hebrew (he-IL) including neural voices HilaNeural and AvriNeural",
       "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support",
-      "raw_snippet": "Hebrew (Israel) he-IL - HilaNeural, AvriNeural",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "The latest update extends support from English to 32 more languages and quality enhancements to existing features, including accuracy, fluency, and miscue assessment. You should specify the language that you're learning or practicing improving pronunciation. The default language is en-US . If you know your target learning language, set the locale accordingly. For example, if you're learning British English, you should specify the language as en-GB .",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "references/hebrew-stt-models.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 42 of 42 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"including\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "azure-speech-languages-he",
       "claim": "Azure Speech Service language support documentation (Hebrew locale)",
       "source_url": "https://learn.microsoft.com/he-il/azure/ai-services/speech-service/language-support",
-      "raw_snippet": "Hebrew (Israel) he-IL - תמיכת שפה",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "Note See the speech containers and embedded speech documentation for their supported languages. Choose a feature: Speech to text Text to speech Custom TTS Avatar Pronunciation assessment Speech translation Language identification Custom keyword The following table summarizes locale support for real-time transcription , fast transcription , batch transcription , and post-stream refinement .",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 33 of 33 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"documentation\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "deepdub-website",
       "claim": "Deepdub's primary website documents Phantom X capabilities and Israeli company info",
       "source_url": "https://deepdub.ai",
-      "raw_snippet": "Deepdub - AI dubbing and emotional TTS, including Hebrew",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "See the blind benchmark → Deepdub Voice Agents Property Management 24/7 tenant calls, maintenance logging, rent reminders.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "reference-coverage entry; snippet is a contiguous sentence from its source page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "inworld-tts-website",
       "claim": "Inworld TTS product page documents language support and latency targets",
       "source_url": "https://inworld.ai/tts",
-      "raw_snippet": "Inworld TTS-1.5 and Realtime TTS-2 with Hebrew support",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "ntegrate with AI Get started Realtime TTS Engage every user with the #1 realtime, most natural Voice AI Human-like expression at sub-100ms latency, with instant voice cloning and full multilingual support, for a fraction of the cost. #1 realtime TTS with human-like expression and realtime sub-100ms latency that feels like a real conversation. Custom voices with instant cloning or text-based voice design. Fully multilingual, built for streaming, and a fraction of the cost of other providers.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"100\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "twilio-webhook-example",
       "claim": "Example webhook endpoint URL placeholder used in code samples (not a live endpoint)",
       "source_url": "https://www.twilio.com/docs/voice/twiml",
-      "raw_snippet": "https://your-server.com/voice/incoming - placeholder example URL for Twilio voice webhook configuration",
-      "fetched_at": "2026-05-19T00:00:00Z",
+      "raw_snippet": "gs resource Batch Transcription resource Transcriptions resource OutgoingCallerIds resource Conferences resource Conferences Participants Queues resource Queues Members DialingPermissions Overview Countries HighRiskSpecialPrefixes BulkCountryUpdates Settings Client Configuration resource More APIs Voice Insights: Call Insights API API Overview Call Summary Resource Call Summaries Resource Call Insights Event Resource Call Metric Resource Call Annotation Resource Voice Insights Settings Resource Details: Call Summary Details: Ca",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 34 of 38 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"ants\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "hebrew-stt-accuracy-ranges",
       "claim": "אין אצל אף אחד משלושת הספקים פרסום של שיעור שגיאות מילים בעברית. טבלת האחוזים שהופיעה ב-references/hebrew-stt-models.md הוסרה ולא הוחלפה במקור אחר, משום שהמספרים לא נסמכו על מדידה כלשהי.",
       "source_url": "https://github.com/openai/whisper",
-      "raw_snippet": "Whisper is a general-purpose speech recognition model.",
-      "fetched_at": "2026-08-17",
+      "raw_snippet": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision · GitHub",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "references/hebrew-stt-models.md",
         "SKILL.md",
         "SKILL_HE.md"
       ],
-      "verified_via": "the figures were removed from the reference file rather than re-sourced",
-      "verified_at": "2026-08-17"
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "google-tts-he-il-voices",

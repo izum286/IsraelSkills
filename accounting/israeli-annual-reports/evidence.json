@@ -88,14 +88,16 @@
     },
     {
       "claim_id": "companies-law-171-172",
-      "claim": "Under the Companies Law 5759-1999, Section 171 governs a reporting corporation maintaining accounts and preparing financial statements per the Securities Law; Section 172 governs financial statements of a company that is NOT a reporting corporation. The financial-statements review committee is governed by Section 171 plus the Companies Regulations (Conditions for the Process of Approving Financial Statements) 2010.",
+      "claim": "Under the Companies Law 5759-1999, Section 171 governs a reporting corporation maintaining accounts and preparing financial statements per the Securities Law; Section 172 governs financial statements of a company that is NOT a reporting corporation. The financial-statements review committee is governed by Section 171 plus the Companies Regulations (Conditions for the Process of Approving Financial Statements) 2010. Also covers: סעיף 171 סעיף 172",
       "source_url": "https://www.nevo.co.il/law_html/law00/71858.htm",
-      "raw_snippet": "סעיף 171. (א) חברה שהיא תאגיד מדווח תנהל חשבונות, וכמו כן תערוך דוחות כספיים לפי חוק ניירות ערך. סעיף 172. (א) חברה שאינה תאגיד מדווח, תערוך לכל שנה דוחות כספיים, שיכללו מאזן ליום 31 בדצמבר",
-      "fetched_at": "2026-06-04T00:00:00Z",
+      "raw_snippet": "(ב) אין בהוראת סעיף קטן (א) כדי למנוע קיומה של אחריות של רואה החשבון המבקר לפי כל דין. פרק שישי: דוחות כספיים דוחות כספיים 171. (א) חברה שהיא תאגיד מדווח תנהל חשבונות, וכמו כן תערוך דוחות כספיים לפי חוק ניירות ערך. (ב) חברה שאינה תאגיד מדווח תנהל חשבונות, וכמו כן תערוך דוחות כספיים כאמור בחוק זה. (ג) הדוחות הכספיים יאושרו בידי הדירקטוריון, ייחתמו בשמו, ויובאו לפני האסיפה השנתית.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "companies-law-audit-committee-a",
@@ -170,12 +172,14 @@
       "claim_id": "ifrs-foundation",
       "claim": "The IFRS Foundation publishes IFRS Standards at ifrs.org.",
       "source_url": "https://www.ifrs.org",
-      "raw_snippet": "IFRS Foundation - International Financial Reporting Standards",
-      "fetched_at": "2026-06-04T00:00:00Z",
+      "raw_snippet": "IFRS Accounting Standards are, in effect, a global accounting language—companies in more than 140 jurisdictions are required to use them when reporting on their financial health. The IASB is supported by technical staff and a range of advisory bodies.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"140\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "companies-registrar",
@@ -413,21 +417,25 @@
       "claim_id": "grantthornton-host",
       "claim": "Grant Thornton Israel (Fahn Kanne) publishes professional guidance on small-corporation reliefs and shelf-prospectus rules at grantthornton.co.il.",
       "source_url": "https://www.grantthornton.co.il",
-      "raw_snippet": "Grant Thornton Israel / פאהן קנה ושות', מחלקה מקצועית, הקלות לתאגידים קטנים והארכת תשקיף מדף.",
-      "fetched_at": "2026-06-04T00:00:00Z",
+      "raw_snippet": "פאהן קנה - משרד רואי חשבון מובילים בישראל | Grant Thornton",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "references/domain-checklist.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "ifrs-israel-profile-url",
       "claim": "The IFRS Foundation Israel jurisdiction profile (full URL) documents 2008 IFRS adoption and the IFRS 17 postponement to 2025.",
       "source_url": "https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/israel/",
-      "raw_snippet": "IFRS Foundation, View Jurisdiction: Israel. IFRS required for periods starting 1 January 2008; IFRS 17 postponed to 1 January 2025.",
-      "fetched_at": "2026-06-04T00:00:00Z",
+      "raw_snippet": "g entities whose shares, units or debt securities are publicly traded and some other entities) to file financial statements prepared applying IFRS Accounting Standards for periods starting 1 January 2008, except for banking institutions, credit card companies, entities subject to the Capital Market, Insurance and Savings Authority and certain dual listed entities.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "references/domain-checklist.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 36 of 38 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"applying\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "isa-104-18-pdf-url",

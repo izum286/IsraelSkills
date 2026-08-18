@@ -1,18 +1,19 @@
 # Bituach Leumi Reserve Duty Compensation Filing Guide
 
-A step-by-step guide for filing all three reserve-duty payment tracks (only the first is a Bituach Leumi payment) (ביטוח לאומי, National Insurance Institute), plus the joint Tax Authority and IDF Manak Nezek Akif grant for self-employed reservists. Covers both employees and self-employed workers.
+A step-by-step guide for filing all four reserve-duty payment tracks (only the first is a Bituach Leumi payment) (ביטוח לאומי, National Insurance Institute), plus the joint Tax Authority and IDF Manak Nezek Akif grant for self-employed reservists. Covers both employees and self-employed workers.
 
-## The Three Reserve-Duty Payment Tracks
+## The Four Reserve-Duty Payment Tracks
 
-Only the first is a Bituach Leumi payment. Tagmul Nosaf and Tagmul Meyuchad are IDF payments, chased at 1111 ext. 4 and never at *6050.
+Only the first is a Bituach Leumi payment. Tagmul Nosaf, Tagmul Meyuchad and the over-age tagmul are IDF payments, chased at 1111 ext. 4 and never at *6050.
 
 | Track | Hebrew | What It Is | When Paid |
 |-------|--------|-----------|-----------|
 | Salary reimbursement (Bituach Leumi) | תגמולי מילואים | Replaces lost income during service | Monthly during/after service |
-| Tagmul Nosaf (IDF) | תגמול נוסף | Annual payment; the 10-qualifying-day rule is unverified for 2026 | By 1 May of the following year |
-| Tagmul Meyuchad (IDF) | תגמול מיוחד | From the 61st cumulative shamap day inclusive; rate banded by unit tier | 2026 payment on 01.05.2027 by Mofet |
+| Tagmul Nosaf (IDF) | תגמול נוסף | Annual payment; **10+ cumulative shamap days** in a calendar year (Reserve Service Law s.19) | By 1 May of the following year |
+| Tagmul Meyuchad (IDF) | תגמול מיוחד | Two layers: flat 133.33/day for days 32-60, then a year-specific rate beyond day 60; rate banded by unit tier | 2026 payment on 01.05.2027 by Mofet |
+| Over-age tagmul (IDF) | תגמול למוחרגי גיל | 133.33/day and 66.67/half-day, paid **in addition to** Tagmul Meyuchad, for soldiers 40+ and officers 45+ obliged to serve longer by role or profession. **אל"ם and above are not entitled.** Over-age reservists also receive Tagmul Meyuchad from the FIRST shamap day | Same annual cycle, by 1 May |
 
-A reservist may be entitled to all three. Conflating them is the leading cause of believing a payment is missing when only one track has been processed.
+A reservist may be entitled to all four. Conflating them is the leading cause of believing a payment is missing when only one track has been processed. Always ask the reservist's age and rank: an enlisted reservist over 40, or an officer over 45, serving beyond the statutory exemption age because of their role, is owed the over-age tagmul on top of everything else and almost never knows to ask.
 
 ## Overview
 
@@ -92,7 +93,7 @@ If your employer fails to advance your salary during miluim:
 2. **Point out** that Bituach Leumi reimburses the employer for the full salary cost
 3. **Form 502 fallback (most important)**: file **Form 502**, the reservist's own personal claim, directly with Bituach Leumi and be paid straight to your bank account. Do NOT try to file Form 510: that is the employer's wage confirmation and only the employer can complete it. This is independent of any complaint against the employer; you do not have to wait for the dispute to resolve.
 4. **File a complaint** with the Labor Court (Beit Din LaAvoda) for any wages owed beyond what BL covers, plus penalties
-5. **Note for the employer**: The state reimburses 20% of salary for social contributions (private employers only; permanent since January 2026, anchored by NII Law amendment April 27, 2026), reducing the employer's financial burden
+5. **Note for the employer**: The state reimburses 20% of salary for social contributions (private employers only; permanent since January 2026, anchored by a National Insurance Law amendment published 29.04.2026), reducing the employer's financial burden
 
 ## For Self-Employed (Atzma'im, עצמאיים)
 
@@ -176,7 +177,8 @@ Gross compensation: 400 x 21 = NIS 8,400
 |-----------|----------|-------|
 | Employee: employer files | No strict deadline, but should file promptly | Delays reduce employer cash flow |
 | Self-employed: direct claim | Within 12 months of service end | After 12 months, claim may be rejected |
-| Late filing appeal | Within 6 months of rejection | Must explain reason for late filing |
+| Rejected claim, court route | **12 months** from delivery of the decision, to the regional Labour Court | Reg. 1(b), תקנות הביטוח הלאומי (מועדים להגשת תובענות). This is the deadline that forfeits the right |
+| Rejected claim, committee route | Within 6 months, to ועדת תביעות | Recommendation only; does NOT pause the 12-month court clock |
 | Tax credit claim | During tax year or in annual filing | Can retroactively claim for past years |
 
 ## Common Rejection Reasons and Solutions
@@ -185,10 +187,10 @@ Gross compensation: 400 x 21 = NIS 8,400
 |-----------------|--------|----------|
 | Form 3010 dates mismatch | אי-התאמה בתאריכי טופס 3010 | Request corrected Form 3010 from IDF |
 | Insufficient income documentation | תיעוד הכנסות לא מספק | Provide additional months of invoices or tax returns |
-| Filing deadline exceeded | חריגה ממועד ההגשה | File an appeal within 6 months explaining the delay |
+| Filing deadline exceeded | חריגה ממועד ההגשה | File with the Labour Court within 12 months of the decision being delivered; a 6-month ועדת תביעות request is optional and non-tolling |
 | Incorrect bank details | פרטי בנק שגויים | Update bank details and resubmit |
 | Missing service confirmation | חסר אישור שירות | Contact IDF Personnel Directorate for replacement |
-| Bituach Leumi payment arrears | חוב לביטוח לאומי | Pay arrears or arrange payment plan; arrears may reduce compensation |
+| Bituach Leumi payment arrears | חוב לביטוח לאומי | NOT a cause of a withheld payment. BTL does not offset a debt against reserve pay unless the recipient asks it to: `מתשלום מילואים לא ינוכה חוב לביטוח הלאומי, אלא אם מקבל התשלום מבקש זאת`. Do not send the reservist to settle a debt to release the money |
 
 ## Special Situations
 
@@ -196,7 +198,7 @@ Gross compensation: 400 x 21 = NIS 8,400
 
 | Situation | How It Works |
 |-----------|-------------|
-| Two or more employers | Each employer files separately for their portion of salary |
+| Two or more employers | The MAIN employer's portion comes through that employer. For every other employer's wages the reservist files a PERSONAL claim (Form 502) attaching payslips from all workplaces, including the main one |
 | Part-time + self-employed | Employer files for salary portion; you file directly for self-employed income |
 | Changed jobs during 3-month period | Compensation based on total income from all sources |
 
@@ -231,11 +233,11 @@ Gross compensation: 400 x 21 = NIS 8,400
 
 An annual payment separate from salary reimbursement, **paid by the IDF, not by Bituach Leumi**.
 
-**Verify before quoting a threshold:** the 2026 IDF policy page does not restate the terms of tagmul nosaf, so the 10-qualifying-day rule below is carried over from earlier years and is currently UNVERIFIED for 2026.
+**The threshold is 10+ cumulative shamap days in a calendar year (Reserve Service Law s.19):** the 2026 IDF policy page does not restate the terms of tagmul nosaf, so the 10-qualifying-day rule is set by section 19 of the Reserve Service Law with the qualifying period in Supreme Command Orders.
 
 | Aspect | Detail |
 |--------|--------|
-| Eligibility | Historically any year with 10+ qualifying reserve days (unverified for 2026) |
+| Eligibility | 10+ cumulative shamap days in a calendar year (Reserve Service Law s.19, qualifying period set in הוראות הפיקוד העליון) |
 | Payer | The IDF, to the bank account registered with the unit |
 | When paid | By 1 May of the year following the qualifying year (NOT at end of service) |
 | How to claim | Automatic; no claim needed if the unit holds correct bank details |
@@ -243,11 +245,11 @@ An annual payment separate from salary reimbursement, **paid by the IDF, not by 
 
 ## Tagmul Meyuchad (Special Wartime Payment)
 
-**Paid by the IDF (Mofet), NOT by Bituach Leumi.** Entitlement begins from the **61st** cumulative shamap day inclusive in 2026, in any order type. Days served under Section 8 between 07.10.2023 and 31.12.2025 count toward the 60. The daily rate is banded by the unit's activity tier (א'+ 133 / א' 113 / ב' 86 / ג' 60 / ד' 40 / ה' 30 NIS). The 2026 payment is made on 01.05.2027.
+**Paid by the IDF (Mofet), NOT by Bituach Leumi.** Entitlement has **two layers**: a flat 133.33 NIS/day for days **32-60**, then a rate beyond day 60 that depends on the SERVICE YEAR (2024 flat 133 and 2025 133/60/40, both tzav 8 only; 2026 six activity-tier bands, any order type). Days served under Section 8 between 07.10.2023 and 31.12.2025 count toward the 60. The daily rate is banded by the unit's activity tier (א'+ 133 / א' 113 / ב' 86 / ג' 60 / ד' 40 / ה' 30 NIS). The 2026 payment is made on 01.05.2027.
 
 | Aspect | Detail |
 |--------|--------|
-| Eligibility | From the 61st cumulative shamap day inclusive; pre-2026 Section 8 days count toward the 60 |
+| Eligibility | Days 32-60 pay a flat 133.33/day; beyond day 60 the rate depends on the service year. Pre-2026 Section 8 days count toward the 60 |
 | How to chase it | IDF miluim hotline **1111 ext. 4** (then 1 for unit-tier questions). Never the BTL portal or *6050 |
 | Payment | Automatic by Mofet to the bank account registered with the unit; 2026 payment on 01.05.2027 |
 
@@ -271,7 +273,7 @@ A cash grant program (NOT a tax deduction) jointly run by the Tax Authority's Pr
 1. **Photograph Form 3010** immediately upon receiving it (in case the original is lost)
 2. **File as soon as possible** after service ends; do not wait until the deadline approaches
 3. **Keep all income documentation** organized by month for the 3 months before service
-4. **Check for Bituach Leumi payment arrears** before filing; outstanding debts can delay compensation
+4. **Do NOT treat Bituach Leumi arrears as a blocker.** BTL offsets a debt against reserve pay only if the recipient asks it to, so arrears are not why a payment is missing
 5. **Save the confirmation number** after submitting your claim online
 6. **Follow up** if you have not received payment within 30 days of filing
 7. **If rejected**, read the rejection reason carefully; most rejections are due to missing documents that can be resubmitted
@@ -317,8 +319,8 @@ Self-employed reservists (atzma'im, עצמאיים) and freelancers (frilanserim
 | Right | Details |
 |-------|---------|
 | Direct salary reimbursement | File via **Form 502** with Bituach Leumi (no employer intermediary); income basis = the gross advances (מקדמות) reported to BTL for the 3 months before service / 90, subject to Amendment 253 |
-| Tagmul Nosaf | Annual IDF payment, automatic; the 10-qualifying-day rule is unverified for 2026 |
-| Tagmul Meyuchad | IDF payment from the **61st** cumulative shamap day inclusive (pre-2026 Section 8 days count toward the 60); rate banded by unit tier; 2026 payment on 01.05.2027 |
+| Tagmul Nosaf | Annual IDF payment, automatic; 10+ cumulative shamap days in a calendar year |
+| Tagmul Meyuchad | IDF payment in two layers: flat 133.33/day for days 32-60, then a year-specific rate beyond day 60 (pre-2026 Section 8 days count toward the 60); rate banded by unit tier; 2026 payment on 01.05.2027 |
 | Manak Nezek Akif | Cash grant program for income loss tied to reserve service |
 | Tax credits | Same Amendment 283 combat tiers as employees (if serving in combat role) |
 | Minimum compensation | NIS 9,863/month floor, topped up by Bituach Leumi if income is below this |

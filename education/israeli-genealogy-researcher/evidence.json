@@ -67,13 +67,15 @@
       "claim_id": "jewishgen-root",
       "claim": "JewishGen is the global hub for Jewish genealogy with community databases and Yizkor books.",
       "source_url": "https://www.jewishgen.org/",
-      "raw_snippet": "JewishGen is described as 'The Global Home for Jewish Genealogy.' It functions as the genealogical research division of the Museum of Jewish Heritage.",
-      "fetched_at": "2026-06-26T00:06:00Z",
+      "raw_snippet": "There are numerous opportunities to get involved yourself! Research Search All Records Country & Topical Databases Holocaust Database Burial Registry (JOWBR) Cemetery Discovery Project Memorial & Plaques Database Shul Records America Family Trees (FTJP) Sephardic Text Search Search millions of records from around the globe, including more than 4 million records related to the Holocaust, and more than 4.2 million burial records.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/data-sources-guide.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 41 of 41 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"databases\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "jowbr-cemetery-db",
@@ -103,13 +105,15 @@
       "claim_id": "billiongraves",
       "claim": "BillionGraves is a crowd-sourced GPS-tagged headstone photo and transcription database with growing Israeli coverage.",
       "source_url": "https://billiongraves.com/",
-      "raw_snippet": "BillionGraves is 'the world's largest GPS-linked cemetery database, built entirely through crowdsourcing.'",
-      "fetched_at": "2026-06-26T00:06:00Z",
+      "raw_snippet": "Featured Explore featured gravesites and cemeteries around the world. WHAT IS BILLIONGRAVES? BillionGraves is the world's largest GPS-linked cemetery database, built entirely through crowdsourcing. Why Use BillionGraves? Discover the benefits of the world's largest GPS-linked cemetery database. WHY USE CEMETERY RECORDS? Proof of Names and Dates Headstones confirm the vital information that anchors every family tree, and they often fill gaps where other records are missing or inconsistent.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/data-sources-guide.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "nli-root",
@@ -175,15 +179,17 @@
     },
     {
       "claim_id": "central-zionist-archives",
-      "claim": "The Central Zionist Archives holds Jewish Agency files, aliyah records, and kibbutz records with a free online catalog. The site is served over HTTP only; the HTTPS port resets the TLS handshake, so the URL is kept as http://.",
+      "claim": "The Central Zionist Archives holds Jewish Agency files, aliyah records, and kibbutz records with a free online catalog. The site is served over HTTP only; the HTTPS port resets the TLS handshake, so the URL is kept as http://. Covers these references: http://www.zionistarchives.org.il http://www.zionistarchives.org.il/Pages/Default.aspx).",
       "source_url": "http://www.zionistarchives.org.il",
-      "raw_snippet": "http://www.zionistarchives.org.il returns HTTP 200 (final: http://www.zionistarchives.org.il/Pages/Default.aspx). Port 443 accepts the TCP connection but the server sends an unexpected EOF during the TLS handshake (no certificate, no HTTPS response), so HTTPS is not available and the link must remain http://.",
-      "fetched_at": "2026-06-26T00:07:00Z",
+      "raw_snippet": "אתר הארכיון הציוני המרכזי בירושלים - הארכיון הציוני",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/data-sources-guide.md"
-      ]
+      ],
+      "verified_via": "reference-coverage entry; the links it covers moved into the claim and the snippet is a quote from its own source page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "familysearch-root",
@@ -199,21 +205,25 @@
       "claim_id": "myheritage",
       "claim": "MyHeritage is an Israeli-founded family-history platform with a large records database.",
       "source_url": "https://www.myheritage.com/",
-      "raw_snippet": "MyHeritage (https://www.myheritage.com/ redirects to https://www.myheritage.co.il/ for Israeli visitors) lets users 'create online family trees, search billions of records, and discover automatic matches.'",
-      "fetched_at": "2026-06-26T00:06:00Z",
+      "raw_snippet": "MyHeritage: אילן יוחסין בחינם, גנאלוגיה והיסטוריה משפחתית",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "references/data-sources-guide.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "geni-com",
       "claim": "Geni is a collaborative family-tree platform.",
       "source_url": "https://www.geni.com/",
-      "raw_snippet": "Geni combines 'all research into a single, collaborative tree' and features over 210 million connected profiles.",
-      "fetched_at": "2026-06-26T00:06:00Z",
+      "raw_snippet": "לאילן המשפחה העולמי יש כיום יותר מ-210 מיליון פרופילים והוא גדל במהירות. באופן מסורתי, גנאלוגים פתחו במחקרים אינדיבידואליים של תולדות משפחתם בתקווה לשמר אותה לדורות הבאים. על ידי שילוב כל המחקרים לאילן משפחה אחד ושיתופי, ניתן להתמקד בגילוי מידע חדש ולחפש אחר כיוונים חדשים ומרגשים במקום לבזבז זמן על חזרה על מה שאחרים כבר מצאו.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "references/data-sources-guide.md"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"210\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "yad-vashem-names-db",

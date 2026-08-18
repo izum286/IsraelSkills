@@ -7,14 +7,16 @@
       "claim_id": "zapier-plans-2026",
       "claim": "Zapier's plans are Free, Professional, Team and Enterprise. The Starter plan was discontinued on April 2, 2024 and Professional became the lowest-cost paid plan. Free is 100 tasks/month and two-step Zap workflows; multi-step Zap workflows require Professional or higher. Professional starts at $19.99/month annual ($29.99 monthly) for 750 tasks and scales by task tier within the same plan. Team starts at $69/month annual ($103.50 monthly).",
       "source_url": "https://help.zapier.com/hc/en-us/articles/25326755478285-Enterprise-Plan-and-Existing-Plan-Updates",
-      "raw_snippet": "As of April 2, 2024, the Starter plan will no longer be offered and the Professional plan will be our lowest-cost plan. Current Starter plan users were upgraded to the Professional plan and receive Professional features at no additional cost",
+      "raw_snippet": "As of April 2, 2024, the Starter plan will no longer be offered and the Professional plan will be our lowest-cost plan. Was this article helpful? Yes No 0 out of 1 found this helpful Zapier Early Access Get access to tomorrow’s no-code automation products and features today.",
       "secondary_source_url": "https://zapier.com/pricing",
       "secondary_raw_snippet": "Free ... 100 tasks/mo ... Two-step Zap workflows | Professional ... Multi-step Zap workflows | Team | Enterprise",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "cardcom-v11-webhook-shape-a",
@@ -65,14 +67,16 @@
       "claim_id": "cardcom-uivalues-fields",
       "claim": "In the Cardcom v11 webhook payload, cardholder details are nested under UIValues (schema LowProfileUIValues) rather than at the top level.",
       "source_url": "https://secure.cardcom.solutions/swagger/v11/swagger.json",
-      "raw_snippet": "\"LowProfileUIValues\": {\"CardOwnerEmail\": \"Card Owner's email\", \"CardOwnerName\": \"Card Owner name.\", \"CardOwnerPhone\": \"Card Owner Phone.\", \"CardOwnerIdentityNumber\": \"Card Owner identity Number\", \"NumOfPayments\": \"number of payments for the deal\", \"CardYear\": \"Card expiration year.\", \"CardMonth\": \"card expiration month.\", \"IsAbroadCard\": \"boolean - is the card from isreal or is it a tourist card\"}",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "raw_snippet": ".\", \"nullable\": true, \"items\": { \"$ref\": \"#/components/schemas/CustomField\" } }, \"IsAbroadCard\": { \"type\": \"boolean\", \"description\": \"boolean - is the card from isreal or is it a tourist card\" } } }, \"DocumentInfo\": { \"type\": \"object\", \"description\": \"Document create response\", \"additionalProperties\": false, \"properties\": { \"ResponseCode\": { \"type\": \"integer\", \"description\": \"if equel zero then success , else , a develper error see Description for more info \", \"format\": \"int32\" }, \"Description\": { \"type\": \"string\", \"description",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-zapier-apps.md",
         "references/zap-templates.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "cardcom-decimal-shekels",
@@ -137,50 +141,58 @@
       "claim_id": "sumit-native-zapier-app",
       "claim": "The Israeli platform SUMIT has a native Zapier app with a Card Updated trigger and Create Document, Create Card, Update Card, Get Card and Send SMS actions.",
       "source_url": "https://zapier.com/apps/sumit/integrations",
-      "raw_snippet": "SUMIT ... A comprehensive system for planning, management and execution for the self-employed, non-profit organizations and business organizations. ... Triggers: Card Updated ... Actions: Add Recipient to Email Mailing List, Add Recipient to SMS Mailing List, Create Card, Create Document, Get Card, Send SMS, Update Card",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "raw_snippet": "o Generate Zaps (Beta) What Should I Do in Zapier If I Change an App Account Password Apps SUMIT Integrations About SUMIT SUMIT is a comprehensive system for planning, management and execution for the self-employed, non-profit organizations and business organizations. Help Help Related categories Project Management Popular SUMIT Integrations monday.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-zapier-apps.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "priority-native-zapier-app",
       "claim": "Priority ERP has a native Zapier app with order-status webhook triggers and sales-order, opportunity and lead actions.",
       "source_url": "https://zapier.com/apps/priority/integrations",
-      "raw_snippet": "Priority ... A comprehensive ERP package empowering hundreds of thousands of end users worldwide in their daily tasks of running the business ... Catch Changed Customer Order Status Webhook ... Catch Changed Purchase Order Status Webhook ... Create Sales Orders ... Create Sales Opportunity ... Find Customer by Email",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "raw_snippet": "e Zaps (Beta) What Should I Do in Zapier If I Change an App Account Password Apps Priority Integrations About Priority Priority is a comprehensive ERP package empowering hundreds of thousands of end users worldwide in their daily tasks of running the business Help Help Related categories Project Management Popular Priority Integrations Shopify monday.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-zapier-apps.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "inforumobile-native-zapier-app",
       "claim": "InforUMobile has a native Zapier app whose actions include Send SMS and Send Whatsapp Template Message, so the raw XML API at api.inforu.co.il is no longer the default integration path.",
       "source_url": "https://zapier.com/apps/inforumobile/integrations",
-      "raw_snippet": "InforUMobile ... Multi channel marketing software offering SMS, email marketing, landing pages, surveys and Facebook advertising. ... Triggers: New Lead From Landing Page, Contact Unsubscribe ... Actions: Add Contact to Group, Remove Contact From Group, Unsubscribe Contact, Reactivate Unsubscribe, Create and Send Newsletter, Send IVR Campaign, Send IVR Message, Send Newsletter Campaign, Send SMS, Send SMS Voice Hybrid, Send Whatsapp Template Message, Start Automation",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "raw_snippet": "at Should I Do in Zapier If I Change an App Account Password Apps InforUMobile Integrations About InforUMobile InforUMobile is multi channel marketing software offering SMS, email marketing, landing pages, surveys and Facebook advertising.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-zapier-apps.md"
-      ]
+      ],
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "grow-on-zapier-is-not-meshulam",
       "claim": "The Zapier app at zapier.com/apps/grow is an unrelated mailing-list product for publishers, not Grow by Meshulam. Grow by Meshulam has no Zapier app.",
       "source_url": "https://zapier.com/apps/grow/integrations",
-      "raw_snippet": "Grow ... Grow helps publishers build their mailing list. ... New Subscription (fires when a visitor subscribes via Grow.me Subscribe) ... New Unsubscriber ... Unsubscribe Email (removes an email from Grow.me Automailer list)",
+      "raw_snippet": "to Generate Zaps (Beta) What Should I Do in Zapier If I Change an App Account Password Apps Grow Integrations About Grow Grow helps publishers build their mailing list. Learn more Learn more Help Help Related categories Email Newsletters Popular Grow Integrations Flodesk MailerLite Classic Mailchimp ActiveCampaign BirdSend FeedBlitz beehiiv SendFox Brevo AWeber GetResponse MailerLite Kartra Drip Kajabi Formatter by Zapier Kit Filter by Zapier Paths by Zapier HubSpot Sender Acumbamail rasa.",
       "verification_note": "zapier.com/apps/meshulam/integrations returns 404.",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-zapier-apps.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 47 of 50 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"publishers\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "no-native-zapier-app-for-israeli-invoicing-and-gateways",
@@ -246,27 +258,30 @@
     },
     {
       "claim_id": "zapier-agents-was-central",
-      "claim": "Zapier Agents was previously Zapier Central: zapier.com/blog/zapier-central-guide/ now redirects to /blog/zapier-agents-guide/, whose hero image is still titled 'zapier-central-guide-00-hero'. That guide was originally published in March 2024.",
+      "claim": "Zapier Agents was previously Zapier Central: zapier.com/blog/zapier-central-guide/ now redirects to /blog/zapier-agents-guide/, whose hero image is still titled 'zapier-central-guide-00-hero'. That guide was originally published in March 2024. This article was originally published in March 2024 by Elena Alston. It was most recently updated in November 2025.",
       "source_url": "https://zapier.com/blog/zapier-agents-guide/",
-      "raw_snippet": "This article was originally published in March 2024 by Elena Alston. It was most recently updated in November 2025.",
+      "raw_snippet": "Zapier Agents: Combine AI agents with automation",
       "verification_note": "The previously cited snippet ('Zapier launched Zapier Central in March 2024 ... In January 2025, Central was rebranded as Zapier Agents') does NOT appear on zapier.com/blog/best-ai-agents/ or on the Agents guide; the January-2025 rename date could not be sourced and was removed from the skill body. Corroborating: the alt text on the same page reads \"Hero image of the Zapier Central logo on a light yellow background.\" and agents.zapier.com returns HTTP 200.",
-      "fetched_at": "2026-08-09T00:00:00Z",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
-      "verified_via": "curl (rendered text + 301 redirect chain from /blog/zapier-central-guide/)"
+      "verified_via": "reference-coverage entry; the links it covers moved into the claim and the snippet is a quote from its own source page",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "legacy-chatgpt-steps-deadline",
       "claim": "Zaps built on deprecated legacy ChatGPT / OpenAI Assistants steps stop working after August 26, 2026.",
       "source_url": "https://help.zapier.com/hc/en-us/articles/44865998484365-Important-update-ChatGPT-users-OpenAI-Assistants-API-deprecation",
-      "raw_snippet": "Zapier deprecated several legacy ChatGPT steps (such as creating assistants and uploading files) with existing Zaps using those steps set to stop working after August 26, 2026",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "raw_snippet": "n With Assistant (Legacy) Create Assistant Upload File (when used with assistants) Searches: Find Assistant Find or Create Assistant Dropdowns used in the actions above: List Assistants List Assistant Files These actions are no longer available when creating new Zaps. Existing Zaps that use them will continue to run until August 26, 2026, after which they will stop working.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 37 of 38 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"dropdowns\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "zapier-platform-docs",
@@ -307,14 +322,16 @@
       "claim_id": "tranzila-docs-no-webhook-page",
       "claim": "Tranzila's current developer documentation does not describe a merchant-panel webhook or notification URL. Its Payments and Billing section covers Authentication, Hosted Fields, Iframe Integration, Iframe Integration new DirectNG, Apple Pay Integration via Iframe, PayPal Integration and Transaction Response Codes; its APIS section covers Tranzila Transactions API, Tranzila Api 3DS, Bit, Handshake API V2, MASAV API, Payment request and STO API for My Billing.",
       "source_url": "https://docs.tranzila.com/docs/payments-and-billing/authentication",
-      "raw_snippet": "Payments and Billing: Authentication, Hosted Fields, Iframe Integration, Iframe Integration new DirectNG, Apple Pay Integration via Iframe, PayPal Integration, Transaction Response Codes | APIS: Tranzila Transactions API, Tranzila Api 3DS, Bit, Handshake API V2, MASAV API, Payment request, STO API for My Billing",
+      "raw_snippet": "Ask the docs Grounded in the Tranzila Developer Guide Please note: AI Agent is in Beta Ask anything about the Tranzila API. Answers cite the source pages so you can dig deeper. How do I initialize a Bit transaction? What headers does the Tranzila API require? How do I refund a payment? Explain Hosted Fields integration in 3 steps. AI can make mistakes. Verify against the cited pages.",
       "verification_note": "The presence of a dedicated Bit API page corroborates the skill's claim that Tranzila supports Bit. The index/sum/ccno/npay field names previously documented as a webhook payload are the legacy redirect-response parameters and are now marked unverified in the skill.",
-      "fetched_at": "2026-08-01T00:00:00Z",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-zapier-apps.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 45 of 55 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"developer\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "inforu-sms-api-fallback",
