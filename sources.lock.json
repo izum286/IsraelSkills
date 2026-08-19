@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-19T03:00:56.991Z",
+  "generatedAt": "2026-08-19T06:00:53.839Z",
   "sources": [
     {
       "branch": "master",
@@ -41,8 +41,8 @@
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "09e1796e1142e206acbd8d911533348c3d306c65",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "122bebca97a6f2fd254f6a302b28e70d588dd1af",
+      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
     },
     {
       "branch": "master",
@@ -55,8 +55,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "16aca9d97ea9dcb1d41371faa191bd6a9f1000f6",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "ec246aa1577cb8b21db8bee5f6d0823b904a9bd7",
+      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "5b3871c18c3af692e16fa4fe83a5fd271303ecb6",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "5f02f6c4b482b3abe500f6d04383cf1928eb0400",
+      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
     },
     {
       "branch": "master",
@@ -118,8 +118,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "82242e7d954474993325028817c2edc178521faa",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "670baf072e93b918494f62dc1e55197993bedb10",
+      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
     }
   ]
 }
