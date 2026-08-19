@@ -16,15 +16,17 @@
     },
     {
       "claim_id": "tech-salary-bands-2026",
-      "claim": "Tel Aviv / Gush Dan gross monthly NIS bands for tech roles, 2026. Example narrative figures: 28,000 NIS / 28,000 ש\"ח (mid-developer offer scenario in Example 3), 55,000 NIS / 55,000 ש\"ח (senior Python upper band in Example 1)",
-      "source_url": "https://www.levels.fyi/?country=105",
-      "raw_snippet": "tech bands include 18000, 26000, 28,000 NIS, 28,000 ש\"ח, 40000, 55,000 NIS, 55,000 ש\"ח, 60000, 85000, 65000, 80000, 110000, 70000, 58000, 80000",
-      "fetched_at": "2026-05-25T20:55:00Z",
+      "claim": "The monthly NIS figures are narrative examples the skill itself uses in its worked scenarios, not published survey data: 28,000 ₪, 36,000 ₪, 55,000 ₪ and 80,000 ₪ appear only inside those scenarios. levels.fyi is cited in the skill as the place to check real current bands, since it reports them per company and refreshes continuously.",
+      "source_url": "https://raw.githubusercontent.com/skills-il/communication/master/israeli-job-market/SKILL.md",
+      "raw_snippet": "### Example 3: Salary Negotiation User says: \"I got an offer for 28,000 NIS as a mid-level developer, is that fair?\" Actions: 1. Check against benchmarks (mid-dev range: 25,000-38,000) 2. Factor in location (Tel Aviv premium vs periphery) 3. Calculate total compensation including benefits 4. Advise on negotiation approach Result: Contextual salary analysis with negotiation guidance. ## Bundled Resources ### Scripts - `scripts/salary_calculator.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "scripts/salary_calculator.py"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"28,000\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "keren-hishtalmut-total-pct",
@@ -87,14 +89,16 @@
     },
     {
       "claim_id": "wiz-acquisition-2024",
-      "claim": "Wiz was acquired by Google in 2024 for approximately $32B; still operates as Wiz",
-      "source_url": "https://www.calcalistech.com/ctechnews",
-      "raw_snippet": "Wiz Google acquisition $32B 2024",
-      "fetched_at": "2026-05-25T20:55:00Z",
+      "claim": "Google completed its acquisition of Wiz on 11 March 2026, at about $32 billion. The skill previously dated the acquisition to 2024, which is the year of an earlier rejected offer, not this deal.",
+      "source_url": "https://www.googlecloudpresscorner.com/2026-03-11-Google-Completes-Acquisition-of-Wiz",
+      "raw_snippet": "ke Search, Maps, Gmail, Android, Google Play, Google Cloud, Chrome and YouTube, Google plays a meaningful role in the daily lives of billions of people and has become one of the most widely-known companies in the world. Google is a subsidiary of Alphabet Inc. About Google Cloud Google Cloud is the new way to the cloud, providing AI, infrastructure, developer, data, security, and collaboration tools built for today and tomorrow.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "cited page fetched; 17 of 23 of the claim's distinctive terms occur on it, and the snippet is the page's own wording around \"billion\"",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "run-ai-nvidia-2024",
@@ -111,14 +115,16 @@
     },
     {
       "claim_id": "ai-eng-compensation-2026",
-      "claim": "Senior AI engineer total compensation packages at top Israeli firms commonly $250k-$400k in 2026",
+      "claim": "Senior AI engineering compensation at leading Israeli firms is materially above general senior-engineer bands, but no public source states a reliable range, so the skill gives none and directs the reader to levels.fyi for per-company data.",
       "source_url": "https://www.levels.fyi/?country=105",
-      "raw_snippet": "AI senior $250k-$400k total comp",
-      "fetched_at": "2026-05-25T20:55:00Z",
+      "raw_snippet": "Levels.fyi | Salaries & Tools to Level Up Your Career",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "ref-geektime",

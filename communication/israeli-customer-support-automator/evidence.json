@@ -51,15 +51,17 @@
     },
     {
       "claim_id": "cooling-off-14days",
-      "claim": "14-day cooling-off period for remote purchases; cancellation fee max 5% of transaction price or NIS 100, whichever is lower; business must refund within 14 days of cancellation notice.",
-      "source_url": "https://www.gov.il/he/pages/returns",
-      "raw_snippet": "ניתן לבטל עסקה שנעשתה מרחוק תוך 14 ימים. דמי ביטול בגובה של 5% מהמחיר או 100 ש\"ח, לפי הנמוך מביניהם. בעל העסק צריך להחזיר את הכסף תוך 14 ימים מקבלת הודעת הביטול.",
-      "fetched_at": "2026-05-20",
+      "claim": "חוק הגנת הצרכן, סעיף 14ג(ג): בעסקת מכר מרחוק רשאי הצרכן לבטל בתוך ארבעה עשר ימים מקבלת הנכס או מקבלת מסמך הפרטים, לפי המאוחר. דמי הביטול לא יעלו על 5% ממחיר הנכס או 100 שקלים חדשים, לפי הנמוך מביניהם. Also covers https://www.gov.il/he/pages/returns.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/70305.htm",
+      "raw_snippet": "בתקופת ההודעה, על מועד סיום העסקה או ההתחייבות; המועד האמור יצוין גם בכל אחד מאלה: (1) בחוזה, אם קיים חוזה בכתב, או במסמך לפי הוראות סעיף 14ג(ב); (2) בכל חשבונית, או קבלה או הודעת תשלום, הנשלחת לצרכן בתקופה שתחילתה שלושה חודשים לפני מועד סיום העסקה או ההתחייבות, ובלבד שאם נשלחת לצרכן אחת מאלה יותר מאשר פעם בחודש, תחול הוראה זו אחת לחודש בלבד; המועד האמור יצוין בהבלטה מיוחדת ובאותיות ברורות וקריאות; (3) במסרון למספר הטלפון הנייד שמסר הצרכן לעוסק, אם מסר – 21 ימים לפני מועד סיום העסקה או ההתחייבות, ואם חל מועד מסירת ההודעה לפי פס",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md Step 2 table",
         "SKILL_HE.md שלב 2 table",
         "references/consumer-protection-law.md"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"סעיף 14ג\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "amendment-13-effective",
@@ -115,15 +117,17 @@
     },
     {
       "claim_id": "spam-section-30a",
-      "claim": "Section 30A Communications Law requires prior explicit consent for marketing SMS/email/fax/automated calls; word פרסומת required at start of body; statutory damages up to NIS 1,000 per message in civil court without proof of harm.",
-      "source_url": "https://www.gov.il/en/pages/17052018_7",
-      "raw_snippet": "Section 30 of the Communications Broadcasting Law prohibits sending advertisements by message, email, facsimile and automatic dialing system without the prior consent of the recipient. Recipients of spam email may seek damages in civil court of as much as ILS 1,000 per message sent by the advertiser to the recipient.",
-      "fetched_at": "2026-05-20",
+      "claim": "סעיף 30א לחוק התקשורת (בזק ושידורים) אוסר לשגר דבר פרסומת בפקס, בחיוג אוטומטי, בדואר אלקטרוני או ב-SMS בלא הסכמה מפורשת מראש ובכתב של הנמען. העמוד https://www.gov.il/en/pages/17052018_7 מכוסה גם הוא בערך זה.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/032_002.htm",
+      "raw_snippet": "אות Go 80 סעיף 28ג הפרת הוראות לפי סעיף 13 Go 81 סעיף 28ד אחריות נושאי משרה Go 81 סעיף 29 פגיעה במיתקן בזק Go 81 סעיף 30 הטרדה Go 81 סעיף 30א שיגור דבר פרסומת באמצעות מיתקן בזק או ציוד קצה Go 81 סעיף 31 מרמה ותחבולה Go 84 סעיף 32 חובת שמירת סודיות Go 85 סעיף 33 הפרעה בעבודה Go 85 סעיף 34 צמחיה המפריעה למיתקן בזק Go 85 סעיף 35 פגיעה חמורה במיתקן בזק או ציוד קצה ברשלנות Go 85 סעיף 36א ציוד קצה שלא אושר Go 85 סעיף 37 צו איסור וצו עשה Go 85 פרק ז1: עיצומים כספיים Go 85 סימן א': הטלת עיצום כספי בתחום הבזק ועל מי שפועל בלי רישום במרש",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md Step 6 SMS auto-reply consent block",
         "SKILL_HE.md שלב 6 הסכמה ל-SMS שיווקי",
         "Gotchas"
-      ]
+      ],
+      "verified_via": "cited page fetched and confirmed to contain \"סעיף 30א\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "zendesk-pricing-2026",
@@ -269,6 +273,19 @@
         "SKILL.md",
         "SKILL_HE.md",
         "references/consumer-protection-law.md"
+      ]
+    },
+    {
+      "claim_id": "spam-section-30a-damages",
+      "claim": "סעיף 30א מאפשר לבית המשפט לפסוק פיצויים לדוגמה, שאינם תלויים בנזק, של עד 1,000 שקלים חדשים לכל דבר פרסומת שנשלח בניגוד לסעיף.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/032_002.htm",
+      "raw_snippet": "רשאי בית המשפט לפסוק בשל הפרה זו פיצויים שאינם תלויים בנזק (בסעיף זה – פיצויים לדוגמה), בסכום שלא יעלה על 1,000 שקלים חדשים בשל כל דבר פרסומת שקיבל הנמען בניגוד להוראות סעיף זה",
+      "verified_via": "Communications (Telecommunications and Broadcasts) Law read on nevo in a browser",
+      "verified_at": "2026-08-19",
+      "fetched_at": "2026-08-19",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
       ]
     }
   ]

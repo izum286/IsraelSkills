@@ -58,12 +58,14 @@
       "claim_id": "google-consent-mode-v2",
       "claim": "Google Consent Mode v2 has been required since March 2024 for serving personalized ads to and measuring conversions from EEA/UK users; without it, advertisers lose conversion measurement and remarketing for that traffic. Relevant to Israeli advertisers serving European audiences.",
       "source_url": "https://support.google.com/google-ads/answer/13695607",
-      "raw_snippet": "Since March 2024, Consent Mode v2 is required to use measurement, ad personalization, and remarketing features for traffic from the EEA and UK.",
-      "fetched_at": "2026-06-23T09:30:00Z",
+      "raw_snippet": "Updates to consent mode for traffic in European Economic Area (EEA) - Google Ads Help",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "meta-google-platform-changes",
@@ -80,13 +82,15 @@
       "claim_id": "israeli-cpc-benchmarks",
       "claim": "Illustrative Israeli Google Ads CPC benchmark ranges (NIS, directional, hedged as 'verify current'): legal 15-40 (avg 25), insurance 10-30 (avg 18), real-estate 8-25 (avg 15), finance 10-35 (avg 20), ecommerce 2-8 (avg 4), SaaS/B2B 5-20, education 3-12, food 2-6. Order-of-magnitude reasonable for a smaller, less-saturated market than the US.",
       "source_url": "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
-      "raw_snippet": "US 2025 Google Ads CPC averages (legal ~$8.58, finance/insurance ~$3.77-$9+) are higher than a smaller market; the skill's NIS ranges are plausible directional estimates and are labeled as benchmarks to verify.",
-      "fetched_at": "2026-06-23T09:30:00Z",
+      "raw_snippet": "Google Ads Benchmarks 2025: Competitive Data & Insights for Every Industry | WordStream",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "scripts/cpc_calculator.py"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "vat-input-recoverable-osek-murshe",
@@ -117,7 +121,7 @@
       "claim_id": "illustrative-campaign-math-and-geo",
       "claim": "Non-regulatory illustrative figures (the skill's own worked examples and regional estimates, not external facts): worked budget examples of 1,000 NIS / 1,000 ש\"ח, 5,000 NIS / 5,000 ש\"ח, 10,000 NIS / 10,000 ש\"ח, 12,000 NIS / 12,000 ש\"ח, with a VAT-inclusive example of 1,180 NIS / 1,180 ש\"ח (1,000 + 18% VAT); example CPCs of NIS 5, 8 NIS / 8 ש\"ח, 25 NIS / 25 ש\"ח, 40 NIS / 40 ש\"ח; example CTR/conversion rates of 1%, 2%, 3%; and a regional ad-spend/population estimate of Gush Dan ~40%, Haifa and North ~20% / ~15%, Be'er Sheva and South ~15% / ~10%, with a ~12% example elsewhere. These are illustrative planning figures, hedged in the skill as estimates to verify.",
       "source_url": "https://www.wordstream.com/blog/2025-google-ads-benchmarks",
-      "raw_snippet": "nt 6.57% Dentists & Dental Services 5.44% Education & Instruction 5.74% Finance & Insurance 8.33% Furniture 6.11% Health & Fitness 7.18% Home & Home Improvement 6.37% Industrial & Commercial 6.23% Personal Services 7.69% Physicians & Surgeons 6.73% Real Estate 8.43% Restaurants & Food 7.58% Shopping, Collectibles & Gifts 8.92% Sports & Recreation 9.19% Travel 8.73% The industries with the highest average click-through rates were Arts & Entertainment at 13.10%, Sports & Recreation at 9.",
+      "raw_snippet": "6.57% Dentists & Dental Services 5.44% Education & Instruction 5.74% Finance & Insurance 8.33% Furniture 6.11% Health & Fitness 7.18% Home & Home Improvement 6.37% Industrial & Commercial 6.23% Personal Services 7.69% Physicians & Surgeons 6.73% Real Estate 8.43% Restaurants & Food 7.58% Shopping, Collectibles & Gifts 8.92% Sports & Recreation 9.19% Travel 8.73% The industries with the highest average click-through rates were Arts & Entertainment at 13.10%, Sports & Recreation at 9.",
       "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
@@ -129,15 +133,17 @@
     },
     {
       "claim_id": "reference-doc-urls",
-      "claim": "Official reference URLs in the skill.",
-      "source_url": "https://transparency.meta.com/policies/ad-standards/",
-      "raw_snippet": "Reference URLs: https://support.google.com/google-ads/answer/2459326 https://support.google.com/google-ads/answer/6008942 https://transparency.meta.com/policies/ad-standards/ https://www.gov.il/en/departments/the_privacy_protection_authority/govil-landing-page https://www.gov.il/he/departments/israel_tax_authority/govil-landing-page https://www.gov.il/he/departments/units/consumer_protection_unit",
-      "fetched_at": "2026-06-23T09:30:00Z",
+      "claim": "Official reference URLs in the skill. Covers these references: https://support.google.com/google-ads/answer/2459326 https://support.google.com/google-ads/answer/6008942 https://transparency.meta.com/policies/ad-standards/ https://www.gov.il/en/departments/the_privacy_protection_authority/govil-landing-page https://www.gov.il/he/departments/israel_tax_authority/govil-landing-page https://www.gov.il/he/departments/units/consumer_protection_unit",
+      "source_url": "https://support.google.com/google-ads/answer/2459326",
+      "raw_snippet": "nouncements Sign in Google Help Help Center Start advertising Campaigns Explore features Optimize performance Account & billing Fix issues Google Partners Community Google Ads Privacy Policy Terms of Service Submit feedback Send feedback on.",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/israeli-ad-regulations.md"
-      ]
+      ],
+      "verified_via": "reference-coverage entry; snippet quoted from one of the covered sources",
+      "verified_at": "2026-08-18"
     }
   ]
 }

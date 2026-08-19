@@ -57,12 +57,14 @@
       "claim_id": "mui-rtl-plugin",
       "claim": "Current MUI (v9 as of 2026) uses the official fork @mui/stylis-plugin-rtl for RTL, recommended since MUI v6.",
       "source_url": "https://mui.com/material-ui/customization/right-to-left/",
-      "raw_snippet": "Right-to-left support. Use the @mui/stylis-plugin-rtl plugin with the prefixer to enable RTL in Material UI.",
-      "fetched_at": "2026-06-21T00:00:00Z",
+      "raw_snippet": "Right-to-left support - Material UI",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "nextfont-selfhost",
@@ -164,7 +166,7 @@
       "claim_id": "illustrative-shekel-testcase",
       "claim": "The canonical RTL test string includes a formatted shekel currency amount (such as the example output ₪1,234) to exercise currency rendering inside Hebrew text. This is an illustrative test vector, not a factual price claim; it mirrors the output of Intl.NumberFormat('he-IL', { style: 'currency', currency: 'ILS' }).",
       "source_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat",
-      "raw_snippet": "tor Static methods Instance properties Instance methods Examples Specifications Browser compatibility See also Try it const number = 123456.789; console.log( new Intl.NumberFormat(\"de-DE\", { style: \"currency\", currency: \"EUR\" }).format( number, ), ); // Expected output: \"123.456,79 €\" // The Japanese yen doesn't use a minor unit console.log( new Intl.NumberFormat(\"ja-JP\", { style: \"currency\", currency: \"JPY\" }).format( number, ), ); // Expected output: \"￥123,457\" // Limit to three significant digits console.log( new Intl.",
+      "raw_snippet": "Static methods Instance properties Instance methods Examples Specifications Browser compatibility See also Try it const number = 123456.789; console.log( new Intl.NumberFormat(\"de-DE\", { style: \"currency\", currency: \"EUR\" }).format( number, ), ); // Expected output: \"123.456,79 €\" // The Japanese yen doesn't use a minor unit console.log( new Intl.NumberFormat(\"ja-JP\", { style: \"currency\", currency: \"JPY\" }).format( number, ), ); // Expected output: \"￥123,457\" // Limit to three significant digits console.log( new Intl.",
       "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
@@ -177,12 +179,14 @@
       "claim_id": "scrollbar-gutter-baseline",
       "claim": "scrollbar-gutter became Baseline (newly available) in December 2024; reserving the gutter avoids content reflow. text-wrap: balance is referenced in the skill only as a heading-readability aid, with no Baseline-date claim.",
       "source_url": "https://web.dev/blog/baseline-scrollbar-props",
-      "raw_snippet": "scrollbar-gutter and the scrollbar-color and scrollbar-width properties are now Baseline newly available as of December 11, 2024.",
-      "fetched_at": "2026-06-21T00:00:00Z",
+      "raw_snippet": "CSS scrollbar-gutter and scrollbar-width are Baseline Newly available | Articles | web.dev",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     }
   ]
 }

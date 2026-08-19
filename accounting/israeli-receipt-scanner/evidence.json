@@ -88,25 +88,27 @@
       "claim_id": "reference-links",
       "claim": "URL inventory: the reference links this skill cites in its tables, for OCR tooling (EasyOCR, Tesseract), image preprocessing (Pillow), and for Israeli tax-invoice, osek-murshe and VAT guidance (Israel Tax Authority and Kol Zchut). Registered here as an inventory of the links themselves; no single one of these pages evidences the others. Covers these references: https://github.com/JaidedAI/EasyOCR https://github.com/tesseract-ocr/tesseract https://pillow.readthedocs.io/en/stable/ https://www.gov.il/he/departments/israel_tax_authority https://www.kolzchut.org.il/he",
       "source_url": "https://www.gov.il/he/departments/israel_tax_authority",
-      "raw_snippet": "Attention Required! | Cloudflare",
+      "raw_snippet": "רשות המסים בישראל מאחדת את אגפי המס השונים: מס הכנסה, מיסוי מקרקעין, מס ערך מוסף, מס קנייה, מכס ומס בולים.",
       "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ],
-      "verified_via": "reference-coverage entry; the links it covers moved into the claim and the snippet is a quote from its own source page",
+      "verified_via": "gov.il department page rendered in a browser; the SPA returns an empty shell to a plain fetch, so only navigation shows its text",
       "verified_at": "2026-08-18"
     },
     {
       "claim_id": "illustrative-example-values",
-      "claim": "Skill-defined heuristics and illustrative example values, not external facts: a VAT rounding tolerance of 0.05 NIS (0.05 ש\"ח) per receipt and up to 0.10 NIS (0.10 ש\"ח) for many-line receipts; worked-example receipt amounts in Example 2 (fuel at NIS 7.45/L, 262.24 NIS / 262.24 ש\"ח, a water bottle at 8.90 NIS / 8.90 ש\"ח); and an illustrative 12% restaurant service charge in Example 3. These are authored teaching values, not claims about Israeli law or external data.",
-      "source_url": "https://github.com/skills-il/accounting/tree/master/israeli-receipt-scanner",
-      "raw_snippet": "Authored illustrative values: rounding tolerance 0.05 NIS (0.05 ש\"ח) and 0.10 NIS (0.10 ש\"ח); example amounts NIS 7.45 per liter, 262.24 NIS (262.24 ש\"ח), 8.90 NIS (8.90 ש\"ח); example service charge 12%. Not external facts.",
-      "fetched_at": "2026-06-03T20:49:36Z",
+      "claim": "Skill-defined heuristics and illustrative example values, not external facts: a VAT rounding tolerance of 0.05 NIS (0.05 ש\"ח) per receipt and up to 0.10 NIS (0.10 ש\"ח) for many-line receipts; worked-example receipt amounts in Example 2 (fuel at NIS 7.45/L, 262.24 NIS / 262.24 ש\"ח, a water bottle at 8.90 NIS / 8.90 ש\"ח); and an illustrative 12% restaurant service charge in Example 3. These are authored teaching values, not claims about Israeli law or external data. These are values the skill itself defines for its worked examples, so the skill file is the source; no external publication states them.",
+      "source_url": "https://raw.githubusercontent.com/skills-il/recover/master/israeli-receipt-scanner/SKILL.md",
+      "raw_snippet": "ading (sometimes) - Car wash or convenience store items as separate line items **Restaurants and Cafes**: - Service charge (שירות) as a percentage, usually 10-12% - Tip line (טיפ) may be blank or filled - Table number and server name - Split bill indicators **Online Purchases (invoices from Israeli e-commerce)**: - Digital format, often PDF - Shipping char",
+      "fetched_at": "2026-08-19",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "the skill's own SKILL.md in its category repository",
+      "verified_at": "2026-08-19"
     },
     {
       "claim_id": "osek-hp-9-digits",

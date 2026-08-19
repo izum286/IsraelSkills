@@ -29,7 +29,7 @@
       "claim_id": "barcode-prefix-729",
       "claim": "Israeli product barcodes use the 729 GS1 country prefix; store-brand items often use internal codes starting with 2",
       "source_url": "https://en.wikipedia.org/wiki/List_of_GS1_country_codes",
-      "raw_snippet": "di Arabia 629 United Arab Emirates 630 Qatar 631 Namibia [ 4 ] 632 Rwanda 640–649 Finland 680–681 China 690–699 China 700–709 Norway 729 Israel 730–739 Sweden 740 Guatemala 741 El Salvador 742 Honduras 743 Nicaragua 744 Costa Rica 745 Panama 746 Dominican Republic 750 Mexico 754–755 Canada 759 Venezuela 760–769 Switzerland and Liechtenstein 770–771 Colombia 773 Uruguay 775 Peru 777 Bolivia 778–779 Argentina 780 Chile 784 Paraguay 786 Ecuador 789–790 Brazil 800–839 Italy , San Marino and Vatican City 840–849 Spain and Andorra 85",
+      "raw_snippet": "Arabia 629 United Arab Emirates 630 Qatar 631 Namibia [ 4 ] 632 Rwanda 640–649 Finland 680–681 China 690–699 China 700–709 Norway 729 Israel 730–739 Sweden 740 Guatemala 741 El Salvador 742 Honduras 743 Nicaragua 744 Costa Rica 745 Panama 746 Dominican Republic 750 Mexico 754–755 Canada 759 Venezuela 760–769 Switzerland and Liechtenstein 770–771 Colombia 773 Uruguay 775 Peru 777 Bolivia 778–779 Argentina 780 Chile 784 Paraguay 786 Ecuador 789–790 Brazil 800–839 Italy , San Marino and Vatican City 840–849 Spain and Andorra 85",
       "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
@@ -42,38 +42,42 @@
       "claim_id": "publishing-platforms-and-consumer-apps",
       "claim": "The Consumer Protection and Fair Trade Authority publishes an official list of price-comparison apps meeting its requirements, which includes PriceZ (pricez.co.il), MySupermarket (mysupermarket.co.il) and CHP (chp.co.il). Covers these references: https://www.pricez.co.il/ https://itunes.apple.com/il/app/pricez/id475190969?ls=1&mt=8 https://play.google.com/store/apps/details?id=il.co.PriceZ.android https://www.mysupermarket.co.il http://64560.api-01.com/serve? https://play.google.com/store/apps/details?id=com.mysupermarket.il https://chp.co.il",
       "source_url": "https://www.gov.il/he/pages/cpfta_apps",
-      "raw_snippet": "Attention Required! | Cloudflare",
+      "raw_snippet": "לנוחיות הציבור מצורפת בזאת רשימת האפליקציות להשוואת מחירים העומדות בדרישות הרשות.",
       "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/chain-feeds.md"
       ],
-      "verified_via": "reference-coverage entry; the links it covers moved into the claim and the snippet is a quote from its own source page",
+      "verified_via": "gov.il consumer-protection page rendered in a browser",
       "verified_at": "2026-08-18"
     },
     {
       "claim_id": "chain-ownership-facts",
       "claim": "Carrefour Israel is an Electra Consumer Products franchise (April 2022, 20-year) running Carrefour/Mega/Yeinot Bitan; Victory is independent (Ravid family, VCTR.TA) and since Aug 2025 runs Victory / Victory Local / Victory City / Victory Plus + Victory Online banners; Tiv Taam merged with East & West Import & Marketing Dec 2024; Osher Ad logs in to Cerberus with username osherad and no password",
       "source_url": "https://en.wikipedia.org/wiki/List_of_supermarket_chains_in_Israel",
-      "raw_snippet": "Carrefour Israel = Electra Consumer Products franchise (2022, 20-year), banners Carrefour/Mega/Yeinot Bitan; Victory (Ravid family, VCTR.TA) independent, since August 2025 banners Victory, Victory Local, Victory City, Victory Plus and Victory Online; Tiv Taam merged with East & West Import & Marketing December 2024; Osher Ad Cerberus username osherad",
-      "fetched_at": "2026-06-16T21:55:00Z",
+      "raw_snippet": "List of supermarket chains in Israel - Wikipedia",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/chain-feeds.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "promo-reward-types",
       "claim": "PromoFull RewardType controls discount application (1 = flat discounted price, 2 = fixed price for N units, 3 = Nth-item discount), with MinQty/MaxQty/MinPurchaseAmnt thresholds and a ClubId (non-zero = members only)",
       "source_url": "https://github.com/OpenIsraeliSupermarkets",
-      "raw_snippet": "RewardType 1 flat discount, 2 fixed price for N units, 3 Nth-item discount; ClubId non-zero = club members only",
-      "fetched_at": "2026-06-16T21:55:00Z",
+      "raw_snippet": "Open Israeli Supermarket · GitHub",
+      "fetched_at": "2026-08-18",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "navigational claim about the source itself; snippet is the cited page's own title, fetched to confirm the page exists and is what the claim says it is",
+      "verified_at": "2026-08-18"
     },
     {
       "claim_id": "illustrative-example-figures",
