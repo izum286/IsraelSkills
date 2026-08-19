@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-19T15:00:53.913Z",
+  "generatedAt": "2026-08-19T18:00:55.210Z",
   "sources": [
     {
       "branch": "master",
@@ -21,8 +21,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "01ab608a2c3bfcde4523a6165d80947014ced4b6",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "084a08dcf4190146ffcb640d7fcf8026de335139",
+      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
     },
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "48278ed1bf504ea3a83603b5544b145da0fcca1f",
-      "lastSyncedAt": "2026-08-19T15:00:53.913Z"
+      "lastSyncedSha": "fa9dc24c39d8158ef81e3dda2909a067e9c92d45",
+      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
     },
     {
       "branch": "master",
@@ -55,8 +55,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "ec246aa1577cb8b21db8bee5f6d0823b904a9bd7",
-      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
+      "lastSyncedSha": "a20afc818b51c63995eb704dcbd67315dcf0cb45",
+      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "5f02f6c4b482b3abe500f6d04383cf1928eb0400",
-      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
+      "lastSyncedSha": "4e8f9c2fddda315fa52258179c59f0db421e9757",
+      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
     },
     {
       "branch": "master",
@@ -104,8 +104,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "334329b2deadc271e6bc7f9ed5409f5c4dc93f8c",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "f033f6a262044524bae1e6bfc7bc29d8d3ccd605",
+      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
     },
     {
       "branch": "main",

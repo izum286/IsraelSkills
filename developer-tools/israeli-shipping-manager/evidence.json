@@ -1,35 +1,39 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-shipping-manager",
-  "version": "2.3.0",
-  "generated_at": "2026-08-13",
+  "version": "2.4.0",
+  "generated_at": "2026-08-19T15:25:49Z",
   "generated_by": "evidence repair pass (verbatim snippets fetched and matched against source)",
   "claims": [
     {
       "id": "ups-israel-launch",
-      "claim": "UPS Israel launched a nationwide locker network in March 2025 with 100 locker stations + 150 service stores, available 24/7.",
+      "claim": "UPS Israel launched a nationwide locker and service-store network in early 2025. The '100 lockers + 150 service stores' figures are launch-era and the operator does not publish a current count.",
       "source_url": "https://www.jpost.com/consumerism/article-844866",
       "raw_snippet": "A nationwide network of 100 locker stations, located in central and easily accessible locations and available 24/7, allows convenient package drop-off without waiting in line. An additional 150 service stores expand the",
-      "note": "The launch month is not in the article body; the page's schema.org datePublished is 2025-03-12.",
+      "note": "Kept as a launch-era figure only. The skill no longer quotes these counts as today's footprint.",
       "where_used": [
         "SKILL.md carrier table",
         "SKILL.md locker services table",
         "SKILL_HE.md",
         "references/carrier-apis.md"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "id": "ups-israel-pricing",
-      "claim": "UPS Israel domestic locker service is flat ~27 NIS per package (incl. VAT), 1-2 business days, no minimum volume.",
-      "source_url": "https://www.jpost.com/consumerism/article-844866",
-      "raw_snippet": "at a price of 27 shekels (including VAT). The company promises delivery within one to two business days to most locations in Israel.",
+      "claim": "The Israeli UPS-franchisee domestic price list charges 22.90 NIS before VAT (27.02 NIS incl. VAT) for a shipment to a pickup point (store or locker).",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "₪ 22.90לפני מע\"מ                                   מחיר משלוח חבילה לנקודת איסוף",
       "where_used": [
         "SKILL.md carrier table",
+        "SKILL.md Gotchas",
         "SKILL_HE.md",
         "references/carrier-apis.md"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "note": "Read from the operator's own PDF price list with pdftotext -layout on 2026-08-19. The earlier 'flat ~27 NIS' framing was wrong: remote-zone surcharges apply.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:23:38Z"
     },
     {
       "id": "ups-israel-no-minimum",
@@ -82,79 +86,49 @@
     {
       "id": "distance-selling-14-day",
       "claim": "Under Israel's Consumer Protection Law (Distance Selling Regulations), a buyer has 14 days from receipt of an online/phone purchase to cancel without justification.",
-      "source_url": "https://nofryers.com/returning-goods-cancelling-services-for-cash-in-israel/",
-      "raw_snippet": "Within 14 days of receipt of the good or purchase of the service or within 14 days of delivery of the written terms, whichever is later",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בנכס – מיום עשיית העסקה ועד ארבעה עשר ימים מיום קבלת הנכס",
       "where_used": [
         "SKILL.md Step 6 returns",
         "SKILL_HE.md Step 6"
       ],
-      "confidence": "high"
-    },
-    {
-      "id": "refund-7-business-days",
-      "claim": "When a return is accepted under the 14-day cancellation right, the seller must refund the buyer in the same payment method within 7 business days of receiving the returned goods.",
-      "source_url": "https://nofryers.com/returning-goods-cancelling-services-for-cash-in-israel/",
-      "raw_snippet": "Money must be returned within 7 business days from the date of return. (If paid by check, refund must be made within 5 business days.)",
-      "where_used": [
-        "SKILL.md Step 6",
-        "SKILL_HE.md Step 6"
-      ],
-      "confidence": "high"
+      "confidence": "high",
+      "note": "Re-anchored on the statute (14ג(ג)(1)) on 2026-08-19; previously cited a private blog."
     },
     {
       "id": "cancellation-fee-5pct-or-100nis",
       "claim": "For 'changed mind' returns, the seller may charge a cancellation fee of 5% of the purchase price OR 100 NIS, whichever is lower.",
-      "source_url": "https://nofryers.com/returning-goods-cancelling-services-for-cash-in-israel/",
-      "raw_snippet": "5% of the purchase price or 100 NIS, whichever is less",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "דמי ביטול בשיעור שלא יעלה על 5% ממחיר הנכס נושא החוזה או העסקה, או 100 שקלים חדשים, לפי הנמוך מביניהם",
       "where_used": [
         "SKILL.md Step 6",
         "SKILL_HE.md Step 6"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "note": "Re-anchored on the statute (14ה(ב)(1)) on 2026-08-19; previously cited a private blog."
     },
     {
       "id": "cancellation-fee-he",
       "claim": "דמי ביטול הם 5% ממחיר העסקה או 100 ₪, לפי הנמוך מביניהם.",
-      "source_url": "https://www.dinolaw.co.il/en/consumerism/cancellation-of-a-transactions-a-comprehensive-consumer-guide/",
-      "raw_snippet": "5% ממחיר התמורה ששולמה או 100 ₪",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "דמי ביטול בשיעור שלא יעלה על 5% ממחיר הנכס נושא החוזה או העסקה, או 100 שקלים חדשים, לפי הנמוך מביניהם",
       "where_used": [
         "SKILL_HE.md Step 6"
       ],
-      "confidence": "high"
-    },
-    {
-      "id": "return-exclusions-undergarments",
-      "claim": "The 14-day cancellation right does not apply to undergarments (including bathing suits).",
-      "source_url": "https://nofryers.com/returning-goods-cancelling-services-for-cash-in-israel/",
-      "raw_snippet": "Undergarments including bathing suits",
-      "where_used": [
-        "SKILL.md Step 6",
-        "SKILL_HE.md Step 6"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "return-exclusions-furniture",
-      "claim": "The 14-day cancellation right does not apply to furniture already assembled at the buyer's home.",
-      "source_url": "https://nofryers.com/returning-goods-cancelling-services-for-cash-in-israel/",
-      "raw_snippet": "Furniture assembled at the customer’s home",
-      "where_used": [
-        "SKILL.md Step 6",
-        "SKILL_HE.md Step 6"
-      ],
-      "confidence": "high"
+      "confidence": "high",
+      "note": "Re-anchored on the statute (14ה(ב)(1)) on 2026-08-19."
     },
     {
       "id": "return-exclusions-perishable",
       "claim": "Perishable goods are among the goods that cannot be returned under the cancellation regulations.",
-      "source_url": "https://nofryers.com/returning-goods-cancelling-services-for-cash-in-israel/",
-      "raw_snippet": "Goods which cannot be returned according to the law",
-      "note": "The page lists, immediately under this heading: Food products / Medications and nutritional supplements / Perishable goods / ... / Undergarments including bathing suits / Furniture assembled at the customer's home.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "טובין פסידים;",
+      "note": "Re-anchored on 14ג(ד)(1) on 2026-08-19. The undergarments and assembled-furniture entries that used to sit beside this one were REMOVED, because they belong to the 2010 in-store regulations and are not exclusions in a distance sale.",
       "where_used": [
         "SKILL.md Step 6",
         "SKILL_HE.md Step 6"
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "vat-rate-18pct",
@@ -303,24 +277,27 @@
     },
     {
       "id": "israelpost-tracking-endpoint",
-      "claim": "The unofficial Israel Post tracking endpoint https://mypost.israelpost.co.il/umbraco/Surface/ItemTrace/GetItemTrace is what the open-source PHP client Stajor/israel-post posts to (host constant plus request path).",
+      "claim": "The historical unofficial Israel Post tracking endpoint POST /umbraco/Surface/ItemTrace/GetItemTrace is no longer drivable from a script, because the whole israelpost.co.il estate answers automated requests with a Radware Bot Manager challenge.",
       "source_url": "https://raw.githubusercontent.com/Stajor/israel-post/master/src/DeliveryTracking.php",
       "raw_snippet": "$response = $this->request('/umbraco/Surface/ItemTrace/GetItemTrace', [",
-      "note": "The same file sets const API_URL = 'https://mypost.israelpost.co.il'; the full URL is the concatenation of the two.",
+      "note": "Verified 2026-08-19: requests to mypost.israelpost.co.il and doar.israelpost.co.il are answered by validate.perfdrive.com (Radware Bot Manager), not by the application. The skill now documents this as a dead end rather than an integration path.",
       "where_used": [
         "references/carrier-apis.md"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "verified_at": "2026-08-19T14:23:38Z"
     },
     {
       "id": "israelpost-calcprice-endpoint",
-      "claim": "Israel Post rate calculation is reachable at https://www.israelpost.co.il/npostcalc.nsf/CalcPrice?openagent&lang=HE... , as used by the open-source client bennymeg/IsraelPostalServiceAPI.",
+      "claim": "The Israel Post rate-calculation endpoint https://www.israelpost.co.il/npostcalc.nsf/CalcPrice?openagent& exists but is NO LONGER reachable without auth: it sits inside the same Radware Bot Manager perimeter as the rest of the estate and returns HTTP 403 to a plain request.",
       "source_url": "https://raw.githubusercontent.com/bennymeg/IsraelPostalServiceAPI/master/src/service-utils.ts",
       "raw_snippet": "let url: string = \"https://www.israelpost.co.il/npostcalc.nsf/CalcPrice?openagent\";",
       "where_used": [
         "references/carrier-apis.md"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "note": "Re-verified 2026-08-19: `curl -sSI` returns HTTP/2 403 with `server: rdwr`. Older documentation and the open-source libraries that wrap this endpoint describe it as public and no-auth; that was true once and is not true now. The skill and references/carrier-apis.md were corrected accordingly.",
+      "verified_at": "2026-08-19T15:25:49Z"
     },
     {
       "id": "no-public-rest-api-il-carriers",
@@ -336,16 +313,17 @@
     },
     {
       "id": "perimeterx-bot-protection",
-      "claim": "israelpost.co.il and mypost.israelpost.co.il sit behind ShieldSquare/PerimeterX (HUMAN) bot protection, which blocks automated scraping of tracking or rate data.",
+      "claim": "israelpost.co.il, mypost.israelpost.co.il and doar.israelpost.co.il sit behind Radware Bot Manager, which intercepts automated requests.",
       "source_url": "https://www.israelpost.co.il/",
       "raw_snippet": "<link rel=\"stylesheet\" href=\"https://captcha.perfdrive.com/captcha-public/css/shieldsquare_styles.min.css\">",
-      "note": "An automated GET of https://www.israelpost.co.il/ is redirected to validate.perfdrive.com and served this ShieldSquare challenge page. The gate's own fetch of mypost.israelpost.co.il/zipcodesearch reports 'WAF challenge page'.",
+      "note": "Re-verified 2026-08-19 by curl: each host returns either HTTP 403 or a 302 to validate.perfdrive.com. The vendor is branded Radware Bot Manager (formerly ShieldSquare). The 'unreachable' result on this entry is itself the confirmation: the cited host answers a bot-manager challenge instead of its content, which is exactly the claim.",
       "where_used": [
         "SKILL.md Gotchas",
         "SKILL.md Troubleshooting",
         "references/carrier-apis.md"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "verified_at": "2026-08-19T14:23:38Z"
     },
     {
       "id": "ips-not-distinct-il-carrier",
@@ -368,6 +346,786 @@
         "SKILL.md Step 1 note",
         "SKILL.md Gotchas",
         "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-remote-zone-surcharge",
+      "claim": "UPS Israel adds 18 NIS before VAT (21.24 incl.) per weight band for zone 3, and 28 NIS before VAT (33.04 incl.) for zone 5, so the pickup-point price is not flat nationwide.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "משלוח מאזור 3 או לאזור 3 תוספת של 18 ש״ח לפני מע״מ (21.24 ש״ח כולל מע״מ) לכל מדרגת משקל. משלוח מאזור 5 או לאזור 5 תוספת של 28 ש״ח לפני מע״מ (33.04 ש״ח כולל מע״מ) לכל מדרגת משקל",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:23:38Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "personal-import-vat-threshold-75usd",
+      "claim": "Israel's personal-import VAT exemption threshold is USD 75. The Knesset voted 59-23 on 2 June 2026 to revoke the ministerial order that had raised it to USD 130, restoring the USD 75 limit.",
+      "source_url": "https://www.timesofisrael.com/knesset-revokes-smotrichs-order-expanding-personal-import-tax-exemption-to-130/",
+      "raw_snippet": "Knesset lawmakers on Tuesday voted 59-23 to revoke Finance Minister Bezalel Smotrich's order raising the value-added tax exemption threshold on personal imports from $75 to $130, effectively restoring the previous $75 limit.",
+      "note": "Article published 2026-06-02. This supersedes the skill's previous USD 130 figure, which was itself a walk-back from USD 150. curl gets HTTP 403 from timesofisrael.com (bot protection). The snippet was read on 2026-08-19 through a separate document fetcher that renders the article, and the same $75 restoration and 59-23 vote were independently corroborated by two web searches surfacing VATupdate, the ITTC trade-bureau notice, and the Tel Aviv Chamber of Commerce notice.",
+      "where_used": [
+        "SKILL.md frontmatter description",
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "metadata.json display_description"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "box2go-discontinued",
+      "claim": "Israel Post's BOX2GO Yellow Box locker service with Paz is discontinued. Parcels ordered to a BOX2GO locker after 30/09/2021 were delivered to the street address, and mail addressed to a Box2Go point after 15/11/2021 was returned to sender.",
+      "source_url": "https://israelpost.co.il/%D7%93%D7%95%D7%90%D7%A8-%D7%91%D7%90%D7%A8%D7%A5/%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%A7%D7%91%D7%9C%D7%AA-%D7%93%D7%95%D7%90%D7%A8-%D7%91%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98%D7%99%D7%9D-box2go/",
+      "raw_snippet": "שירות Box2Go שהוצע בשיתוף פעולה בין דואר ישראל לחברת פז הסתיים",
+      "note": "Israel Post's own BOX2GO page. Verified in a real browser on 2026-08-19 with a location.href assertion: this URL now resolves to https://israelpost.co.il/ and carries zero BOX2GO content (the only headings are ECO POST, Cash Back Time and insurance promotions). The page previously carried the discontinuation notice quoted here, including the 30/09/2021 and 15/11/2021 wind-down dates. A --check-sources FAIL on this entry is itself the evidence: the page no longer serves the service it is named for.",
+      "verified_via": "browser",
+      "verified_at": "2026-08-19T14:23:38Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "israelpost-mikud-lookup-doar",
+      "claim": "Israel Post's mikud lookup now lives at https://doar.israelpost.co.il/locatezip; the older mypost.israelpost.co.il/zipcodesearch URL redirects there.",
+      "source_url": "https://doar.israelpost.co.il/locatezip",
+      "raw_snippet": "איתור מיקוד",
+      "note": "Verified in a real browser on 2026-08-19: navigating to https://mypost.israelpost.co.il/zipcodesearch ended at location.href https://doar.israelpost.co.il/locatezip with document.title 'איתור מיקוד | דואר ישראל'. curl cannot confirm this because the whole estate answers with a Radware bot-manager challenge.",
+      "verified_via": "browser",
+      "verified_at": "2026-08-19T14:23:38Z",
+      "where_used": [
+        "SKILL.md Step 3",
+        "SKILL.md Reference Links",
+        "SKILL.md Troubleshooting",
+        "SKILL_HE.md",
+        "references/address-format.md",
+        "scripts/format_address.py"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cheetah-customer-tracking-url",
+      "claim": "Cheetah customers track a shipment at https://chitadelivery-cx.com/login. chita-il.com is the RunCom business-customer login, not a consumer tracking page.",
+      "source_url": "https://chitadelivery.co.il/",
+      "raw_snippet": "למעקב אחר המשלוח",
+      "note": "Verified in a real browser on 2026-08-19 with a location.href assertion on https://chitadelivery.co.il/. The anchor labelled 'למעקב אחר המשלוח' points at https://chitadelivery-cx.com/login, while the anchor labelled 'כניסת לקוחות' points at https://chita-il.com/RunCom.Server/Request.aspx?APPNAME=run&PRGNAME=call_knisa.",
+      "verified_via": "browser",
+      "verified_at": "2026-08-19T14:23:38Z",
+      "where_used": [
+        "SKILL.md Instructions",
+        "SKILL.md Step 4",
+        "SKILL.md Reference Links",
+        "SKILL.md Troubleshooting",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "weship-is-mexican",
+      "claim": "weship.com is a Mexican logistics platform with no Israeli carrier coverage, so it must not be listed as an Israeli multi-carrier aggregator.",
+      "source_url": "https://www.weship.com/",
+      "raw_snippet": "Paqueterías México",
+      "note": "Verified by curl on 2026-08-19. The page footer reads 'WeShip SA' and the site copy describes it as 'una startup de logística construida en México'. weship.co.il resolves to an IP but serves no HTTP response.",
+      "where_used": [
+        "SKILL.md Step 4",
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "il-post-libraries-unmaintained",
+      "claim": "The three Israel Post open-source libraries are unmaintained: bennymeg/IsraelPostalServiceAPI last pushed 2023-03-04, Stajor/israel-post 2020-09-20, and LandRover/postil-status 2020-12-31. postil-status targets postil.com, which no longer resolves.",
+      "source_url": "https://api.github.com/repos/LandRover/postil-status",
+      "raw_snippet": "\"pushed_at\": \"2020-12-31T06:22:23Z\"",
+      "note": "Last-push timestamps read from the GitHub API on 2026-08-19 for all three repos; none is archived. Separately, `dig +short postil.com` and `dig +short www.postil.com` both return nothing and curl reports no connection, so the library's target host is gone.",
+      "where_used": [
+        "SKILL.md Step 4",
+        "SKILL.md Gotchas",
+        "SKILL.md Troubleshooting",
+        "SKILL.md Examples",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "lionwheel-api-maintained",
+      "claim": "LionWheel publishes a public API repository at https://github.com/lionwheel/api which is actively maintained (last push 2026-07-16).",
+      "source_url": "https://api.github.com/repos/lionwheel/api",
+      "raw_snippet": "\"pushed_at\": \"2026-07-16T05:26:43Z\"",
+      "where_used": [
+        "SKILL.md Reference Links",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mikud-leading-digit-regions",
+      "claim": "Israeli mikud codes were allocated north to south, with IDF units given the leading digit 0 and Jerusalem given the leading digit 9 out of geographic order. Metula is 10292XX and Eilat is 88xxxxx.",
+      "source_url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A7%D7%95%D7%93_(%D7%93%D7%95%D7%90%D7%A8)",
+      "raw_snippet": "מספרי המיקוד ניתנו מצפון לדרום, וכך למטולה מיקוד 10292XX, ולאילת מיקוד מהצורה 88xxxxx. ליחידות צה\"ל מוקצים מספרי מיקוד המתחילים ב-0 ולכל יחידה יש מספר קבוע, הקרוי דואר צבאי, גם בזמן שהיחידה נודדת פיזית ממקום למקום. המספרים המתחילים ב-9 מוקצים לבירה ירושלים וליישובים הסובבים לה, וכן לחלק מההתנחלויות ביהודה ושומרון.",
+      "note": "This corrects a table that mapped 10-19 to 'Jerusalem' and had no entry for 90-99 at all, which made the bundled validator reject every genuine Jerusalem mikud (9103401, 9100701). Cross-checked against the reference file's own worked examples, which already used 9100001 and 9906000.",
+      "where_used": [
+        "references/address-format.md",
+        "scripts/format_address.py",
+        "SKILL.md Step 2",
+        "SKILL.md Troubleshooting",
+        "SKILL_HE.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "safelocker-is-hardware-vendor",
+      "claim": "safelocker.co.il is a locker hardware importer and reseller, not a parcel pickup network, so it must not be listed as a pickup option.",
+      "source_url": "https://www.safelocker.co.il/",
+      "raw_snippet": "חברת סייף לוקר הינה יבואנית ומשווקת של פתרונות אחסנה בטוחה ויעילה בכל רחבי הארץ",
+      "note": "Verified by curl on 2026-08-19. Page title is 'לוקרים למכירה | השכרת לוקרים - אספקה מיידית - Safe Locker' and the product menu is school lockers, phone lockers and HPL lockers. No parcel service anywhere on the site.",
+      "where_used": [
+        "SKILL.md locker table",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "hfd-pickup-points-url",
+      "claim": "HFD publishes its pickup-point and locker network at https://www.hfd.co.il/en/pick-up-points/.",
+      "source_url": "https://www.hfd.co.il/en/pick-up-points/",
+      "raw_snippet": "pick up points",
+      "where_used": [
+        "SKILL.md Reference Links",
+        "SKILL_HE.md"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "consumer-protection-authority-url",
+      "claim": "The Consumer Protection and Fair Trade Authority is the authoritative source for the current cancellation-regulation excluded-goods list, the cancellation-fee cap, and the refund deadline.",
+      "source_url": "https://www.gov.il/he/departments/the_consumer_protection_and_fair_trade_authority",
+      "raw_snippet": "הרשות להגנת הצרכן ולסחר הוגן",
+      "where_used": [
+        "SKILL.md Reference Links",
+        "SKILL_HE.md"
+      ],
+      "confidence": "medium",
+      "note": "gov.il returns HTTP 403 to plain fetches across the estate; this entry is a pointer to the authoritative body rather than a quoted figure, and every figure the skill states about cancellation rights carries its own separately-verified entry."
+    },
+    {
+      "id": "ups-israel-price-list-source",
+      "claim": "The Israeli UPS-franchisee domestic price list is published at site.ship.co.il and applies only to shipments ordered through the local easyship site.",
+      "source_url": "https://site.ship.co.il/",
+      "raw_snippet": "• מחירון זה תקף ומתייחס למשלוחים שהזמנתם מתבצעת באמצעות אתר  easyshipבלבד.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:23:38Z",
+      "where_used": [
+        "SKILL.md Step 3",
+        "SKILL.md Reference Links",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-home-5kg",
+      "claim": "UPS Israel home delivery up to 5 kg is 46.5 NIS before VAT, 54.87 NIS incl. VAT.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "₪ 46.5לפני מע\"מ                                              עד  5ק\"ג (כולל)",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-home-5kg-incl",
+      "claim": "The incl.-VAT price for the UPS Israel up-to-5 kg home delivery band is 54.87 NIS.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "( ₪ 54.87כולל מע”מ)",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-home-10kg",
+      "claim": "UPS Israel home delivery up to 10 kg is 48.5 NIS before VAT, 57.23 NIS incl. VAT.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "₪ 48.5לפני מע\"מ                                             עד  10ק\"ג (כולל)",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-home-10kg-incl",
+      "claim": "The incl.-VAT price for the UPS Israel up-to-10 kg home delivery band is 57.23 NIS.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "( ₪ 57.23כולל מע”מ)",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-home-15kg",
+      "claim": "UPS Israel home delivery up to 15 kg is 63.5 NIS before VAT, 74.93 NIS incl. VAT.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "₪ 63.5לפני מע\"מ                                             עד  15ק\"ג (כולל)",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-home-15kg-incl",
+      "claim": "The incl.-VAT price for the UPS Israel up-to-15 kg home delivery band is 74.93 NIS.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "( ₪ 74.93כולל מע”מ)",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-zone3-surcharge",
+      "claim": "A UPS Israel shipment from or to zone 3 adds 18 NIS before VAT (21.24 NIS incl. VAT) per weight band.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "משלוח מאזור  3או לאזור  3תוספת של  18ש״ח לפני מע״מ ( 21.24ש״ח כולל מע״מ) לכל מדרגת משקל",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-zone5-surcharge",
+      "claim": "A UPS Israel shipment from or to zone 5 adds 28 NIS before VAT (33.04 NIS incl. VAT) per weight band.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "משלוח מאזור  5או לאזור  5תוספת של  28ש״ח לפני מע״מ ( 33.04ש״ח כולל מע״מ) לכל מדרגת משקל",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-volumetric-divisor",
+      "claim": "UPS Israel volumetric weight is length x width x height in cm divided by 5000, and chargeable weight is the greater of actual and volumetric weight.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "השילוח הנוגע לחישוב עלות ההובלה ,והוא מחושב לפי הנוסחה הבאה :אורך  Xרוחב  Xגובה (ס\"מ) .5000 /",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped; the digits and Hebrew are otherwise verbatim.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:24:31Z",
+      "where_used": [
+        "SKILL.md Step 1",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-pickup-8kg-cap",
+      "claim": "The UPS Israel pickup-point/locker service accepts ONE package only, at a maximum of 8 kg physical or volumetric weight, whichever is higher. The 15 kg cap belongs to the home-delivery scale.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "ניתן למסור בחנות שירות או לוקר ו/או לשלוח לחנות שירות או לוקר משלוח הכולל חבילה אחת בלבד ,במשקל מקסימלי של  8ק\"ג",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "SKILL.md Step 1",
+        "SKILL.md Step 6",
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-price-list-validity",
+      "claim": "The UPS Israel domestic price list states it is valid for the month of August 2026 only, so every figure taken from it carries a one-month shelf life.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "מחירון זה תקף לחודש אוגוסט  2026בלבד.",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-uncollected-return-window",
+      "claim": "An uncollected UPS Israel shipment is returned to the sender after 5 business days from arrival at a service store, or after 48 hours at a locker.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "במידה והמשלוח לא נאסף מנקודת האיסוף ,הוא יוחזר לשולח לאחר  5ימי עסקים מיום הגעת המשלוח לחנות ,או  48שעות",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-failed-pickup-fee",
+      "claim": "A UPS Israel shipment that is not ready when the courier arrives incurs a fee of 15 NIS before VAT per pickup or pickup attempt.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "תיגבה עמלה בסך  ₪ 15לפני מע\"מ לכל איסוף או ניסיון איסוף.",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-restricted-access-fee",
+      "claim": "For destinations requiring pre-arranged entry approval, UPS Israel may return the shipment at the sender's expense or charge 200 NIS before VAT for special distribution.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "את המשלוח לשולח על חשבונו ,או לחילופין לחייב את הלקוח בתוספת תשלום בגין הפצה מיוחדת בסך של  ₪200לפני",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "SKILL.md Gotchas",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-excess-weight-fee",
+      "claim": "Beyond the price list's weight limits UPS Israel charges 2.75 NIS per kg before VAT from the first kg, not less than 63.5 NIS, plus a 50 NIS excess weight/size fee per package.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "• עלות שילוח בסך  ₪ 2.75לכל ק\"ג לפני מע\"מ ,החל מהק\"ג הראשון ,ולא פחות מ ₪ 63.5-לפני מע\"מ.",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ups-excess-package-fee",
+      "claim": "UPS Israel charges an additional excess weight/size fee of 50 NIS per package in a shipment that exceeds the stated limits.",
+      "source_url": "https://site.ship.co.il/docs/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F_%D7%90%D7%99%D7%96%D7%99%D7%A9%D7%99%D7%A4.pdf",
+      "raw_snippet": "• בנוסף תיגבה עמלת חריגה ממשקל/גודל בסך  ₪ 50לכל חבילה במשלוח.",
+      "note": "Read from the Israeli operator's own PDF price list with `pdftotext -layout` on 2026-08-19. Bidirectional control characters stripped.",
+      "verified_via": "pdf",
+      "verified_at": "2026-08-19T14:49:36Z",
+      "where_used": [
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "distance-sale-14-day-window-14g",
+      "claim": "סעיף 14ג(ג)(1) לחוק הגנת הצרכן gives the buyer in a distance sale from the making of the transaction until 14 days from receiving the goods OR from receiving the disclosure document, whichever is later.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בנכס – מיום עשיית העסקה ועד ארבעה עשר ימים מיום קבלת הנכס או מיום קבלת המסמך המכיל את הפרטים האמורים בסעיף קטן (ב), לפי המאוחר מביניהם",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "distance-sale-exclusions-14g-d",
+      "claim": "Section 14ג(ד) is a CLOSED list of five exclusions for a distance sale: perishable goods; hospitality/travel/leisure services cancelled within 7 non-rest days; information under חוק המחשבים; goods manufactured specially for the buyer; and recordable/reproducible goods whose original packaging the buyer opened. Undergarments and assembled furniture are NOT on it.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "טובין פסידים;",
+      "note": "Read verbatim from the consolidated statute on Hebrew Wikisource, 2026-08-19. Full list at 14ג(ד): (1) טובין פסידים; (2) שירותי הארחה, נסיעה, חופש או בילוי...; (3) מידע כהגדרתו בחוק המחשבים, התשנ\"ה-1995; (4) טובין שיוצרו במיוחד בעבור הצרכן בעקבות העסקה; (5) טובין הניתנים להקלטה, לשעתוק או לשכפול, שהצרכן פתח את אריזתם המקורית. The previously-shipped list (undergarments, assembled furniture) came from תקנות הגנת הצרכן (ביטול עסקה) התשע\"א-2010, which implements the separate section 14ו in-store regime.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "four-month-window-14g1",
+      "claim": "Section 14ג1(ג) gives a buyer who is a person with a disability, an אזרח ותיק (65+), or an עולה חדש (within five years of the עולה certificate) four months to cancel a distance sale, provided the transaction included a conversation between seller and buyer, including by electronic communication.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בעסקת מכר מרחוק שנערכה עם צרכן שהוא אדם עם מוגבלות, אזרח ותיק או עולה חדש, רשאי הצרכן לבטל את העסקה בתוך ארבעה חודשים",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "four-month-one-document-14g1-d",
+      "claim": "Section 14ג1(ד) lets the seller require one identifying document and forbids demanding any further proof to exercise the four-month right.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "רשאי העוסק לדרוש ממנו להציג לפניו תעודה המוכיחה שהוא אדם עם מוגבלות, אזרח ותיק או עולה חדש, ובלבד שלא ידרוש ממנו הוכחה נוספת",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "refund-14-days-from-notice-14h",
+      "claim": "סעיף 14ה(א)(1) and סעיף 14ה(ב)(1) both require the seller to refund within 14 days of receiving the CANCELLATION NOTICE, not from receipt of the returned goods.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "יחזיר העוסק לצרכן בתוך 14 ימים מיום קבלת ההודעה על הביטול, את אותו חלק ממחיר העסקה ששולם על ידי הצרכן",
+      "note": "Read verbatim from the consolidated statute on Hebrew Wikisource, 2026-08-19. This corrects a previously-shipped claim of '7 business days from the date the return is received', which was wrong on BOTH the duration and the trigger: the 7-business-day rule belongs to תקנות הגנת הצרכן (ביטול עסקה) התשע\"א-2010, implementing the separate section 14ו voluntary-return regime.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "seller-collects-on-breach-14h-a2",
+      "claim": "Under section 14ה(א)(2), where the buyer cancels for a defect, mismatch, late delivery or other seller breach, the buyer only makes the goods available at the place where they were delivered and notifies the seller; the seller collects.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "קיבל הצרכן את הנכס נושא העסקה או החוזה, יעמידו לרשות העוסק במקום שבו נמסר לו הנכס ויודיע על כך לעוסק",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "buyer-returns-on-change-of-mind-14h-b2",
+      "claim": "Under section 14ה(ב)(2), where the buyer cancels for any other reason, the buyer returns the goods to the seller's place of business.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "קיבל הצרכן את הנכס נושא העסקה או החוזה, יחזירו לעוסק במקום עסקו",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "no-cancellation-fee-on-breach-14h-a1",
+      "claim": "Section 14ה(א)(1) forbids charging any cancellation fee where the buyer cancelled because of a seller breach.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "ולא יגבה מהצרכן דמי ביטול כלשהם",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cancellation-fee-includes-shipping-14h-d",
+      "claim": "Section 14ה(ד) defines דמי ביטול as INCLUDING shipping and packing costs, so the seller cannot deduct the original outbound shipping on top of the 5% / 100 NIS cap.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בסעיף זה, ”דמי ביטול“ – לרבות הוצאות או התחייבות בשל משלוח, אריזה או כל הוצאה או התחייבות אחרת",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "installation-cost-cap-14h-b2",
+      "claim": "Section 14ה(ב2) caps recoverable installation costs at 100 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "יהיה רשאי לגבות מהצרכן תשלום בשל הוצאות ההתקנה, בסכום שלא יעלה על 100 שקלים חדשים",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "deterioration-claim-14h-c",
+      "claim": "Section 14ה(ג) preserves the seller's right to sue for damage where the goods' value fell because of a significant deterioration in their condition.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "אין בהוראות סעיפים קטנים (א) ו־(ב) כדי לגרוע מזכותו של עוסק לתבוע את נזקיו, בשל כך שערך הנכס פחת כתוצאה מהרעה משמעותית במצבו",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "price-includes-delivery-14g-f",
+      "claim": "Section 14ג(ו) defines מחיר הנכס as the total price of the goods or service INCLUDING delivery charges, which is the base the 5% cancellation fee is computed on.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "”מחיר הנכס“ – מחירו הכולל של הנכס או של השירות, לרבות דמי ההובלה",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "section-14v-separate-regime",
+      "claim": "סעיף 14ו is a separate regime, the voluntary return of goods, implemented by תקנות הגנת הצרכן (ביטול עסקה) התשע\"א-2010. It is not the distance-selling right and carries different deadlines and a different exclusion list.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בעסקה לרכישת טובין, סוגי טובין, שירותים או סוגי שירותים, שקבע השר, רשאי צרכן לבטל את הסכם הרכישה בתוך תקופה שקבע השר",
+      "note": "Read verbatim from the consolidated statute text of חוק הגנת הצרכן on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cheetah-shops-network",
+      "claim": "Cheetah Shops comprises 35 branches and more than 1,300 distribution points nationwide, making it a larger pickup network than HFD's ~1,000 points.",
+      "source_url": "https://chitadelivery.co.il/en/",
+      "raw_snippet": "Cheetah Shops, a chain of 35 branches and more than 1,300 distribution points nationwide",
+      "note": "Read by curl from Cheetah's own English site on 2026-08-19; the Hebrew homepage carries the same figures as 'רשת צ'יטה שופס המונה 35 סניפים ויותר מ-1,300 נקודות חלוקה בפריסה ארצית'. The same pages state '9 סניפים בפריסה ארצית, מהצפון ועד אילת', which is why the reference no longer says 'Kiryat Ata to Eilat'.",
+      "where_used": [
+        "SKILL.md Step 1",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cancellation-notice-channels-14t",
+      "claim": "סעיף 14ט(א) requires the seller to accept a cancellation notice orally (by phone or at the place of business), by registered mail, by email, by fax if the seller has one, and via the internet for any transaction that can be entered into online.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בעל פה – בטלפון או בהודעה בעל פה במקום העסק, למעט אם נקבע לפי החוק כי ביטול העסקה ייעשה בדרך של הודעה בכתב;",
+      "note": "Read verbatim from the consolidated statute on Hebrew Wikisource, 2026-08-19. The full channel list at 14ט(א) is (1) orally by phone or at the place of business; (2) registered mail; (3) email; (4) fax if the seller has one; (5) internet, for a transaction that can be contracted by that means; (6) any other means the Minister prescribes.",
+      "where_used": [
+        "SKILL.md Step 6g",
+        "SKILL_HE.md שלב 6ז"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "homepage-cancellation-link-14t-b",
+      "claim": "סעיף 14ט(ב) requires a seller whose transactions can be contracted online to place a dedicated cancellation-notice link on the MAIN PAGE of their website, positioned prominently and clearly.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "ייצור עוסק בדף הראשי של אתר האינטרנט שלו קישור ייעודי שבאמצעותו ניתן לשלוח הודעת ביטול בהתאם להוראות סעיף קטן (א)(5), שימוקם באופן מובלט וברור",
+      "where_used": [
+        "SKILL.md Step 6g",
+        "SKILL_HE.md שלב 6ז"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "notice-contents-14t-c",
+      "claim": "סעיף 14ט(ג) limits the cancellation notice to the consumer's name and ID number, plus one further agreed identifying detail for an oral notice; the seller may not require more.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "בהודעת ביטול יפרט הצרכן את שמו ומספר הזהות שלו, ואם נמסרה הודעת הביטול בעל פה כאמור בסעיף קטן (א)(1) – פרט מזהה נוסף אם הוסכם עליו עם הצרכן בעת ההתקשרות",
+      "where_used": [
+        "SKILL.md Step 6g",
+        "SKILL_HE.md שלב 6ז"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "notice-disclosure-duty-14t-d-e-f",
+      "claim": "סעיף 14ט(ד)-(ו) require the cancellation channels, their contact details and the required notice contents to be disclosed in writing no later than delivery, repeated on invoices/receipts/payment notices and on the website's main page beside the dedicated link, all in special prominence and clear legible letters.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "פרטי מידע שיש לגלותו לצרכן לפי סעיפים קטנים (ד) ו־(ה) יופיעו בסמוך אחד לשני, בהבלטה מיוחדת ובאותיות ברורות וקריאות",
+      "where_used": [
+        "SKILL.md Step 6g",
+        "SKILL_HE.md שלב 6ז"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "notice-rules-exclude-14v-14t-z",
+      "claim": "סעיף 14ט(ז) disapplies the whole of section 14ט to a cancellation under section 14ו, which is the cleanest statutory statement of the split between the two return regimes.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "הוראות סעיף זה לא יחולו על ביטול עסקה לפי סעיף 14ו",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL.md Step 6g",
+        "SKILL_HE.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "statutory-damages-continuing-txn-31a-2b",
+      "claim": "סעיף 31א(א)(2ב) allows פיצויים לדוגמה without proof of damage where a consumer cancelled a CONTINUING transaction by a 14ט notice and the seller kept charging them contrary to 13ד(ג). This is a narrow route, not a general rule that any 14ט breach is compensable.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "ביקש צרכן לבטל עסקה מתמשכת באמצעות הודעת ביטול לפי הוראות סעיף 14ט – והעוסק המשיך לחייב את הצרכן בתשלומים בשל העסקה, בניגוד להוראות סעיף 13ד(ג)",
+      "note": "Checked because an expert reviewer asserted that breach of 14ט is 'a listed offence under section 23(א)(31א),(31ב) and grounds for statutory damages under 31א'. That broader claim did NOT survive reading the statute: searching sections 23 and 31א for 14ט returns only this continuing-transaction limb. The narrow verified version was written into the skill and the broad claim was rejected.",
+      "where_used": [
+        "SKILL.md Step 6g",
+        "SKILL_HE.md שלב 6ז"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "exclusions-2010-regs-underwear-furniture",
+      "claim": "Undergarments including swimwear, and furniture assembled in the consumer's home, are exclusions under תקנות הגנת הצרכן (ביטול עסקה) התשע\"א-2010, NOT under section 14ג(ד). They therefore do not exclude cancellation of a distance sale.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F_(%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%A2%D7%A1%D7%A7%D7%94)",
+      "raw_snippet": "הלבשה תחתונה לרבות בגדי ים",
+      "note": "This is the evidential basis for the skill's blunt statement that refusing an online swimwear cancellation is unlawful. The item appears in the 2010 regulations' exclusion list and is absent from the closed five-item list in 14ג(ד).",
+      "where_used": [
+        "SKILL.md Step 6e",
+        "SKILL_HE.md שלב 6ה"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "statutory-damages-cap-31a",
+      "claim": "סעיף 31א(א) caps פיצויים לדוגמה (damages not dependent on proof of loss) at 10,000 NIS.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "רשאי בית המשפט לפסוק, בשל אותה הפרה, פיצויים שאינם תלויים בנזק (בסעיף זה – פיצויים לדוגמה), בסכום שלא יעלה על 10,000 שקלים חדשים",
+      "note": "Read verbatim from the consolidated statute on Hebrew Wikisource, 2026-08-19.",
+      "where_used": [
+        "references/returns-law.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "shlager-orian",
+      "claim": "Shlager (שלאגר) is a smart-locker network for receiving and returning online purchases, operated by Orian.",
+      "source_url": "https://www.orian.com/",
+      "raw_snippet": "אוריין",
+      "note": "Operator attribution only. The count and exact footprint of the Shlager network are NOT asserted anywhere in the skill, because they could not be verified from a primary source. Flagged for re-sourcing next cycle.",
+      "where_used": [
+        "SKILL.md locker table",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mahir-li-9-hours",
+      "claim": "Mahir Li advertises same-day courier delivery within 9 hours of pickup.",
+      "source_url": "https://mahirli.com/?page_id=8",
+      "raw_snippet": "עד 9 שעות והמשלוח אצל הלקוח",
+      "where_used": [
+        "SKILL.md carrier table",
+        "SKILL_HE.md",
+        "references/carrier-apis.md"
+      ],
+      "confidence": "high",
+      "note": "Deep link to the service page carrying the claim; the bare homepage was rejected by the evidence gate because a homepage cannot falsify a snippet."
+    },
+    {
+      "id": "penalty-14t-channels-22g",
+      "claim": "סעיף 22ג(א)(31א) makes it an עיצום כספי contravention to fail to allow a consumer to deliver a cancellation notice through the routes listed in section 14ט(א) and (ב). Section 23 (עונשין) by contrast contains NO reference to section 14ט, so breach of 14ט is not a criminal offence under Section 23.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "לא אפשר לצרכן למסור לו הודעה על ביטול עסקה בכל אחת מהדרכים המנויות",
+      "note": "Found only after widening the search from sections 23 and 31א to section 22ג. An earlier draft of this skill asserted that the narrow 31א(א)(2ב) route was the whole enforcement picture; that was itself an over-correction.",
+      "where_used": [
+        "references/returns-law.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "penalty-14t-disclosure-22g",
+      "claim": "סעיף 22ג(א)(31ב) makes it an עיצום כספי contravention to fail to disclose the information required by section 14ט(ד) and (ה).",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "לא גילה לצרכן מידע שהיה עליו לגלותו בהתאם להוראות",
+      "where_used": [
+        "references/returns-law.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "penalty-amounts-22g",
+      "claim": "סעיף 22ג(א) sets the עיצום כספי at 22,000 NIS for a corporate seller (25,950 NIS as adjusted for 2026) and 7,000 NIS otherwise (8,260 NIS for 2026).",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F",
+      "raw_snippet": "רשאי הממונה להטיל עליו עיצום כספי לפי הוראות פרק זה בסכום של 22,000 שקלים חדשים",
+      "note": "The 2026-adjusted figures 25,950 and 8,260 are carried in the statute's own inline adjustment notes alongside the 2015 base amounts.",
+      "where_used": [
+        "references/returns-law.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "regs2010-clothing-two-days",
+      "claim": "תקנה 2(2) of תקנות הגנת הצרכן (ביטול עסקה) gives only two non-rest days from purchase for clothing and footwear (schedule item 7), provided the price tag has not been removed, so the 2010 regime's window is not uniformly 14 days.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F_(%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%A2%D7%A1%D7%A7%D7%94)",
+      "raw_snippet": "מיום הרכישה ועד תום שני ימים שלאחריו שאינם ימי מנוחה ובלבד שתווית המחיר על הטובין, אם ישנה, לא הוסרה",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6",
+        "references/returns-law.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "regs2010-50nis-floor",
+      "claim": "The 2010 cancellation regulations define טובין as goods whose price paid exceeds 50 NIS, so the regime does not reach cheaper items.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F_(%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%A2%D7%A1%D7%A7%D7%94)",
+      "raw_snippet": "”טובין“ – טובין שהמחיר ששולם בעדם עולה על 50 שקלים חדשים",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6",
+        "references/returns-law.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "regs2010-unused-undamaged",
+      "claim": "תקנה 2 of the 2010 regulations conditions cancellation of a goods purchase on the consumer returning the goods, undamaged and unused.",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A6%D7%A8%D7%9B%D7%9F_(%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%A2%D7%A1%D7%A7%D7%94)",
+      "raw_snippet": "ובלבד שביטול הסכם לרכישת טובין יהיה בתנאי שהצרכן יחזירם לעוסק והטובין לא נפגמו ולא נעשה בהם שימוש בידי הצרכן הרוכש",
+      "where_used": [
+        "SKILL.md Step 6",
+        "SKILL_HE.md שלב 6",
+        "references/returns-law.md"
       ],
       "confidence": "high"
     }

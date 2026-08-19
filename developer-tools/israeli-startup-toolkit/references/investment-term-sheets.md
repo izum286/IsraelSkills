@@ -1,41 +1,33 @@
-# Israeli Investment Agreement Templates Reference
+# Israeli Investment Deal Terms Reference
+
+Deal-term parameters and what is market in Israel, so a founder can understand and
+negotiate a round and brief their lawyer. These are commercial terms, not contract
+language: preparing the actual SAFE, note, share purchase agreement or articles is
+work for a licensed Israeli lawyer.
 
 ## Israeli SAFE (Simple Agreement for Future Equity)
 
-### Key Terms Template
+### Key Commercial Terms
 
-```
-SAFE AGREEMENT
+| Term | What it sets | Israeli market note |
+|---|---|---|
+| Investment amount | Size of the cheque, and the currency it is denominated in | USD or NIS both common |
+| Valuation cap | Ceiling on the conversion valuation | Post-money is now the standard; pre-money still appears in older paper. They are not interchangeable |
+| Discount rate | Discount to the next round's price | 15-25% typical, 20% common |
+| Conversion mechanics | How cap and discount combine | Converts at the lower of (Cap / fully-diluted shares) or (Price x (1 - Discount)); new shares in the same class as the lead investor |
+| Conversion trigger | The equity financing size that forces conversion | Set as a threshold amount |
+| MFN | Most-favoured-nation: this investor inherits better terms given later | Yes / No |
+| Pro-rata rights | Right to participate in the next round | Yes / No |
+| Information rights | Reporting the investor receives | Annual financials, or quarterly updates |
+| Governing law and forum | Which law applies and where disputes go | Israeli law; courts of Tel Aviv-Jaffa |
+| Language | Execution language | Hebrew, English, or both |
 
-Date: [Date]
-Company: [Company Name] Ltd (C.N. [Company Number])
-Investor: [Investor Name]
-Investment Amount: [Amount] USD / NIS
-
-Valuation Cap: [Cap] USD (pre-money)
-Discount Rate: [15-25]%
-
-Conversion Trigger:
-  Equity Financing of at least [Amount] USD
-
-Conversion Mechanics:
-  - Convert at lower of: (Cap / fully-diluted shares) or (Price x (1 - Discount))
-  - New shares same class as lead investor
-
-MFN (Most Favored Nation): [Yes/No]
-Pro-rata Rights: [Yes/No]
-Information Rights: [Annual financials / Quarterly updates]
-
-Governing Law: Laws of the State of Israel
-Jurisdiction: Courts of Tel Aviv-Jaffa
-Language: [Hebrew / English / Both]
-
-Israeli-Specific Terms:
-  - IIA notification clause (if applicable)
-  - Israeli securities law exemption (private placement)
-  - Tax withholding on conversion (per ITA requirements)
-  - Anti-money laundering compliance declaration
-```
+**Israeli-specific points to raise with counsel**
+- IIA notification, if the company has taken Innovation Authority grants
+- Which securities-law exemption the round relies on, and the offeree count under
+  it (see the securities discussion in SKILL.md)
+- Tax withholding on conversion, per ITA requirements, and on whom it falls
+- Anti-money-laundering identification of the investor
 
 ### Israeli SAFE vs Y Combinator SAFE
 
@@ -51,30 +43,28 @@ Israeli-Specific Terms:
 
 ## Convertible Note
 
-### Key Terms Template
+### Key Commercial Terms
 
-```
-CONVERTIBLE PROMISSORY NOTE
+A convertible note is debt, so unlike a SAFE it can become repayable and can put
+the company into default. That asymmetry is the main reason to choose one over the
+other.
 
-Principal Amount: [Amount] USD / NIS
-Interest Rate: [5-8]% per annum
-Maturity Date: [12-24] months from issuance
+| Term | What it sets | Israeli market note |
+|---|---|---|
+| Principal | Amount lent | USD or NIS |
+| Interest rate | Accrues until conversion or repayment | 5-8% per annum typical |
+| Maturity | When the note falls due if it has not converted | 12-24 months from issuance |
+| Automatic conversion | Converts on a qualified financing above a set threshold | |
+| Optional conversion | Investor may elect to convert at maturity | |
+| Discount and cap | Same mechanics as a SAFE | Discount 15-25% |
+| Repayment at maturity | If no conversion: principal plus accrued interest, payable on demand | This is the limb a SAFE does not have |
+| Security | Whether the note is secured against company assets | Unsecured, or secured |
 
-Conversion:
-  Automatic: On Qualified Financing of at least [Amount]
-  Optional: At maturity, at investor's election
-  Discount: [15-25]% to next round price
-  Valuation Cap: [Cap] USD
-
-Repayment at Maturity (if no conversion):
-  Principal + accrued interest, payable on demand
-
-Israeli Tax:
-  - Interest taxed annually (withholding at source)
-  - Conversion: No immediate tax event (subject to ITA ruling)
-
-Security: [Unsecured / Secured by company assets]
-```
+**Israeli tax points**
+- Interest is taxed annually, with withholding at source, which is a live cash cost
+  a SAFE does not carry
+- Conversion is generally not an immediate tax event, subject to an ITA ruling on
+  the specific facts
 
 ## Priced Round (Series A)
 

@@ -24,25 +24,27 @@ A complete Israeli shipping address contains the following fields, in order:
 
 - Must be exactly **7 digits** (no letters, no hyphens)
 - Old 5-digit codes are no longer valid. All were converted to 7 digits
-- First 2 digits indicate general region:
-  - 10-19: Jerusalem area
-  - 20-29: Northern area (Haifa, Galilee)
-  - 30-39: Haifa area
-  - 40-49: Sharon area
-  - 50-59: Central area
-  - 60-69: Tel Aviv area
-  - 70-79: Southern area
-  - 80-89: Negev / Eilat
-- Verify at: https://mypost.israelpost.co.il/zipcodesearch
+- Codes were allocated broadly **north to south**, so the leading digit is a coarse geographic hint rather than a district code:
+  - **0**: IDF units (דואר צבאי). A unit keeps its number even when it physically relocates
+  - **1**: far north (Metula is 10292XX)
+  - **2-3**: Galilee and Haifa
+  - **4-5**: Sharon and Center
+  - **6**: Tel Aviv
+  - **7**: Center-south and Shfela
+  - **8**: Negev and Eilat (Eilat is 88XXXXX)
+  - **9**: **Jerusalem**, the localities around it, and some Judea and Samaria localities. Jerusalem deliberately breaks the north-to-south ordering
+- **Do not reject a code because its leading digits look unfamiliar.** A validator that only accepts prefixes 10-89 rejects every genuine Jerusalem address (9103401, 9100701) and every military address. Validate the 7-digit shape, and treat the region as advisory only
+- Verify at: https://doar.israelpost.co.il/locatezip
 
 ## Special Address Formats
 
 ### Kibbutz / Moshav
 No street names. Use settlement name and house number:
 ```
-קיבוץ דגניה א, בית 15
-מיקוד 1512000
+דגניה א, בית 15
+1512000
 ```
+This is exactly what `--type kibbutz --settlement "דגניה א" --house 15 --mikud 1512000` produces. If the carrier wants the `קיבוץ` prefix, type it into `--settlement`.
 
 ### Military Address (APO)
 IDF mail uses a military postal number (מספר דואר צבאי):
@@ -50,7 +52,19 @@ IDF mail uses a military postal number (מספר דואר צבאי):
 צה"ל דואר צבאי 01234
 ```
 - Only Israel Post handles military mail
-- No mikud required for military addresses
+- The unit number is the routing key. IDF postal codes begin with the digit 0
+
+### Locality with No Street Names
+Recognised Bedouin localities in the Negev, parts of East Jerusalem, and newly-occupied
+neighbourhoods are routinely addressed by neighbourhood or cluster plus house number, with no
+street name at all. Israel Post assigns these a mikud regardless.
+```
+שכונה 12, בית 5
+רהט, 8546500
+```
+- Use `--type no_street --neighbourhood "..." --house N`
+- Most couriers will additionally want a recipient phone number and a map pin for these
+  addresses, because the courier cannot resolve them from the text alone
 
 ### Industrial Zone
 Use zone name and building/company name:
@@ -86,5 +100,6 @@ Use zone name and building/company name:
 | Missing entrance | Courier cannot find apartment | Add entrance letter/number |
 | English street name | Most carriers require Hebrew | Transliterate to Hebrew |
 | City abbreviation (ת"א) | May not match carrier database | Use full name: תל אביב-יפו |
+| Forcing a street name onto a locality that has none | Validation fails, or an invented street is sent to the carrier | Use the unnamed-street format above |
 | Missing apartment number | Courier leaves at building entrance | Add apartment and floor |
 | Wrong mikud for city | Delivery routed to wrong area | Verify mikud matches city at Israel Post site |
