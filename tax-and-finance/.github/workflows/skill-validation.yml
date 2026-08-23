@@ -29,6 +29,11 @@ on:
       - '**/*.js'
       - '**/*.ts'
 
+  # No way existed to validate the whole catalogue on demand. A per-push gate
+  # cannot detect a coverage hole by construction, so this runs the validator
+  # over every SKILL.md in the repo.
+  workflow_dispatch:
+
 permissions:
   contents: read
   pull-requests: write
@@ -50,7 +55,9 @@ jobs:
           # `gh pr diff` unconditionally, which on a push to master resolved to
           # "no pull requests found", swallowed the error via `|| true`, and
           # silently enforced nothing on the branch that gets most commits.
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            ALL=$(git ls-files '*/SKILL.md' '*/metadata.json' '*/evidence.json')
+          elif [ "${{ github.event_name }}" = "pull_request" ]; then
             ALL=$(gh pr diff ${{ github.event.pull_request.number }} --name-only)
           else
             BEFORE="${{ github.event.before }}"
@@ -84,8 +91,12 @@ jobs:
         if: steps.changed.outputs.files != ''
         run: |
           chmod +x scripts/validate-skill.sh
-          # shellcheck disable=SC2086
-          ./scripts/validate-skill.sh ${{ steps.changed.outputs.files }}
+          # `files` is a NEWLINE-separated list. Interpolating it bare put every
+          # file after the first on its own command line, so a push touching two
+          # or more skills validated only the first and then tried to EXECUTE the
+          # rest (exit 126, "Permission denied"). Flatten to argv via xargs.
+          printf '%s\n' "${{ steps.changed.outputs.files }}" \
+            | xargs -r ./scripts/validate-skill.sh
 
       - name: Check evidence.json present for touched skill folders
         if: steps.changed.outputs.files != ''
