@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-23T18:00:31.301Z",
+  "generatedAt": "2026-08-24T21:00:41.159Z",
   "sources": [
     {
       "branch": "master",
@@ -21,8 +21,8 @@
       "branch": "master",
       "name": "communication",
       "url": "https://github.com/skills-il/communication",
-      "lastSyncedSha": "084a08dcf4190146ffcb640d7fcf8026de335139",
-      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
+      "lastSyncedSha": "bbc7f395ef2060cc601ba2166b7ada0567845404",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "master",
@@ -34,29 +34,29 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "fa9dc24c39d8158ef81e3dda2909a067e9c92d45",
-      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
+      "lastSyncedSha": "62118a4115f5e698d6c0bb60456f07b83b244072",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "122bebca97a6f2fd254f6a302b28e70d588dd1af",
-      "lastSyncedAt": "2026-08-19T06:00:53.839Z"
+      "lastSyncedSha": "e610b4ec3a4e877ef4dadf3dec643a82cbc4396b",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "master",
       "name": "food-and-dining",
       "url": "https://github.com/skills-il/food-and-dining",
-      "lastSyncedSha": "75eac61189a2ca1c9ed9a529c3fb98490751e9f1",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "7134e0e22b72e9139308cb531ce391dec2476d18",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "431fe18e1b472eeac34d6b00a588e9555cd6b8e6",
-      "lastSyncedAt": "2026-08-19T21:00:51.957Z"
+      "lastSyncedSha": "bc2239a6829f0ec156c769b43857d3cf49ac7ef0",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "master",
@@ -83,8 +83,8 @@
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "f5718be109f0431b248a16a004670de0977be6d0",
-      "lastSyncedAt": "2026-08-19T03:00:56.991Z"
+      "lastSyncedSha": "d285b36d139cd83ceced5225b8faa43e35db8109",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "master",
@@ -104,8 +104,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "f033f6a262044524bae1e6bfc7bc29d8d3ccd605",
-      "lastSyncedAt": "2026-08-19T18:00:55.210Z"
+      "lastSyncedSha": "0726e5dcd6831e7776e6e79431797a539402d460",
+      "lastSyncedAt": "2026-08-24T21:00:41.159Z"
     },
     {
       "branch": "main",
