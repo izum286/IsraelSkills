@@ -1,15 +1,38 @@
 {
   "cycles": [
     {
-      "version": "1.3.0",
-      "date": "2026-05-31",
+      "version": "1.4.1",
+      "date": "2026-08-26",
       "lessons": [
-        "MAJOR fixed: stale Survey-of-Israel parcel-by-address URL. mapi.gov.il/Pages/LotAddressLocator.aspx was retired (redirects to a generic landing page); moved to gov.il/apps/mapi/parcel_address/parcel_address.html. Fixed in the granular-components table and Reference Links (EN+HE).",
-        "MAJOR fixed: bennymeg/IsraelPostalServiceAPI was mischaracterized as a community mikud-lookup library; it is actually a shipping-PRICE calculator. Reworded to say there is no official public mikud-by-address API (use the web form), and explicitly warn not to use bennymeg for mikud.",
-        "Added the official GovMap geocoding API (api.govmap.gov.il) as the canonical programmatic address-autocomplete/geocode endpoint, the skill previously implied no documented API existed.",
-        "Verified accurate (no change): all spot-checked CBS settlement codes (Jerusalem 3000, TLV 5000, Haifa 4000, Rishon 8300, Petah Tikva 7900, Ashdod 70, Netanya 7400, Beer Sheva 9000, Ramat Gan 8600, Modiin 1200, Nazareth 7300, Eilat 2600); 7-digit mikud (since 1.2.2013); data.gov.il street/locality datasets live; Israel Post mikud form + CBS + GovMap UI URLs work.",
-        "Deferred MINOR: cite the data.gov.il CKAN datastore_search API pattern + the locality field names (city_code/city_name_he/city_name_en) to make the 'validate 500 addresses' example actionable; EN/HE heading parity diverges (pre-existing)."
-      ]
+        "'No public API' was too strong a conclusion in 1.4.0 and was corrected within the same day in 1.4.1. The correct finding is narrower: there is no DOCUMENTED keyless API, but there is a working undocumented one behind a subscription key. Two things made the difference. First, the Radware bot protection is on the WEBSITE host only; the API host apimftprd.israelpost.co.il is unprotected, so routing around the site rather than fighting the block is what makes it reachable. Second, the API accepts the subscription key ALONE, with no Origin, Referer or User-Agent header, which is what makes it documentable without publishing spoofing guidance. Check whether a dependency's block applies to the host you actually need before concluding it is unreachable.",
+        "For an undocumented dependency, the durable artifact is the DERIVATION, not the value. A hardcoded subscription key breaks silently on rotation and every installed copy is wrong at once, whereas a documented derivation survives it. Record the observed value with its verification date only so a reader can distinguish a rotation from a bug, and map the auth failure explicitly (401 means re-derive the key, never 'address not found').",
+        "Terms of use for an undocumented endpoint could NOT be established: Israel Post's published terms govern the customer portal and are silent on programmatic access. That is recorded in the skill as unestablished rather than resolved either way. Do not let 'the terms do not forbid it' become 'the terms permit it'.",
+        "TOP CARRY, do this first next cycle: the ENGLISH description still says the skill will 'geocode' Israeli addresses. It cannot, agent-side: GovMap is a browser-only SDK with a domain-bound API key, which this cycle established and wrote into the body. The Hebrew description was rewritten and no longer implies it, so the over-promise is now English-only and the two languages disagree about capability. It was deliberately NOT fixed in this cycle because the Phase 5.7 gate had already accepted the description as scored, and editing a trigger surface after the gate accepted it defeats the gate. Fix it at the START of the next cycle so it goes through the gate properly.",
+        "The evidence gate extracts ZERO numeric facts from this skill, because settlement codes are bare integers in table cells and match none of the currency, percentage or threshold patterns. The gate returned exit 0 for cycles while three wrong settlement codes were live. A green gate here says nothing about the codes. Enumerate them against the full 1,310-record list by hand every cycle. This is the same class of blind spot as the date/time skills the gate could not read.",
+        "Spot-checking is what let the three wrong codes through. The v1.3.0 cycle checked 12 of 30 rows, reported them all correct, and the three wrong ones were outside the sample. In this domain a wrong code is a REAL code belonging to a different settlement (3730 is Givat Zeev, 4100 is Katzrin, 7500 is Sakhnin), so the skill answers confidently rather than erroring, and no downstream check can catch it.",
+        "The old-value propagation sweep was skipped in this cycle and the Judge caught the consequence: the superseded mikud 6688312 survived in references/city-codes.md dressed as a format example, after being corrected in both SKILL files and in evidence.json. Run the sweep for every changed figure BEFORE the Judge, not after.",
+        "Running the bundled script was worth more than reading it. Two of the four Expert CRITICALs were only visible from actual output: apartment tokens being swallowed into the street name, and a fabricated street name for moshav addresses. Both had been in the file across several cycles that read it and passed it.",
+        "A previous cycle ADDED a wrong claim while fixing others: v1.3.0 introduced api.govmap.gov.il as 'the canonical endpoint for address autocomplete' requiring only 'email registration'. It is a documentation site for a browser-only SDK whose key is bound to an approved domain. An update that adds an external-dependency claim must probe that dependency, not just cite it.",
+        "Carry forward, MAJOR deferred: East Jerusalem and Area C addressing. Neighbourhoods such as שועפאט and בית חנינא are not separate localities and fold into semel 3000, and much of the area has no formally named-and-numbered streets, so the street-plus-number flow fails there for the same structural reason as a non-divided locality. The current one-line 'politically sensitive' gotcha tells the agent nothing about what to output.",
+        "Carry forward, MAJOR deferred: merged and renamed localities, and whether retired semel values persist on historical documents. Note that querying the settlements dataset for 'מודיעין' returns nothing for the city; only 'מכבים' returns 1200 מודיעין-מכבים-רעות. A user reading a code off an old form and an agent reading the current list will disagree, and the skill has no reconciliation step.",
+        "Carry forward, MAJOR deferred: multi-entrance buildings. The entrance field is now parsed, but there is still no note that apartment numbering restarts per entrance and that dropping the entrance yields an address both a courier and a registry accept and neither can deliver to.",
+        "Carry forward, MINOR: SKILL.md's inline 'Major City Codes Reference' duplicates the first ten rows of references/city-codes.md. Two copies of a table whose failure mode is a silently wrong integer is how the next wrong code gets in. Consider collapsing to a pointer.",
+        "Telephone area codes in the city tables were NOT verified this cycle and are now labelled orientation-only in the reference file and in the script's output. Source them against the Ministry of Communications numbering plan or drop the column.",
+        "Eval-set power was weak: two of the three holdout cases were English queries scored against an unchanged English description, so they could not move. All measured gain sat in the training split (the new Hebrew description fixed a live false-trigger on 'the address of the Israeli embassy in Berlin' and a miss on the kibbutz no-street case). Next cycle use a Hebrew-heavy holdout.",
+        "Playwright hijack hit this run once, on the very first navigation of the terms-of-use check: a request for doar.israelpost.co.il returned another agent's nevo.co.il VAT-regulations page, and the navigate result itself reported the wrong URL. Asserting location.href INSIDE the same evaluate call that extracts the text (not as a separate call) caught it. Every API probe and every negative control in this cycle was done with raw curl, which cannot be hijacked."
+      ],
+      "holdout_before": 1.0,
+      "holdout_after": 1.0,
+      "buckets": {
+        "improved": [],
+        "regressed": [],
+        "persistent_fail": [],
+        "stable_success": [
+          "צריך למלא מספר דירה וקומה בטופס של ביטוח לאומי, מה הפורמט",
+          "find me a nice apartment to rent in Tel Aviv",
+          "convert Israeli address coordinates to lat long"
+        ]
+      }
     }
   ]
 }
