@@ -35,14 +35,15 @@ Every student must take the following core subjects to receive a Bagrut certific
 
 University bonus points apply ONLY to subjects taken at the 5-unit level (and partially to 4-unit English and math). The bonus is a FLAT per-subject amount set by each university, NOT tiered by your score. It is awarded only if the subject grade is at least 60.
 
-Representative 5-unit bonus values (always confirm on the target university's page):
+**There is no representative national table, and this file no longer offers one.**
+The verified per-institution tables for the Technion and Tel Aviv University are in
+`university-admission-guide.md`. Read the target institution's own page.
 
-| Subject (5 units) | Typical Bonus |
-|-------------------|--------------|
-| Mathematics | +30 (Technion) to +35 (Tel Aviv University) |
-| Physics, Chemistry, Biology, Computer Science | +25 |
-| English | +20 to +25 (4-unit English: +12.5) |
-| History, Literature, Bible, foreign languages, other | +20 |
+The headline figures, verified 2026-08-27: 5-unit Mathematics is +30 at the Technion
+and +35 at TAU. 5-unit English is **+25 at both** (a widely repeated "+20 for
+humanities and English" is wrong for both institutions). The Technion pays +25, not
++20, for Literature, Bible, History, English and Arabic at 5 units, reserving +20 for
+its "other listed subjects" group. 4-unit English at +12.5 is a TAU figure only.
 
 ### How Bonus Points Work
 
@@ -60,12 +61,15 @@ A student with the following 5-unit math grade, applying at the Technion (math b
 - Grade is at least 60, so the +30 Technion math bonus applies
 - Grade for average calculation: 89.2 + 30 = 119.2
 - At Tel Aviv University the same subject would get +35 instead
+- Note that this example computes a single subject. Universities then build a **best
+  average**, dropping the subjects that pull the average down rather than averaging
+  the whole certificate, so a plain all-subject average understates the applicant.
 
 ## Minimum Requirements for Bagrut Certificate
 
 - At least 21 study units total
-- Passing grade (55) in all mandatory subjects
-- At least one subject at the 5-unit (moogbar) level (typically math, English, or a science)
+- Passing grade 55. One failing grade (45-54) is tolerated, provided it is not in the mother tongue (Hebrew or Arabic) and not in social involvement (mtorevut chevratit).
+- At least one subject at the 5-unit (moogbar) level. **English at 5 units does not count** for this requirement, so it must be mathematics or another qualifying subject.
 - Some schools require additional subjects based on their track (megama)
 
 ## Special Tracks (Megamot)
@@ -95,3 +99,20 @@ Students who made Aliyah receive the following accommodations:
 - Ministry of Education: https://edu.gov.il
 - 5-Point Bagrut Handbook (February 2025): https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/5pointsbooklet2025.pdf
 - 3-Point Bagrut Handbook (February 2025): https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/3pointsbooklet2025.pdf
+
+## Key Terms Glossary
+
+| Hebrew Term | Transliteration | English |
+|-------------|----------------|---------|
+| בגרות | Bagrut | Matriculation exams |
+| ציון מגן | Tziun Magen | School-based grade (teacher assessment) |
+| יחידות לימוד | Yechidot Limud | Study units (1-5 scale) |
+| ממוצע בגרות | Memutza Bagrut | Bagrut GPA / weighted average |
+| פסיכומטרי | Psychometri | Psychometric entrance test (PET) |
+| מאל"ב (מרכז ארצי לבחינות ולהערכה) | MALAV / NITE | National Institute for Testing and Evaluation |
+| ציון סכם | Tziun Sekhem | Combined admission score |
+| חשיבה כמותית | Chashiva Kamutit | Quantitative reasoning |
+| חשיבה מילולית | Chashiva Milolit | Verbal reasoning |
+| נקודות בונוס | Nekudot Bonus | Bonus points (for 5-unit subjects) |
+| תעודת בגרות | Te'udat Bagrut | Bagrut certificate |
+| עולה חדש/חדשה | Oleh/Olah Chadash/Chadasha | New immigrant |
