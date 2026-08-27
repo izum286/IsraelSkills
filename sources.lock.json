@@ -1,14 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-08-27T00:00:35.623Z",
+  "generatedAt": "2026-08-27T03:00:36.548Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "2c511cab7ca81a5f4ce3eddecb6f62c6a98d32e1",
-      "lastSyncedAt": "2026-08-25T15:00:51.754Z"
+      "lastSyncedSha": "bf3d7002d21045b511f233f99490248225dae573",
+      "lastSyncedAt": "2026-08-27T03:00:36.548Z"
     },
     {
       "branch": "master",
@@ -55,8 +55,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "45b00576779ef7fd4bd568540808efeb216e6191",
-      "lastSyncedAt": "2026-08-27T00:00:35.623Z"
+      "lastSyncedSha": "56683416927af75a8ced2d44b16ff879897d4605",
+      "lastSyncedAt": "2026-08-27T03:00:36.548Z"
     },
     {
       "branch": "master",
@@ -118,8 +118,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "555446530714d261b863c5d78f791150cd8976ce",
-      "lastSyncedAt": "2026-08-27T00:00:35.623Z"
+      "lastSyncedSha": "7eafa77924162368a17d7da1ac6e83f035f607c2",
+      "lastSyncedAt": "2026-08-27T03:00:36.548Z"
     }
   ]
 }
