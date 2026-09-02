@@ -85,10 +85,11 @@ Do not quote the Bank of Israel base rate as the statutory late-payment rate; th
 
 ### Adjudication of Interest and Linkage Law (חוק פסיקת ריבית והצמדה)
 - **Accrual start date:** Interest begins from the invoice due date (not the invoice issue date)
-- **Rate:** Bank of Israel base rate + statutory margin
+- **Rate: NOT the Bank of Israel base rate.** Since Amendment 9 (in force 1.1.2025) the statute works through three separately published rates, `ריבית שקלית` (shekel interest), `ריבית צמודה` (linked interest) and `דמי פיגורים` (late-payment fees). There is no "BoI base rate plus a margin" formula, and describing one is the error this file previously contained.
+- **Who publishes the rate:** the Accountant General (החשב הכללי), quarterly. The machine-readable source is the `data.gov.il` dataset "ריביות החשב הכללי" (<https://data.gov.il/api/3/action/datastore_search?resource_id=d1cdadd7-f6b6-40a2-aab9-73230d5fe294>), whose rows carry `interestname` and an `ineffecfrom` effective date. Read the row whose effective date covers the period you are calculating for. Do NOT read the rate off a law-firm calculator page, several publish a stale quarter.
+- **The rate re-rolls every quarter**, so no figure is written into this file. If the current quarter's rate cannot be confirmed, use the always-safe formulation in a letter and let the court or the enforcement registrar compute it: `הקרן בתוספת ריבית והצמדה כדין ממועד הפירעון` ("the principal plus interest and linkage as required by law from the due date"). That claims the full statutory entitlement without asserting a number.
 - **Linkage (hatzmada):** In addition to interest, the debt amount is linked to the Consumer Price Index (CPI) from the due date
 - **Compound interest:** Israeli law generally applies simple interest, not compound, unless otherwise agreed in the contract. Amendment 9 to the Interest and Linkage Law (effective January 1, 2025) further eliminated compound interest on enforcement debts and split late payment charges into "interest" (ribit) and "late payment fees" (dmei pigurim). Late payment fees now accrue quarterly starting 3 months after the due date, rather than compounding.
-- **Verify current rate:** Check the Bank of Israel website (boi.org.il) for the current base rate at the time of calculation. Do NOT hard-code the rate here, it changes at each BoI rate decision, so any number written into this file goes stale within months.
 
 ### Contractual vs Statutory Interest
 - If the contract specifies an interest rate, that rate applies (within legal limits)
@@ -130,3 +131,28 @@ Do not quote the Bank of Israel base rate as the statutory late-payment rate; th
 - Shavuot (שבועות): 1 day, May/June
 
 **Note:** Hebrew calendar dates shift relative to the Gregorian calendar each year. Always verify specific dates for the current year.
+
+## Shabbat and chag scheduling: the deterministic rule
+
+Reminder timing is the one part of this skill an agent has to compute rather than look up, so the rule is stated once, here, in full.
+
+**Never send on:** Friday from candle-lighting until Saturday nightfall; a chag, on the same sunset-to-nightfall boundaries; and the afternoon of erev chag and erev Shabbat, which is commercially dead even though it is not halachically prohibited.
+
+**The boundaries, precisely:**
+
+- Shabbat begins at **candle-lighting**, conventionally 18 to 40 minutes before sunset depending on the city (Jerusalem uses 40, most of the country 18 to 20). Use candle-lighting, not sunset, as the cut-off.
+- Shabbat ends at **nightfall (tzeit hakochavim)**, roughly 35 to 45 minutes after sunset by the common Israeli conventions. Where a source offers a range, take the LATER value; sending three minutes early is the error that gets noticed.
+- Sunset differs by roughly 20 minutes across Israel, so resolve times for the RECIPIENT's city, not yours, and not a national average.
+- If the debtor is abroad, use their local Shabbat times, and note that chagim outside Israel run an extra day.
+
+**Also treat as blocked or degraded:**
+
+- **Chol hamoed** (Pesach and Sukkot): a partial working period. Not blocked, but do not expect a reply, and never let a deadline you set expire inside it.
+- **Tisha B'Av** and the **Yom HaZikaron / Yom HaAtzmaut** pair: commercially dead and, in the case of Yom HaZikaron, actively inappropriate for a debt demand.
+- **Purim** is a working day in most of the country and a holiday in Jerusalem (Shushan Purim), so it depends on the recipient's city.
+
+**Non-Jewish recipients:** the Saturday block is not automatically right and the Friday block may be, for different reasons. Where the client's community is known, use their rest day; where it is not, weekday business hours are the safe default.
+
+**When the calendar source is unavailable** (no `hebcal` MCP, no network): do not silently skip the check and send anyway. Fall back to sending only Sunday to Thursday, 09:00 to 16:00 recipient-local, which is inside every boundary above in every week of the year, and tell the user the reminder was conservatively scheduled.
+
+**Resolve times from** <https://www.hebcal.com>, which publishes candle-lighting and havdalah per city, or the `hebcal` MCP.
