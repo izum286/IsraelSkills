@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-09-02T00:00:40.148Z",
+  "generatedAt": "2026-09-02T03:00:38.176Z",
   "sources": [
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "59099be2de4218b4be17801379c2732fc24da4d5",
-      "lastSyncedAt": "2026-09-02T00:00:40.148Z"
+      "lastSyncedSha": "3469e136d1e0baa269727db380857502008e8e9f",
+      "lastSyncedAt": "2026-09-02T03:00:38.176Z"
     },
     {
       "branch": "master",
