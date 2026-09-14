@@ -1,14 +1,14 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-09-14T00:01:07.062Z",
+  "generatedAt": "2026-09-14T12:01:12.645Z",
   "sources": [
     {
       "branch": "master",
       "name": "accounting",
       "url": "https://github.com/skills-il/accounting",
-      "lastSyncedSha": "44c56bdab071e4623b80cc3af82284c8ceadc589",
-      "lastSyncedAt": "2026-09-14T00:01:07.062Z"
+      "lastSyncedSha": "1fc3e41a743dfb8568fcf395e28fbf88d0f33953",
+      "lastSyncedAt": "2026-09-14T12:01:12.645Z"
     },
     {
       "branch": "master",
@@ -34,8 +34,8 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "16300179462c33d19db84426d7429a6167ab4447",
-      "lastSyncedAt": "2026-09-14T00:01:07.062Z"
+      "lastSyncedSha": "aeb680fcfd38d3e94ffd38a19d473e71bf8061ca",
+      "lastSyncedAt": "2026-09-14T12:01:12.645Z"
     },
     {
       "branch": "master",
@@ -62,8 +62,8 @@
       "branch": "master",
       "name": "health-services",
       "url": "https://github.com/skills-il/health-services",
-      "lastSyncedSha": "62b1c1876618e76cc06839044341b43aaf8c7cb1",
-      "lastSyncedAt": "2026-09-14T00:01:07.062Z"
+      "lastSyncedSha": "4886f0fe73c5bb8ec8e9f5a227801e8507e278c0",
+      "lastSyncedAt": "2026-09-14T12:01:12.645Z"
     },
     {
       "branch": "master",
@@ -76,8 +76,8 @@
       "branch": "master",
       "name": "localization",
       "url": "https://github.com/skills-il/localization",
-      "lastSyncedSha": "a1d345a285209bfdc465f7b921392fad0ab6d181",
-      "lastSyncedAt": "2026-09-14T00:01:07.062Z"
+      "lastSyncedSha": "a7c8f6af4a31c92c738b566848e8b75404dd70d0",
+      "lastSyncedAt": "2026-09-14T12:01:12.645Z"
     },
     {
       "branch": "master",
@@ -104,8 +104,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "4590767d27fcc924cde11a2e715b8e7e22a74fa5",
-      "lastSyncedAt": "2026-09-14T00:01:07.062Z"
+      "lastSyncedSha": "c76255172a5a4a94c3d756c57d552118b5330c59",
+      "lastSyncedAt": "2026-09-14T12:01:12.645Z"
     },
     {
       "branch": "main",
