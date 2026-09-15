@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-09-15T12:01:19.154Z",
+  "generatedAt": "2026-09-15T15:01:14.493Z",
   "sources": [
     {
       "branch": "master",
@@ -76,8 +76,8 @@
       "branch": "master",
       "name": "localization",
       "url": "https://github.com/skills-il/localization",
-      "lastSyncedSha": "e5019aa93853e69bd64cbb5c09c7522e771dc0ef",
-      "lastSyncedAt": "2026-09-15T12:01:19.154Z"
+      "lastSyncedSha": "c021611ab6684b854cc74c3f57bdbbf392646127",
+      "lastSyncedAt": "2026-09-15T15:01:14.493Z"
     },
     {
       "branch": "master",
