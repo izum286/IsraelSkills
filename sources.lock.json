@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-09-16T09:01:26.491Z",
+  "generatedAt": "2026-09-16T12:01:01.730Z",
   "sources": [
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "5ce636bfdb43571237164bb0c0483d7e7bfd6bdb",
-      "lastSyncedAt": "2026-09-15T12:01:19.154Z"
+      "lastSyncedSha": "dff634cd8b7f1789c7c4b9c727b6813b101ae1cc",
+      "lastSyncedAt": "2026-09-16T12:01:01.730Z"
     },
     {
       "branch": "master",
