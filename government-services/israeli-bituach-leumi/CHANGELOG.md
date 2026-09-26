@@ -1,5 +1,55 @@
 # Changelog
 
+## 1.8.1 - 2026-09-26
+
+Corrected the unemployment waiting days. The skill said the 5-day waiting period "applies only to
+terminations". BTL's payment page says the first 5 days of unemployment in each run of 4
+consecutive reporting months are unpaid for every claimant, and are not deducted from the benefit
+quota. The 90-day wait after an unjustified resignation is a separate rule. Fixed in SKILL.md,
+SKILL_HE.md and benefit-programs.md, with a new evidence entry.
+
+Corrected unemployment eligibility. The skill said the job had to end "by termination, not
+resignation". BTL's eligibility page includes anyone who was dismissed, resigned, or was put on
+unpaid leave by the employer; the reason only affects when payment starts. Added the 20-67 age
+condition and the 12-of-18 qualifying rule with its source. Fixed in SKILL.md, SKILL_HE.md and
+benefit-programs.md.
+
+Corrected the justified-cause list for resigning, in SKILL.md, SKILL_HE.md (instructions, Gotcha
+and troubleshooting) and references/troubleshooting.md, and added BTL's full list to
+benefit-programs.md. Relocation is a distance test (more than 60 km between the new home and the
+workplace, or 40 km for a mother of a child under 7), not "following a spouse". The health ground
+covers the claimant or a spouse, parent, child, grandchild or sibling, not generic "family care".
+The end of a fixed-term contract is not a resignation: BTL pays it from the first reporting day.
+The 90-day rule is now described as a delay to the start of payment, not a disqualification.
+
+Added evidence entries for the 90-day wait, the 12-of-18 qualifying period, the age condition,
+each justified cause, and the two training rules for women aged 57-60 (100% but no more than
+201.03 a day; refusing training from day 176 forfeits the remaining days).
+
+## 1.8.0 - 2026-09-25
+
+Fixed the survivors qualifying period, which read "12 of the last 18, OR 24 of the last 60, OR
+60 months total". BTL's rule is 12 insured months in the year before death, OR 24 in the last 5
+years, OR 60 in the last 10 years, OR 144 in total, OR 60 since first becoming a resident.
+Corrected in SKILL.md, SKILL_HE.md and the qualifying-period table in benefit-programs.md. The
+same line also said a widow qualifies with "reduced earning capacity" (a dependents'-track rule);
+it now states the 40+ or with-a-child rule and the widower income-test carve-out.
+
+Reserve duty: added the partial-week ("40%") supplement (service days divided by 7, the remainder
+adds 0.4 to 2 paid days), the self-employed base (reported advances, recomputed on the final
+assessment) and the separate 25% self-employed compensation capped with the reward at the daily
+maximum, the war-time wage-change rule for repeat call-ups from 1.5.25, and the employer
+compensation of 20% of pay for pension and NI contributions during service. The calculator's
+miluim estimate now applies the supplement (20 days pay 21, as in BTL's example) and the capped
+25% compensation, and rejects a zero day count.
+
+Household-help employers: added the two missing BTL rows, 3.6% for a worker resident in Judea and
+Samaria or abroad, and 4.6% for a worker with a 100% work-disability or 75%+ general-disability
+pension.
+
+Evidence: repointed the form 480 snippet (the form was reissued 09.2026) and re-checked the
+Kol Zchut entries in a browser.
+
 ## 1.7.2 - 2026-08-19
 
 Fixed the reduced-band NI/health split written for the 67-70 non-pensioner row. The file said
