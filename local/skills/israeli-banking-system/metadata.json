@@ -1,0 +1,26 @@
+{
+  "display_name": {
+    "en": "Israeli Banking System",
+    "he": "המערכת הבנקאית בישראל"
+  },
+  "display_description": {
+    "en": "Orientation layer: how Israeli retail banking is built, who regulates what, how accounts and cards behave, and which skill to use for each task.",
+    "he": "שכבת התמצאות: מבנה הבנקאות הקמעונאית בישראל, מי מפקח על מה, איך חשבונות וכרטיסים מתנהגים, ואיזה סקיל לכל משימה."
+  },
+  "category": "tax-and-finance",
+  "author": "izum286",
+  "version": "0.1.0",
+  "language": [
+    "en",
+    "he"
+  ],
+  "tags": [
+    "banking",
+    "bank-of-israel",
+    "credit-cards",
+    "overdraft",
+    "open-banking",
+    "prime-rate"
+  ],
+  "local_only": true
+}

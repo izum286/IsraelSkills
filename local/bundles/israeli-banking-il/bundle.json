@@ -1,0 +1,144 @@
+{
+  "name_en": "Israeli Banking System",
+  "name_he": "המערכת הבנקאית בישראל",
+  "description_en": "How Israeli retail banking actually works: accounts, fee tracks, credit-card companies, Bank of Israel rates and directives, mortgage tracks, open banking vs scraping, and what to do when a charge is wrong",
+  "description_he": "איך הבנקאות הקמעונאית בישראל עובדת בפועל: חשבונות, מסלולי עמלות, חברות כרטיסי האשראי, ריבית והוראות בנק ישראל, מסלולי משכנתא, בנקאות פתוחה מול סריקה, ומה עושים כשחיוב שגוי",
+  "icon": "🏦",
+  "tags": [
+    "banking",
+    "bank-fees",
+    "credit-cards",
+    "bank-of-israel",
+    "mortgage",
+    "open-banking",
+    "prime-rate"
+  ],
+  "tags_he": [
+    "בנקאות",
+    "עמלות בנק",
+    "כרטיסי אשראי",
+    "בנק ישראל",
+    "משכנתא",
+    "בנקאות פתוחה",
+    "ריבית פריים"
+  ],
+  "skills": [
+    {
+      "slug": "israeli-banking-system",
+      "repo": "izum286/IsraelSkills",
+      "path": "local/skills/israeli-banking-system"
+    },
+    {
+      "slug": "israeli-bank-connector",
+      "repo": "skills-il/tax-and-finance",
+      "path": "israeli-bank-connector"
+    },
+    {
+      "slug": "israeli-consumer-fee-fighter",
+      "repo": "skills-il/tax-and-finance",
+      "path": "israeli-consumer-fee-fighter"
+    },
+    {
+      "slug": "israeli-mortgage-comparator",
+      "repo": "skills-il/tax-and-finance",
+      "path": "israeli-mortgage-comparator"
+    },
+    {
+      "slug": "israeli-budget-planner",
+      "repo": "skills-il/tax-and-finance",
+      "path": "israeli-budget-planner"
+    },
+    {
+      "slug": "boi-economic-data",
+      "repo": "skills-il/tax-and-finance",
+      "path": "boi-economic-data"
+    },
+    {
+      "slug": "israeli-smart-saver",
+      "repo": "skills-il/tax-and-finance",
+      "path": "israeli-smart-saver"
+    },
+    {
+      "slug": "israeli-bank-reconciliation",
+      "repo": "skills-il/accounting",
+      "path": "israeli-bank-reconciliation"
+    },
+    {
+      "slug": "israeli-scam-detector",
+      "repo": "skills-il/security-compliance",
+      "path": "israeli-scam-detector"
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Does this bundle connect to my bank?",
+        "a": "Only israeli-bank-connector does, through the israeli-bank-mcp server you run locally with your own credentials. The rest work from published data, BOI APIs and your exported statements."
+      },
+      {
+        "q": "Why is a scam-detector skill in a banking bundle?",
+        "a": "It is the operational playbook for an unauthorised card charge or a transfer you were talked into: who to call first, the deadlines under the Payment Services Law, and how to escalate when the bank refuses."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. The skills explain the system and compute figures from published rates; decisions on a mortgage, a fee track or a savings product are yours or a licensed advisor's."
+      }
+    ],
+    "he": [
+      {
+        "q": "החבילה מתחברת לחשבון הבנק שלי?",
+        "a": "רק israeli-bank-connector, דרך שרת israeli-bank-mcp שרץ אצלכם מקומית עם הפרטים שלכם. שאר הסקילים עובדים על נתונים שפורסמו, על ה-API של בנק ישראל ועל דפי חשבון שייצאתם."
+      },
+      {
+        "q": "למה סקיל לזיהוי הונאות בחבילת בנקאות?",
+        "a": "כי זה נוהל הפעולה לחיוב לא מורשה בכרטיס או להעברה ששכנעו אתכם לבצע: למי מתקשרים קודם, מועדים לפי חוק שירותי תשלום, ואיך מסלימים כשהבנק מסרב."
+      },
+      {
+        "q": "זה ייעוץ פיננסי?",
+        "a": "לא. הסקילים מסבירים את המערכת ומחשבים לפי ריביות ותעריפים שפורסמו; ההחלטה על משכנתא, מסלול עמלות או מוצר חיסכון היא שלכם או של יועץ מורשה."
+      }
+    ]
+  },
+  "prompts": [
+    {
+      "title": {
+        "he": "מסלול העמלות שלי",
+        "en": "Check my fee track"
+      },
+      "body": {
+        "he": "הנה דף החשבון שלי מהחודש האחרון. באיזה מסלול עמלות אני, ומה אני אשלם במסלול בסיסי או מורחב באותו בנק?",
+        "en": "Here is last month's statement. Which fee track am I on, and what would the basic or extended fixed track at the same bank cost me?"
+      }
+    },
+    {
+      "title": {
+        "he": "מה בנק ישראל עשה לריבית",
+        "en": "What BOI did to the rate"
+      },
+      "body": {
+        "he": "תביא את החלטות הריבית של בנק ישראל בשנה האחרונה ותסביר איך זה משפיע על משכנתא בפריים ועל אוברדרפט.",
+        "en": "Pull the Bank of Israel rate decisions for the past year and explain what they do to a prime-track mortgage and to an overdraft."
+      }
+    },
+    {
+      "title": {
+        "he": "חיוב שלא ביצעתי",
+        "en": "A charge I did not make"
+      },
+      "body": {
+        "he": "יש חיוב בכרטיס האשראי שלא ביצעתי. מה עושים עכשיו, בסדר הנכון, ומה המועדים?",
+        "en": "There is a credit-card charge I did not make. What do I do now, in the right order, and what are the deadlines?"
+      }
+    },
+    {
+      "title": {
+        "he": "סריקה מול בנקאות פתוחה",
+        "en": "Scraping vs open banking"
+      },
+      "body": {
+        "he": "תסביר את ההבדל בין israeli-bank-scrapers לבין הבנקאות הפתוחה הרשמית (הוראה 368), ומה החוק אומר על גישה עם פרטי ההתחברות של הלקוח.",
+        "en": "Explain the difference between israeli-bank-scrapers and the official open-banking route (Directive 368), and what the law says about access with the customer's own login."
+      }
+    }
+  ]
+}
