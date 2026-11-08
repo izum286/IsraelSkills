@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-11-04T12:00:33.677Z",
+  "generatedAt": "2026-11-08T18:01:01.155Z",
   "sources": [
     {
       "branch": "master",
@@ -76,8 +76,8 @@
       "branch": "master",
       "name": "localization",
       "url": "https://github.com/skills-il/localization",
-      "lastSyncedSha": "7829ad82e1686cd638197f85bc8ff0ea57e0c699",
-      "lastSyncedAt": "2026-11-03T00:00:34.316Z"
+      "lastSyncedSha": "05e4947f777498e993241db5442b2f749c340249",
+      "lastSyncedAt": "2026-11-08T18:01:01.155Z"
     },
     {
       "branch": "master",
@@ -118,8 +118,8 @@
       "branch": "master",
       "name": "tax-and-finance",
       "url": "https://github.com/skills-il/tax-and-finance",
-      "lastSyncedSha": "a982a3c2edbe0c2bccc49e902b8e3a1d368d8843",
-      "lastSyncedAt": "2026-11-04T12:00:33.677Z"
+      "lastSyncedSha": "1b22c9c70d63280eae8cb99c64f4ee159d69ce38",
+      "lastSyncedAt": "2026-11-08T18:01:01.155Z"
     }
   ]
 }
