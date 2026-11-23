@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-11-18T03:01:04.034Z",
+  "generatedAt": "2026-11-23T03:01:04.812Z",
   "sources": [
     {
       "branch": "master",
@@ -34,15 +34,15 @@
       "branch": "master",
       "name": "developer-tools",
       "url": "https://github.com/skills-il/developer-tools",
-      "lastSyncedSha": "9b1ec48acf2354150d5963f7e6c18b8e28eae8b6",
-      "lastSyncedAt": "2026-11-11T15:01:05.074Z"
+      "lastSyncedSha": "aba89ff2a45fb58813ece8fb10d94d14eb91e252",
+      "lastSyncedAt": "2026-11-23T03:01:04.812Z"
     },
     {
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "8e1ad3e2ee6b1c64f48f89db40022010e981ff57",
-      "lastSyncedAt": "2026-11-18T03:01:04.034Z"
+      "lastSyncedSha": "5a5b7adcb6ed35bd5219c3c150f0c487c990489f",
+      "lastSyncedAt": "2026-11-23T03:01:04.812Z"
     },
     {
       "branch": "master",
@@ -55,8 +55,8 @@
       "branch": "master",
       "name": "government-services",
       "url": "https://github.com/skills-il/government-services",
-      "lastSyncedSha": "972fb0be9f960ad534ee6dc13881c9468280b0ed",
-      "lastSyncedAt": "2026-11-04T12:00:33.677Z"
+      "lastSyncedSha": "03bc16d8bb0fe86d777f931a4e4c67b98b65560b",
+      "lastSyncedAt": "2026-11-23T03:01:04.812Z"
     },
     {
       "branch": "master",
@@ -83,8 +83,8 @@
       "branch": "master",
       "name": "marketing-growth",
       "url": "https://github.com/skills-il/marketing-growth",
-      "lastSyncedSha": "08325c0db4fdee26ac585fc1a646f5ed71d9a04a",
-      "lastSyncedAt": "2026-11-04T12:00:33.677Z"
+      "lastSyncedSha": "f300320e6c12459544886e3facccb539b915e9a6",
+      "lastSyncedAt": "2026-11-23T03:01:04.812Z"
     },
     {
       "branch": "master",
@@ -104,8 +104,8 @@
       "branch": "master",
       "name": "security-compliance",
       "url": "https://github.com/skills-il/security-compliance",
-      "lastSyncedSha": "1b9149b1e01f677c0a68d8621ecbf580e08afc8e",
-      "lastSyncedAt": "2026-11-03T18:00:43.891Z"
+      "lastSyncedSha": "c3d4882bb6771c80382c9d90889d467a42d0c829",
+      "lastSyncedAt": "2026-11-23T03:01:04.812Z"
     },
     {
       "branch": "main",
