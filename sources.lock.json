@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-11-23T06:00:53.379Z",
+  "generatedAt": "2026-11-23T21:00:59.182Z",
   "sources": [
     {
       "branch": "master",
@@ -41,8 +41,8 @@
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "a2f3f210922ef361765bca92e653c0361b228fd8",
-      "lastSyncedAt": "2026-11-23T06:00:53.379Z"
+      "lastSyncedSha": "595edcf77c322db503743b37f4df54f1738f4091",
+      "lastSyncedAt": "2026-11-23T21:00:59.182Z"
     },
     {
       "branch": "master",
