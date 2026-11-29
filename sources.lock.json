@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-11-29T18:00:31.755Z",
+  "generatedAt": "2026-11-29T21:00:38.332Z",
   "sources": [
     {
       "branch": "master",
@@ -90,8 +90,8 @@
       "branch": "master",
       "name": "mcps",
       "url": "https://github.com/skills-il/mcps",
-      "lastSyncedSha": "d57ee8b8294a4c92ac6c89bff11d6f63dc7c6d81",
-      "lastSyncedAt": "2026-11-29T18:00:31.755Z"
+      "lastSyncedSha": "a44829cc3edff7b52a7b4e152045d15b6990d3ad",
+      "lastSyncedAt": "2026-11-29T21:00:38.332Z"
     },
     {
       "branch": "master",
