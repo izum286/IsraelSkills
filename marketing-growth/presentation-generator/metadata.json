@@ -38,7 +38,8 @@
     "cursor",
     "windsurf",
     "chatgpt",
-    "gemini-cli"
+    "gemini-cli",
+    "claude-ai"
   ],
   "openclaw": true
 }

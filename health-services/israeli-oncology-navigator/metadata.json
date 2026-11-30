@@ -51,7 +51,8 @@
     "claude-ai",
     "chatgpt",
     "manus",
-    "gemini-spark"
+    "gemini-spark",
+    "claude-desktop"
   ],
   "openclaw": true
 }
