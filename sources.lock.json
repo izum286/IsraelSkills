@@ -1,7 +1,7 @@
 {
   "version": 1,
   "upstreamOwner": "skills-il",
-  "generatedAt": "2026-12-23T18:00:52.721Z",
+  "generatedAt": "2026-12-24T00:00:51.624Z",
   "sources": [
     {
       "branch": "master",
@@ -41,8 +41,8 @@
       "branch": "master",
       "name": "education",
       "url": "https://github.com/skills-il/education",
-      "lastSyncedSha": "adf4d75d376772d94bc8869568d107ed7f006493",
-      "lastSyncedAt": "2026-11-24T12:01:18.240Z"
+      "lastSyncedSha": "ad0b26bf989d4b39f3efe3affb979eb49cdfcad6",
+      "lastSyncedAt": "2026-12-24T00:00:51.624Z"
     },
     {
       "branch": "master",
@@ -69,8 +69,8 @@
       "branch": "master",
       "name": "legal-tech",
       "url": "https://github.com/skills-il/legal-tech",
-      "lastSyncedSha": "dcd94ce5c09875409e0872d568341cf2b2e33d29",
-      "lastSyncedAt": "2026-12-23T03:00:49.508Z"
+      "lastSyncedSha": "11861cd5cbb758a20bce831894797b9ab332a843",
+      "lastSyncedAt": "2026-12-24T00:00:51.624Z"
     },
     {
       "branch": "master",
